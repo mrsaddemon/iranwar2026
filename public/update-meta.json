@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2783,
+  "updateSequence": 2784,
   "lastUpdated": "2026-11-29",
-  "lastSyncedAt": "2026-11-29T02:34:44.219Z",
+  "lastSyncedAt": "2026-11-29T11:30:00.000Z",
   "warDay": 275,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 21,
-    "summary": "No ceasefire is currently active; conflict and planned military actions are ongoing."
+    "summary": "No active ceasefire is reported."
   }
 }
