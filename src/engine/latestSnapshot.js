@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2785,
-  "lastUpdated": "2026-11-29",
-  "lastSyncedAt": "2026-11-29T19:07:14.477Z",
-  "warDay": 275,
-  "summary": "Direct military engagements persist between the US and Iran, including US strikes on Qeshm Island and naval blockades in the Strait of Hormuz, while Israel conducts strikes against Hezbollah in Lebanon.",
-  "lastNarrativeUpdate": "2026-11-29",
+  "updateSequence": 2786,
+  "lastUpdated": "2026-11-30",
+  "lastSyncedAt": "2026-11-30T01:16:18.095Z",
+  "warDay": 276,
+  "summary": "Tensions remain high between the US, Israel, and Iran, with reports of planned strikes, naval blockades, and Iranian threats to the Strait of Hormuz, alongside denials regarding Starlink use in attacks.",
+  "lastNarrativeUpdate": "2026-11-30",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 21,
-    "summary": "No active ceasefire or de-escalation efforts are currently reported amidst ongoing military engagements."
+    "summary": "No active ceasefire is reported between the primary belligerents."
   },
   "actorOverrides": {
     "usa": {
@@ -18,41 +18,41 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 90
       },
       "behavior": {
-        "precision": 0.9,
-        "aggression": 0.9
+        "precision": 0.85,
+        "aggression": 0.75
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 85
+        "militaryPower": 78
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.9
+        "aggression": 0.8
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 70
+        "militaryPower": 65
       },
       "behavior": {
-        "precision": 0.7,
-        "aggression": 0.95
+        "precision": 0.55,
+        "aggression": 0.85
       }
     }
   },
   "global": {
-    "nuclearIndex": 60,
-    "escalationLevel": 90,
-    "oilDisruption": 95,
-    "tradeImpact": 85,
-    "sanctionsPressure": 68,
-    "globalPressure": 93,
-    "allianceInfluence": 73
+    "nuclearIndex": 45,
+    "escalationLevel": 80,
+    "oilDisruption": 85,
+    "tradeImpact": 76,
+    "sanctionsPressure": 63,
+    "globalPressure": 82,
+    "allianceInfluence": 51
   },
   "alliance": {
-    "russiaIntelSupport": true,
-    "chinaEconomicSupport": true,
+    "russiaIntelSupport": false,
+    "chinaEconomicSupport": false,
     "s400Active": false,
     "mosaicDefense": false,
     "unscShield": true
@@ -60,57 +60,57 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Nov 28",
-      "text": "SpaceX denies Washington Post report that Iran used Starlink to attack US forces.",
+      "text": "SpaceX denies Washington Post reporting that Iran used Starlink to attack US forces.",
       "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxNTmpIZnY3NFY2RkpXREY0VnYyYVhNck1DVmxGTmNnekpHOXFzNWt2dkRPT0ZiM2xYUGtwVWRkMEY5eWpMQlI5bUEtVGY3ZGttdXNfYVJBcFVTLXRMSVJnOUFuYXJGREZ4SkhWdFJ4WFF2Y0Rtd1ZxcjQxVkoyc1Bic2ttck85dw?hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": "https://news.google.com/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Google News",
-      "latestSinceUpdate": 2785
+      "latestSinceUpdate": 2786
     },
     {
       "date": "Nov 28",
-      "text": "Iran states a 'reasonable' proposal to the US remains on the table.",
-      "severity": "info",
+      "text": "Iran's IRGC Navy claims two tankers hit mines in the Strait of Hormuz, later claiming a third 'violating' tanker.",
+      "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Google News",
-      "latestSinceUpdate": 2785
+      "latestSinceUpdate": 2786
     },
     {
-      "date": "Nov 29",
-      "text": "Iranian army claims a drone was shot down and vows the Strait of Hormuz will remain closed.",
+      "date": "Nov 28",
+      "text": "Iran vows the Strait of Hormuz will remain closed and warns of a 'crushing response' if the US attacks.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxQYzBBRkZMZURBWnVObzlNUWJSQ2RMMmRtSUdWN1QwMVpaZExyRVNwOFBHRXRnTDhvaG1mR3dITTdJSUdVclFUcEwtQkx3RDYtVjA1LXpjZkFJcDdaTVR3RUQxZWZWTzRmSUdYRUNyWHNoc1dnM0JhQVhnM0NOaHNRa0hJLWQtSUJzalFCVUNRNWxDaVhYemRoYjV5MnZGSUw1ODY2ZE5NNkU5dHBSTFdFcGdhaUZjcFB5YXIyZ3dzc9IBxAFBVV95cUxPX0I3SFpIUU1YREVJdEV3MjFZd2VtcjRlQmFTd3lBYUxub295Qk5WX25vbEdMNlQ3clhNZmdRUjZOUGJab0Z3b1IwTlRuSEM4NmRyajJteUFWQnBQWTZrbWRPOW8wU2Eyb0Fxc0ZFNVVkV0Iwd3RXbkxtWEZjdGZRcEZUR1BveHg4RkF1MjNIMnE2Mkg2Si1vVnBaUTVqWkdFaUtJUUhXMmRSUFhMMTZjZllDQTRHa1ZSTE44WVJJMUZnX05F?hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxQbk92SHBjQ3VxZlRQX2ZlWVNMUHEzV3V3RXhpLW1rajNzdU90dEhrQnJiWTN5dFhmNXE2Zk5sYWg1WFBDNG9QTFpSN0RKQ2VGUnQ3UnU0b0pqLXZ6S29oTnR2Umlnc3RJLUVBYl9pOXpSU1JQdmwtTkoxTHNwYVN1b0lzQ2Z2dWc0QlpVVFJROGQ3MkQwei1KVzB5aWFhdVRIR2VOU0htR09PYkh5NkdCQjg2NFBteGFTSXhjT1Z30gHDAUFVX3lxTE5qSVpNcUtFc29tNGVRaHJqRWZ0Nk53TldzTFBKZnNFNUdPWlVWSGoyM3Y1V3diSXFUTGs4OS1BaWs1c3dJaFRGUTFSTl9fUk1EY2QyME8yRlhBT2VuVHRqOW0wSUM5LXoxWlFDMFJyaGxoMVhlUXNqLXVUQk1jcG9WSl81bUFvSUdiUG9KYVBPSEhlNmVuWmF4OW5zTm9sSzYwWnItOFhDOGR0OF9Fb3BkbFM2cWU2ejhzS1BmaVVveTViYw?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Google News",
-      "latestSinceUpdate": 2785
+      "latestSinceUpdate": 2786
     },
     {
-      "date": "Nov 29",
-      "text": "Reports indicate Trump weighs new strikes on Iran as Israel presses for action.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMigAFBVV95cUxPVVhsMGFnUEhueFlmbkpjTEdvbU1LVkxiUk8wVzhQMUZ2QlNfYUo2Nmh4N3dVSzI5ZXByTHpmdU9FNE9HaTloeTBGQU51cHNEbkZ0VEZJZFgxVWdoMFJKdDJkQk00a0Q0VXJlRmQ0RlJKX2RBalV4cy1ZaVVkeFE3bQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2785
-    },
-    {
-      "date": "Nov 29",
-      "text": "U.S. launches strikes on Iran's Qeshm Island in the Strait of Hormuz.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMihAFBVV95cUxNbEJURjBQYXVkNTJSWEMyUlRrbFJ3NjJETGptNjYxX1JSS3lob1NOekp3WkZYcDdWVUtEaFRHYlpzUGg5d1FlNDE0QWdhMmtoUzBJb2piaWZFZWF3OFBaNjY1dTJMMldkdTVtNE1lWFJadlhpRFdFeWZYam5zN3RwWmFiSUw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2785
-    },
-    {
-      "date": "Nov 29",
-      "text": "Iran's IRGC Navy claims two tankers were hit by mines in the Strait of Hormuz.",
+      "date": "Nov 28",
+      "text": "The U.S. and Israel are reportedly drawing up plans for renewed strikes on Iran after midterm elections.",
       "severity": "critical",
       "sourceUrl": null,
       "sourceName": "Google News",
-      "latestSinceUpdate": 2785
+      "latestSinceUpdate": 2786
+    },
+    {
+      "date": "Nov 28",
+      "text": "U.S. Forces disabled a commercial vessel attempting to breach its blockade of Iranian ports.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2786
+    },
+    {
+      "date": "Nov 28",
+      "text": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2786
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
@@ -139,25 +139,25 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "US/Allies",
-      "headline": "US Enforces Blockade, Cautions Israel Amid Iran Tensions",
-      "summary": "The US is actively enforcing a naval blockade against Iran, disabling vessels attempting to breach it, while also coordinating with Israel on potential strikes and urging caution against a broader conflict.\nThis stance aims to contain Iranian actions while managing regional allies' responses.",
-      "tone": "strained",
-      "latestSinceUpdate": 2780
-    },
-    {
       "perspective": "Iran",
-      "headline": "Iran Defies Blockade, Denies Attacks, Cites Tanker Incidents",
-      "summary": "Iran vows to confront the US blockade, denies involvement in recent drone attacks, and claims its tankers were hit by mines despite US escort in the Strait of Hormuz.\nTehran maintains its right to maritime access and rejects accusations of aggression.",
+      "headline": "Defiance and Retaliation Amid Blockade",
+      "summary": "Iran denies drone attacks and Starlink use, warning of a 'crushing response' to US attacks and asserting its right to close the Strait of Hormuz after claiming tankers hit mines. Tehran views US actions as aggressive enforcement of an illegal blockade.",
       "tone": "defiant",
-      "latestSinceUpdate": 2780
+      "latestSinceUpdate": 2786
     },
     {
-      "perspective": "Regional Conflict",
-      "headline": "Hezbollah Activity Escalates, Regional Drone Attacks Raise Alarm",
-      "summary": "Hezbollah has established fortified positions and is engaging in rocket attacks against Israel, prompting retaliatory strikes from the IDF and raising concerns about regional escalation.\nAccusations of Iranian drone attacks in Kuwait and strikes on a US base in Bahrain further highlight the volatile security environment.",
+      "perspective": "US/Israel",
+      "headline": "Escalation Planning and Blockade Enforcement",
+      "summary": "The US and Israel are reportedly planning renewed strikes on Iran, while US forces enforce a blockade against Iranian ports, disabling a merchant vessel attempting to breach it. This perspective emphasizes deterring Iranian aggression and maintaining regional security.",
+      "tone": "strained",
+      "latestSinceUpdate": 2786
+    },
+    {
+      "perspective": "Regional Actors",
+      "headline": "Yemen and Lebanon Tensions Persist",
+      "summary": "The Saudi-led coalition indicates the Yemen war could end if Houthis negotiate, while Hezbollah rejects internationalizing a framework agreement with Israel. These events highlight ongoing regional complexities and proxy conflicts.",
       "tone": "anxious",
-      "latestSinceUpdate": 2780
+      "latestSinceUpdate": 2786
     }
   ]
 });
