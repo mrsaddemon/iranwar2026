@@ -1,116 +1,100 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2789,
-  "lastUpdated": "2026-12-01",
-  "lastSyncedAt": "2026-12-01T11:54:33.292Z",
-  "warDay": 277,
-  "summary": "Tensions escalate in the Strait of Hormuz with reports of mine attacks on tankers and US defensive strikes, while the Israel-Hezbollah conflict continues in Lebanon, drawing UN scrutiny.",
-  "lastNarrativeUpdate": "2026-12-01",
+  "updateSequence": 2790,
+  "lastUpdated": "2026-12-02",
+  "lastSyncedAt": "2026-12-02T10:40:34.385Z",
+  "warDay": 278,
+  "summary": "Tensions in the Strait of Hormuz escalate as U.S. forces intercept Iranian sea drones attempting to lay mines, while diplomatic positioning continues over potential Israeli military actions against Iran.",
+  "lastNarrativeUpdate": "2026-12-02",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No active ceasefire or de-escalation efforts are reported between key actors."
+    "summary": "No active ceasefire is in place as maritime confrontations and blockade enforcement continue in the Persian Gulf region."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 90
+        "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.8,
-        "aggression": 0.7
+        "precision": 0.88,
+        "aggression": 0.65
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 80
+        "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.5,
-        "aggression": 0.8
+        "precision": 0.82,
+        "aggression": 0.68
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 65
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.3,
-        "aggression": 0.9
+        "precision": 0.55,
+        "aggression": 0.75
       }
     }
   },
   "global": {
-    "nuclearIndex": 30,
-    "escalationLevel": 85,
-    "oilDisruption": 90,
-    "tradeImpact": 80,
-    "sanctionsPressure": 64,
+    "nuclearIndex": 64,
+    "escalationLevel": 78,
+    "oilDisruption": 68,
+    "tradeImpact": 63,
+    "sanctionsPressure": 66,
     "globalPressure": 84,
-    "allianceInfluence": 51
+    "allianceInfluence": 73
   },
   "alliance": {
-    "russiaIntelSupport": false,
-    "chinaEconomicSupport": false,
+    "russiaIntelSupport": true,
+    "chinaEconomicSupport": true,
     "s400Active": false,
     "mosaicDefense": false,
     "unscShield": true
   },
   "recentEvents": [
     {
-      "date": "Nov 29",
-      "text": "Blasts reported in southern Iran, cause unknown.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn0gHAAUFVX3lxTFA1bGxkYUFYZGFpSGlPOGw2bzVkVlN5TWRNeDhqWktaa3pnYlBoaVROU29iQ0EtTTZqVjNSSmc2TkY4WUY0d0VJYm15bFhYSk1vQUJJVFE5TGhiQnJTZmozbXpZUWZnTGxDQU1lNHl2RVl0QUxDU2wwRGJkVXBVVTg2dXV4RlI1cVBCMmF2cGF5RGJVS1V2dEJ1eU1rUUR1ZE14SmVFTFFNZ3owWFRlRHZIbWRrdGNZODl6MVdQWVROOQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2789
-    },
-    {
-      "date": "Nov 29",
-      "text": "IRGC claims a third tanker was hit by a mine near the Strait of Hormuz.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2789
-    },
-    {
-      "date": "Recent",
-      "text": "US conducted defensive strikes on Iranian targets in the Strait of Hormuz.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMimgFBVV95cUxOSlZQOGFnNWxyTG91ZkxGMkdDdlNhd1RuRUZzblYtZGxfOGpReXI2cE5oazAzZkFQRW96Y3VrUkdfenVFWWtPS1BfaFBYYWQ1WVBMVmpuaTZuU3llOGZNMF85QnVGRHAwZlphVWVoaDFiZWhoMWVjalhyTE5na3BVWjVHcmIyWDFoU0FnU2ZBaFZyOE5GRGJqQzdR?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "AP News",
-      "latestSinceUpdate": 2789
-    },
-    {
-      "date": "Recent",
-      "text": "Iran reportedly attacking tugboats in the Strait of Hormuz.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2789
-    },
-    {
-      "date": "Recent",
-      "text": "Iran reports three tankers hit naval mines near the Strait of Hormuz.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMisgFBVV95cUxPX0F2OTdEd21jeGJpVHFLWjZ5YkE1UG5iVEtlVEVlNDBWT2V1b0JPS3N0SWlxbzdjbmtpLWNtc0hEZzM2bHBGdUw5aHQ3TnRSdXJlRnNmYk5sVVRLLUpPTnhJTHJLME9UeExXcmRUUDgzX215cEk0OWFGOXM2WkRxNmtSSHFNbWJ1UnctdFpQRm9WNUJUZ1UzeXZIemJYeFcwZm1RSzJ3bEJpYVhJRXBuaDJ3?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2789
-    },
-    {
-      "date": "Recent",
-      "text": "US forces destroyed an Iranian sea drone attempting to lay mines in the Strait of Hormuz.",
+      "date": "Dec 01",
+      "text": "U.S. military forces destroy an Iranian Revolutionary Guard sea drone attempting to lay mines in the Strait of Hormuz.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMitAFBVV95cUxQNlhNazFVb1hIcFVyaXdEVGo4WlZkSjNnYzZXbUtmNE9Rd2ZGdzdyTHVjSFhVcE1ZcEowdlI2TUFMaGZhMWJPcFdSdUItZFJ3Z0x5bkgtbmcwOEVEUWRSZFotUUtXVTNZVzl0a2Q4Vl8zNnRLVl94OGJwcnZZbkpYVVdfRU1Pa2ttM1lWMGlSZmV0S1Jub1p4c0VvbXlfYlA1OE44dGZHMmZRYU9qUVZyZmg3QXHSAboBQVVfeXFMUEN2bkV0WXh4Z1ZpRG5qX1RTeHQ1TEdEd25tcXZOanRqZ3JjUy01S3ZZNmMwa3FzZk1QYzJlVERlM0RXZXdzM0Z6ekFZTnZIVEkyV2o5X29naEpVbE5tZ08ySzNCZEJlQldnZmdqRk1HMTk1WHZId3RFX1lWRXNKcmJDZ1hwQzZSNERkQkZPb1hWVnZyS3k2Y2JMUnN5UElmZmdHa2dtSDhuZXVRck5oSG9vMENfSjdyS2pB?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Fox News",
-      "latestSinceUpdate": 2789
+      "latestSinceUpdate": 2790
+    },
+    {
+      "date": "Dec 01",
+      "text": "Iranian officials state plans are underway to counter the U.S. maritime blockade as domestic energy shortages persist.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2790
+    },
+    {
+      "date": "Dec 01",
+      "text": "U.S. President Trump indicates opposition to an immediate Israeli strike on Iran until a new government is formed.",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxPX3hwQm9CXzRsOGwtSlJFUHNjTEUwa1FTbW1zNlhpU043TTRUYnVfektoVUlZUklSbXdKM0REc0ZJVDFOZDJ2WDB6T3NLMkNkQmhfZVJvVjRrb1BnZl93UEcwR04xdWhtMHFQcFZOYUt3dWtTQnBydndtdzBaOEV4SmVJRkpKRXhZZnBQYVdMdVNiS0hmWC1BTl8xTV82RzNYOFZSQ0JLbllldDFnS1Z2WlZTSnJid9IBuwFBVV95cUxNS29SQmlPSXRYOGMtTWI5X3lLTG5lLTlwbnpIV3c0VXpQQW00VUI5UmdRU0FHMVd4V3lZZDRvQWplUDJsbHlILTN2T3lVekJmX2RxUzhOSGZRcmM5Y2NWVk1EdkRmZkx1R0ltRnRHWGFrYVM4SDNCZ29kSnJUbU9jOGxGa29EaF83TnNxRk8zMVdDUkJ0TVp2YlNTSXNFSk4yc0lMc3VTNWVKc1FpajVpUGJSODlBY1FVbjRJ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Times of Israel",
+      "latestSinceUpdate": 2790
+    },
+    {
+      "date": "Dec 01",
+      "text": "A United Nations investigation report accuses Israel and Hezbollah of war crimes during the conflict in Lebanon.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTFA4NHdYQzRfaU9pQUh1WklIOGt3aGt6VVhsRXhmaUpnOEQzNi1HRjFiSlE0ZTF6MEdzV1YzTnN5YktTZ2ZReExiNUlFMXdVVURyN0s1LVFfMjhybm8?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2790
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
@@ -122,7 +106,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "unavailable"
+      "status": "ok (3 country baselines)"
     },
     {
       "source": "Our World in Data",
@@ -139,25 +123,32 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "Iran's Actions/Perspective",
-      "headline": "Iran Escalates Hormuz Tensions and Unveils New Drones",
-      "summary": "Iran has reportedly engaged in mine-laying activities and attacks on tugboats in the Strait of Hormuz, while also unveiling new 'troop killer' drones. Tehran threatens severe economic consequences if the US escalates conflict.",
+      "perspective": "United States",
+      "headline": "Securing Maritime Transit",
+      "summary": "U.S. operations focus on keeping key shipping lanes open and disrupting offensive naval activities, such as mine-laying attempts by the IRGC. Washington maintains diplomatic pressure while discouraging unilateral escalations that could destabilize the region further.",
       "tone": "defiant",
-      "latestSinceUpdate": 2789
+      "latestSinceUpdate": 2790
     },
     {
-      "perspective": "US Actions/Perspective",
-      "headline": "US Responds to Iranian Aggression in Hormuz Amid Policy Debates",
-      "summary": "The US has conducted defensive strikes against Iranian targets and destroyed an Iranian sea drone attempting to lay mines in the Strait of Hormuz. President Trump is reportedly weighing further strikes on Iran, contingent on Israeli government changes.",
+      "perspective": "Iran",
+      "headline": "Resisting Economic Blockade",
+      "summary": "Tehran contends with severe economic impacts and domestic electricity shortages resulting from the U.S. naval blockade. Military officials emphasize readiness to execute countermeasures against ongoing maritime restrictions.",
       "tone": "strained",
-      "latestSinceUpdate": 2789
+      "latestSinceUpdate": 2790
     },
     {
-      "perspective": "Israel-Lebanon Conflict / International Scrutiny",
-      "headline": "UN Accuses Israel of War Crimes Amid Ongoing Lebanon Conflict",
-      "summary": "A UN investigation has accused Israel of committing war crimes, including murder and forcible transfer, in its conflict with Hezbollah in Lebanon. The report highlights the severe humanitarian impact of the ongoing hostilities.",
+      "perspective": "Israel",
+      "headline": "Strategic Deliberations Amid Political Shifts",
+      "summary": "Israeli leadership weighs potential military actions against Iranian targets while coordinating with international allies. Domestic political transitions and international scrutiny regarding past operations shape current security calculus.",
+      "tone": "anxious",
+      "latestSinceUpdate": 2790
+    },
+    {
+      "perspective": "International / UN",
+      "headline": "Accountability and Economic Spillover",
+      "summary": "International bodies press for accountability regarding alleged war crimes in Lebanon while monitoring disruptions to energy shipping through the Strait of Hormuz. Observers note that secondary actors continue to navigate or benefit from restricted trade flows.",
       "tone": "skeptical",
-      "latestSinceUpdate": 2789
+      "latestSinceUpdate": 2790
     }
   ]
 });
