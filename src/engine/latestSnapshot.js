@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2793,
+  "updateSequence": 2794,
   "lastUpdated": "2026-12-04",
-  "lastSyncedAt": "2026-12-04T17:05:12.221Z",
+  "lastSyncedAt": "2026-12-04T23:49:59.123Z",
   "warDay": 280,
-  "summary": "Strait of Hormuz shipping faces ongoing attacks and sea mine hazards as diplomatic restraint delays an Israeli strike on Iran, while internal unrest unfolds in Lebanon over Hezbollah's weapons.",
+  "summary": "Strait of Hormuz maritime clashes continue with reported U.S. aircraft losses and tanker mine strikes, while diplomatic positioning persists amid debate over potential Israeli strikes.",
   "lastNarrativeUpdate": "2026-12-04",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No durable ceasefire signal was detected across the latest source mix."
+    "summary": "No active ceasefire is in place as kinetic engagements continue in the Strait of Hormuz and regional friction persists."
   },
   "actorOverrides": {
     "usa": {
@@ -19,7 +19,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.52
+        "aggression": 0.65
       }
     },
     "israel": {
@@ -28,26 +28,26 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.65
+        "aggression": 0.7
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 74
+        "militaryPower": 65
       },
       "behavior": {
-        "precision": 0.58,
-        "aggression": 0.7
+        "precision": 0.55,
+        "aggression": 0.75
       }
     }
   },
   "global": {
-    "nuclearIndex": 62,
-    "escalationLevel": 71,
+    "nuclearIndex": 45,
+    "escalationLevel": 78,
     "oilDisruption": 68,
-    "tradeImpact": 62,
-    "sanctionsPressure": 65,
-    "globalPressure": 81,
+    "tradeImpact": 63,
+    "sanctionsPressure": 66,
+    "globalPressure": 84,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,58 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 04",
-      "text": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+      "date": "Dec 03",
+      "text": "A U.S. F-16 fighter jet goes down near the Strait of Hormuz, and the pilot is safely rescued.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2794
+    },
+    {
+      "date": "Dec 03",
+      "text": "Iran claims additional oil tankers have struck sea mines in the Strait of Hormuz despite U.S. military escort operations.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2793
+      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2794
     },
     {
-      "date": "Dec 04",
-      "text": "Iran insists on peaceful resolution to end war, Pezeshkian tells ECO summit",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEE?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2793
+      "date": "Dec 03",
+      "text": "Reports emerge that U.S. President Trump is weighing new military strikes on Iran as Israeli officials press for further action.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2794
     },
     {
-      "date": "Dec 04",
-      "text": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2793
-    },
-    {
-      "date": "Dec 04",
-      "text": "Iran Update, December 3, 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMihAFBVV95cUxPdmJZTnJubTRBLW9Kd291Q0pnclRTa3RsaTJPdUFSanRLdWNObDBBMTdCRG4tYjhsSTNwVEdtOW9tdnFpZW8tRGNTRmpOUXVnQlNDVlRHY3E2cG54QTJRWUR6Y2h6cTR5Y1J5eXBzc0kzTG5ycTV4cmhBRDhXREVITnBwOEQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Institute for the Study of War",
-      "latestSinceUpdate": 2793
-    },
-    {
-      "date": "Dec 04",
-      "text": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiywFBVV95cUxQdW9kRTR1RzZIUS1oOVJrNnJGcXVab25xSHNodWg0NkRnajJrUk9YdkRRUXdENG5FaFlLQlk4bGtOREhGRFpULXV1TlRQYnpNRVU0VU5td3J1dW1RN3JRUVVIOExfVXNKTGFtdThIUkFFNDNNODNEM1FNdVYta05yZTdOekJiaFFqSHZSeE1KT0FDTXZYRkRJZGp5RHN6RjhQN1U0WXNsa0FjeGtkNGRIbjVLUWhyR3pRbklsSC00Z0hZTll2UnVpbGNSSdIB0AFBVV95cUxQcTFrY2tHRWdtSy1aeXVydmhjRnpsaGR5ZnYyU3pWbkhrU1c5Y2hEQ3lxTWZJMjRlTGxYeFczVUZWblltR01Gcm9EZWZYMEstLUtPMmFEd1lleFJrc19MUU1QZDBNMjBVN1Rkd3dJNDE2UUZ1SVVWVy1pZkZaMHl6b2hzeHRxR1FjeTFPMHlPeEsxOHNYd1VzSWZWd0wzSU1FSW56cUx4S2JnV2pPOW1pQUhEZ2w0ZFRYSGxhdGYtNE9MMTRDcVltNDNNVFBCVjRR?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "PBS",
-      "latestSinceUpdate": 2792
-    },
-    {
-      "date": "Dec 04",
-      "text": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Axios",
-      "latestSinceUpdate": 2793
+      "date": "Dec 03",
+      "text": "A U.N. investigation report alleges Israel committed war crimes in Lebanon, drawing a strong response from the IDF.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2794
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
@@ -122,7 +106,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "unavailable"
+      "status": "ok (3 country baselines)"
     },
     {
       "source": "Our World in Data",
