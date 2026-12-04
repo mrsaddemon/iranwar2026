@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2791,
-  "lastUpdated": "2026-12-03",
-  "lastSyncedAt": "2026-12-03T12:55:54.747Z",
-  "warDay": 279,
+  "updateSequence": 2792,
+  "lastUpdated": "2026-12-04",
+  "lastSyncedAt": "2026-12-04T08:16:38.394Z",
+  "warDay": 280,
   "summary": "Strait of Hormuz shipping faces ongoing attacks and sea mine hazards as diplomatic restraint delays an Israeli strike on Iran, while internal unrest unfolds in Lebanon over Hezbollah's weapons.",
-  "lastNarrativeUpdate": "2026-12-03",
+  "lastNarrativeUpdate": "2026-12-04",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 21,
-    "summary": "No formal ceasefire is in place as maritime attacks continue in the Persian Gulf and military operations persist."
+    "summary": "No durable ceasefire signal was detected across the latest source mix."
   },
   "actorOverrides": {
     "usa": {
@@ -59,42 +59,58 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 02",
-      "text": "An LNG tanker was struck by a projectile in the Strait of Hormuz amid continuing maritime disruptions.",
+      "date": "Dec 04",
+      "text": "Iran Update, December 2, 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMihAFBVV95cUxQRzB5Ql9oNFRRelp1T0hBY0NJTVZ0MWJlb1pEU3JMM01UckN2T3YwU2Z0czlyb0tJcVdDMC1GZlBva2hHUDRVZWdzZUVRbzB6SDB4bU9WdnZTMEpDckNod0pvUFkzakUwUzh4RDRvc25CVlE2dDVubWdhZnlYckRkUFBScHE?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Institute for the Study of War",
+      "latestSinceUpdate": 2792
+    },
+    {
+      "date": "Dec 04",
+      "text": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2791
+      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2792
     },
     {
-      "date": "Dec 02",
-      "text": "U.S. officials report that Israeli Prime Minister Netanyahu backed off from a strike on Iran after lacking U.S. support and calls from Washington to await a new Israeli government.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxPX3hwQm9CXzRsOGwtSlJFUHNjTEUwa1FTbW1zNlhpU043TTRUYnVfektoVUlZUklSbXdKM0REc0ZJVDFOZDJ2WDB6T3NLMkNkQmhfZVJvVjRrb1BnZl93UEcwR04xdWhtMHFQcFZOYUt3dWtTQnBydndtdzBaOEV4SmVJRkpKRXhZZnBQYVdMdVNiS0hmWC1BTl8xTV82RzNYOFZSQ0JLbllldDFnS1Z2WlZTSnJid9IBuwFBVV95cUxNS29SQmlPSXRYOGMtTWI5X3lLTG5lLTlwbnpIV3c0VXpQQW00VUI5UmdRU0FHMVd4V3lZZDRvQWplUDJsbHlILTN2T3lVekJmX2RxUzhOSGZRcmM5Y2NWVk1EdkRmZkx1R0ltRnRHWGFrYVM4SDNCZ29kSnJUbU9jOGxGa29EaF83TnNxRk8zMVdDUkJ0TVp2YlNTSXNFSk4yc0lMc3VTNWVKc1FpajVpUGJSODlBY1FVbjRJ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Times of Israel",
-      "latestSinceUpdate": 2791
+      "date": "Dec 04",
+      "text": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The New York Times",
+      "latestSinceUpdate": 2792
     },
     {
-      "date": "Dec 02",
-      "text": "Hezbollah supporters blocked roads and protested in Beirut following a court referral regarding weapons cases.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMimAFBVV95cUxOMzRpZHdETkNnd18xUEFac2g2WnFkeU5lbjRIWUdqWEFKVUFrX2JOWWhpLXNvX0FkVWhYaFRGQXNpUXNRbHdrTGFUNDBFdUJwb1RLUUk2NXlfVmZ1blBYTmJhTnFobkZ3dlBjZ2I0Y0dnYmx6bks0UTNFU3IzRkE4SVMxWGRaNDBreDBiUTk2dVhvQWp3RlQwaw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "France 24",
-      "latestSinceUpdate": 2791
+      "date": "Dec 04",
+      "text": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "CBS News",
+      "latestSinceUpdate": 2792
     },
     {
-      "date": "Dec 02",
-      "text": "A U.S. military investigation concluded that air defenses failed to detect an Iranian drone that resulted in six troop fatalities in Kuwait.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMi0gFBVV95cUxPSHh2UlhvbXo4QXI4aGhqX0xTaTREQi1SeDJLeDNOTE8yN0MyWHRyNE00b1pJcWZlQlh1b1BYZEVoLTFLOVdfYV96S1BiUzZXMjJVcHYtem9xOWlxTFVSMTQxZE1YbFN2MHpJUkdRaFp5T0FFeFo3TmxDU3FHZTAtWWRHaVdHV3lXYXRuNnhkNkZiOEVFSHpZYWRJRk5TekNQbDJuaDEyQ1FpLVlpZ1BHNHZ2aElqZHpyTDJIR2xNWElDYjl1MlF5MjRwRUZKbGV4ZXc?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Washington Post",
-      "latestSinceUpdate": 2791
+      "date": "Dec 04",
+      "text": "Trump tells NewsNation Israel strikes on Iran may make sense",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMiggFBVV95cUxOVW1LcERjZW1tMGpkbTJDMWFTblh2T25UVWVVRHgyRUdsLUNhQTFWMG5Lc1hzM3I3WEJ0VzdMTEFhVzNReGtKWDZvRVZYdGF2NWhja01iRUN6aUFiVTk2QkhSU3puSzY3Wk4tdGRhY3VBQ1JOVU5Ea0pyWmNxalNrb25n0gGHAUFVX3lxTFBaZV9vVDg1YXJSODViX1AwNG5sM0JKcmJ6UGVBTS1tY0lpX2ZzV1NvemJXNlVVOXhKVy1EMDJFVldHdlowdXV2MkROZ1B0RzUxTDhYY0VuOVdHR0JCYlJHcWhhMnRqZEljNUFoNllzTUVaRXZncVZocHAxOUhHS29SNzZhNUJyZw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "NewsNation",
+      "latestSinceUpdate": 2792
+    },
+    {
+      "date": "Dec 04",
+      "text": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMiywFBVV95cUxQdW9kRTR1RzZIUS1oOVJrNnJGcXVab25xSHNodWg0NkRnajJrUk9YdkRRUXdENG5FaFlLQlk4bGtOREhGRFpULXV1TlRQYnpNRVU0VU5td3J1dW1RN3JRUVVIOExfVXNKTGFtdThIUkFFNDNNODNEM1FNdVYta05yZTdOekJiaFFqSHZSeE1KT0FDTXZYRkRJZGp5RHN6RjhQN1U0WXNsa0FjeGtkNGRIbjVLUWhyR3pRbklsSC00Z0hZTll2UnVpbGNSSdIB0AFBVV95cUxQcTFrY2tHRWdtSy1aeXVydmhjRnpsaGR5ZnYyU3pWbkhrU1c5Y2hEQ3lxTWZJMjRlTGxYeFczVUZWblltR01Gcm9EZWZYMEstLUtPMmFEd1lleFJrc19MUU1QZDBNMjBVN1Rkd3dJNDE2UUZ1SVVWVy1pZkZaMHl6b2hzeHRxR1FjeTFPMHlPeEsxOHNYd1VzSWZWd0wzSU1FSW56cUx4S2JnV2pPOW1pQUhEZ2w0ZFRYSGxhdGYtNE9MMTRDcVltNDNNVFBCVjRR?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "PBS",
+      "latestSinceUpdate": 2792
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (16 headlines)"
     },
     {
       "source": "GDELT",
@@ -106,7 +122,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "unavailable"
+      "status": "ok (3 country baselines)"
     },
     {
       "source": "Our World in Data",
