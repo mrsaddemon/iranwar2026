@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2794,
-  "lastUpdated": "2026-12-04",
-  "lastSyncedAt": "2026-12-04T23:49:59.123Z",
-  "warDay": 280,
-  "summary": "Strait of Hormuz maritime clashes continue with reported U.S. aircraft losses and tanker mine strikes, while diplomatic positioning persists amid debate over potential Israeli strikes.",
-  "lastNarrativeUpdate": "2026-12-04",
+  "updateSequence": 2795,
+  "lastUpdated": "2026-12-05",
+  "lastSyncedAt": "2026-12-05T04:46:01.305Z",
+  "warDay": 281,
+  "summary": "Strait of Hormuz shipping disruptions persist alongside escalating regional skirmishes and political friction in Lebanon, even as diplomatic signals emerge from Washington and Tehran.",
+  "lastNarrativeUpdate": "2026-12-05",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No active ceasefire is in place as kinetic engagements continue in the Strait of Hormuz and regional friction persists."
+    "summary": "No formal ceasefire or cessation of hostilities is currently active between the warring parties."
   },
   "actorOverrides": {
     "usa": {
@@ -18,7 +18,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 92
       },
       "behavior": {
-        "precision": 0.85,
+        "precision": 0.84,
         "aggression": 0.65
       }
     },
@@ -27,28 +27,28 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.7
+        "precision": 0.86,
+        "aggression": 0.62
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 65
+        "militaryPower": 64
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.75
+        "precision": 0.52,
+        "aggression": 0.71
       }
     }
   },
   "global": {
-    "nuclearIndex": 45,
-    "escalationLevel": 78,
+    "nuclearIndex": 48,
+    "escalationLevel": 74,
     "oilDisruption": 68,
-    "tradeImpact": 63,
+    "tradeImpact": 62,
     "sanctionsPressure": 66,
-    "globalPressure": 84,
-    "allianceInfluence": 73
+    "globalPressure": 82,
+    "allianceInfluence": 68
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -59,42 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 03",
-      "text": "A U.S. F-16 fighter jet goes down near the Strait of Hormuz, and the pilot is safely rescued.",
+      "date": "Dec 05",
+      "text": "A US F-16 fighter jet went down near the Strait of Hormuz, with the pilot safely recovered.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Google News",
-      "latestSinceUpdate": 2794
+      "latestSinceUpdate": 2795
     },
     {
-      "date": "Dec 03",
-      "text": "Iran claims additional oil tankers have struck sea mines in the Strait of Hormuz despite U.S. military escort operations.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?hl=en-US&gl=US&ceid=US:en",
+      "date": "Dec 05",
+      "text": "An LNG carrier was struck by a projectile in the Strait of Hormuz amid ongoing commercial shipping hazards.",
+      "severity": "critical",
+      "sourceUrl": null,
       "sourceName": "Google News",
-      "latestSinceUpdate": 2794
+      "latestSinceUpdate": 2795
     },
     {
-      "date": "Dec 03",
-      "text": "Reports emerge that U.S. President Trump is weighing new military strikes on Iran as Israeli officials press for further action.",
+      "date": "Dec 05",
+      "text": "Hezbollah supporters and Lebanese troops clashed amid protests over government moves regarding an explosives case.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News",
-      "latestSinceUpdate": 2794
+      "latestSinceUpdate": 2795
     },
     {
-      "date": "Dec 03",
-      "text": "A U.N. investigation report alleges Israel committed war crimes in Lebanon, drawing a strong response from the IDF.",
-      "severity": "warning",
+      "date": "Dec 05",
+      "text": "Iranian leadership stated readiness for dialogue while maintaining firm conditions for ending the conflict.",
+      "severity": "info",
       "sourceUrl": null,
       "sourceName": "Google News",
-      "latestSinceUpdate": 2794
+      "latestSinceUpdate": 2795
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
@@ -124,24 +124,24 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "narratives": [
     {
       "perspective": "United States",
-      "headline": "Caution and deterrence in the Gulf",
-      "summary": "Washington maintains defensive postures in the region while advising restraint regarding unilateral strikes on Iran pending political transitions in Israel. At the same time, military reviews address air defense vulnerabilities following recent casualties.",
-      "tone": "anxious",
-      "latestSinceUpdate": 2791
-    },
-    {
-      "perspective": "Israel",
-      "headline": "Domestic political transition delays military calculations",
-      "summary": "Israeli leadership weighs strategic options against Iran while navigating a domestic political transition. Observers and officials monitor whether a new government will precede renewed direct military escalation.",
-      "tone": "skeptical",
-      "latestSinceUpdate": 2791
+      "headline": "Defending Maritime Commerce and Deterrence",
+      "summary": "Washington maintains that military operations in the region are necessary to protect international shipping lanes and counter Iranian escalation. Officials continue to balance defensive postures with assessments of potential future strikes.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2795
     },
     {
       "perspective": "Iran",
-      "headline": "Sustained pressure on maritime routes",
-      "summary": "Iranian forces and aligned actors continue to contest shipping lanes in the Strait of Hormuz through projectile strikes and sea mines. Tehran maintains its posture despite international naval escorts and economic hedging by regional states.",
-      "tone": "defiant",
-      "latestSinceUpdate": 2791
+      "headline": "Resistance to Foreign Pressure and Openness to Conditional Talks",
+      "summary": "Tehran asserts its defensive stance in the Persian Gulf and Strait of Hormuz while signaling a theoretical willingness to engage in diplomatic dialogue on its own terms. Domestic and regional allied networks continue to exert pressure on adversary positions.",
+      "tone": "skeptical",
+      "latestSinceUpdate": 2795
+    },
+    {
+      "perspective": "Regional/Lebanon",
+      "headline": "Spillover Pressures and Domestic Instability",
+      "summary": "Internal tensions in Lebanon involving Hezbollah and state security forces reflect the broader strain of the regional conflict. Local actors navigate heightened friction amidst ongoing security incidents.",
+      "tone": "anxious",
+      "latestSinceUpdate": 2795
     }
   ]
 });

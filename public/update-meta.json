@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2794,
-  "lastUpdated": "2026-12-04",
-  "lastSyncedAt": "2026-12-04T23:49:59.123Z",
-  "warDay": 280,
+  "updateSequence": 2795,
+  "lastUpdated": "2026-12-05",
+  "lastSyncedAt": "2026-12-05T04:46:01.305Z",
+  "warDay": 281,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No active ceasefire is in place as kinetic engagements continue in the Strait of Hormuz and regional friction persists."
+    "summary": "No formal ceasefire or cessation of hostilities is currently active between the warring parties."
   }
 }
