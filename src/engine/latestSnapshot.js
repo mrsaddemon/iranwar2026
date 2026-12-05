@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2796,
+  "updateSequence": 2797,
   "lastUpdated": "2026-12-05",
-  "lastSyncedAt": "2026-12-05T13:50:37.515Z",
+  "lastSyncedAt": "2026-12-05T21:35:17.512Z",
   "warDay": 281,
-  "summary": "Fighting around the Strait of Hormuz reaches its highest intensity since the summer following the downing of a US F-16 fighter jet and ongoing regional strikes.",
+  "summary": "Tensions in the Middle East persist as tankers remain ablaze in the Strait of Hormuz following a downed US F-16 and ongoing diplomatic maneuvers involving US, Qatari, and UAE officials.",
   "lastNarrativeUpdate": "2026-12-05",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No active ceasefire is in place as kinetic operations intensify in the Strait of Hormuz and regional diplomatic efforts face friction."
+    "summary": "No active ceasefire is in place between US-led forces and Iran, with ongoing military engagements and shipping disruptions in the Strait of Hormuz."
   },
   "actorOverrides": {
     "usa": {
@@ -18,7 +18,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.88,
+        "precision": 0.85,
         "aggression": 0.65
       }
     },
@@ -27,28 +27,28 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.72
+        "precision": 0.82,
+        "aggression": 0.7
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 62
+        "militaryPower": 68
       },
       "behavior": {
-        "precision": 0.52,
+        "precision": 0.55,
         "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 48,
-    "escalationLevel": 78,
-    "oilDisruption": 65,
-    "tradeImpact": 61,
+    "nuclearIndex": 58,
+    "escalationLevel": 72,
+    "oilDisruption": 82,
+    "tradeImpact": 72,
     "sanctionsPressure": 66,
-    "globalPressure": 83,
-    "allianceInfluence": 68
+    "globalPressure": 84,
+    "allianceInfluence": 73
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -60,33 +60,41 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 04",
-      "text": "A US F-16 fighter jet is downed near Iran in the Strait of Hormuz, and the pilot is safely rescued.",
+      "text": "A US F-16 fighter jet crashes near the Strait of Hormuz and the pilot is successfully rescued, while Iran claims the aircraft was downed by friendly fire.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "BBC",
-      "latestSinceUpdate": 2796
+      "sourceUrl": "https://news.google.com/articles/CBMitwFBVV95cUxQM1R1dU9pdTBIQ21HaUlFRmlSV082UC1SNGJQZncyTW8wRl9UQ2Y2aS1vYUZOb1FMUzR5MGlENGtVMW9YcFZyUUZhemw3TVR6MDlxVVlZcnQyWVl4SVlxeWdxdExQSEw2ZGZOOGVRd1V4RWVCS1ZtMVZHMzNmajVYdEtxTkw5RWlodEo1U0V2eWs1U3ctNUpiNERiWHRFQ1R4WDd1V0hsek5oTVB0ZC1kczNNbGtNYVU?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "CNN",
+      "latestSinceUpdate": 2797
     },
     {
       "date": "Dec 04",
-      "text": "US-Iran military engagements around the Strait of Hormuz escalate to their highest intensity levels since the summer.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Times of Israel",
-      "latestSinceUpdate": 2796
+      "text": "IRGC reports multiple oil tankers ablaze in the Strait of Hormuz amid ongoing shipping disruptions.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2797
     },
     {
       "date": "Dec 04",
-      "text": "Clashes and unrest erupt between Hezbollah supporters and Lebanese troops as domestic tensions rise.",
+      "text": "US Vice President Vance meets with UAE and Qatar officials to discuss regional outreach regarding Iran.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2796
+      "latestSinceUpdate": 2797
+    },
+    {
+      "date": "Dec 04",
+      "text": "Hezbollah supporters block Beirut roads as domestic political tensions rise over weapons cases and state friction.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxQVU1CbHRSb3I4aG1tUjgydlgxQ0xZQm41MHpIakpTZHppUXlQdmFsLXRLLUdlT3I0NS1xNFlYQ1BiaTNtOVkwWnlPWWlZWlFub0wzZHBhbXFjNWVtbTd4MnFXbmptRkxnMFM1Q3hsUVhXTHVQZ2ZnVC1xSDZVV0l2QlExM0xrUkdSUXRsb0xhZnVlMTVKS01QT3RBVkVuTHpsZUhhdW5SWWZOMlZnM09sQURBUEJOUQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "NBC News",
+      "latestSinceUpdate": 2797
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (17 headlines)"
     },
     {
       "source": "GDELT",
@@ -98,7 +106,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "ok (3 country baselines)"
+      "status": "unavailable"
     },
     {
       "source": "Our World in Data",
