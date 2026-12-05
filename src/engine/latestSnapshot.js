@@ -1,24 +1,24 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2795,
+  "updateSequence": 2796,
   "lastUpdated": "2026-12-05",
-  "lastSyncedAt": "2026-12-05T04:46:01.305Z",
+  "lastSyncedAt": "2026-12-05T13:50:37.515Z",
   "warDay": 281,
-  "summary": "Strait of Hormuz shipping disruptions persist alongside escalating regional skirmishes and political friction in Lebanon, even as diplomatic signals emerge from Washington and Tehran.",
+  "summary": "Fighting around the Strait of Hormuz reaches its highest intensity since the summer following the downing of a US F-16 fighter jet and ongoing regional strikes.",
   "lastNarrativeUpdate": "2026-12-05",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No formal ceasefire or cessation of hostilities is currently active between the warring parties."
+    "summary": "No active ceasefire is in place as kinetic operations intensify in the Strait of Hormuz and regional diplomatic efforts face friction."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 92
+        "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.84,
+        "precision": 0.88,
         "aggression": 0.65
       }
     },
@@ -27,27 +27,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.86,
-        "aggression": 0.62
+        "precision": 0.85,
+        "aggression": 0.72
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 64
+        "militaryPower": 62
       },
       "behavior": {
         "precision": 0.52,
-        "aggression": 0.71
+        "aggression": 0.68
       }
     }
   },
   "global": {
     "nuclearIndex": 48,
-    "escalationLevel": 74,
-    "oilDisruption": 68,
-    "tradeImpact": 62,
+    "escalationLevel": 78,
+    "oilDisruption": 65,
+    "tradeImpact": 61,
     "sanctionsPressure": 66,
-    "globalPressure": 82,
+    "globalPressure": 83,
     "allianceInfluence": 68
   },
   "alliance": {
@@ -59,42 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 05",
-      "text": "A US F-16 fighter jet went down near the Strait of Hormuz, with the pilot safely recovered.",
+      "date": "Dec 04",
+      "text": "A US F-16 fighter jet is downed near Iran in the Strait of Hormuz, and the pilot is safely rescued.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2795
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2796
     },
     {
-      "date": "Dec 05",
-      "text": "An LNG carrier was struck by a projectile in the Strait of Hormuz amid ongoing commercial shipping hazards.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2795
+      "date": "Dec 04",
+      "text": "US-Iran military engagements around the Strait of Hormuz escalate to their highest intensity levels since the summer.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Times of Israel",
+      "latestSinceUpdate": 2796
     },
     {
-      "date": "Dec 05",
-      "text": "Hezbollah supporters and Lebanese troops clashed amid protests over government moves regarding an explosives case.",
+      "date": "Dec 04",
+      "text": "Clashes and unrest erupt between Hezbollah supporters and Lebanese troops as domestic tensions rise.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2795
-    },
-    {
-      "date": "Dec 05",
-      "text": "Iranian leadership stated readiness for dialogue while maintaining firm conditions for ending the conflict.",
-      "severity": "info",
-      "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2795
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2796
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
