@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2797,
-  "lastUpdated": "2026-12-05",
-  "lastSyncedAt": "2026-12-05T21:35:17.512Z",
-  "warDay": 281,
+  "updateSequence": 2798,
+  "lastUpdated": "2026-12-06",
+  "lastSyncedAt": "2026-12-06T02:41:30.421Z",
+  "warDay": 282,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.08,
     "durationDays": 21,
-    "summary": "No active ceasefire is in place between US-led forces and Iran, with ongoing military engagements and shipping disruptions in the Strait of Hormuz."
+    "summary": "No active ceasefire or cessation of hostilities is in place across the conflict zones."
   }
 }
