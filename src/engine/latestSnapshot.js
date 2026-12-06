@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2798,
+  "updateSequence": 2799,
   "lastUpdated": "2026-12-06",
-  "lastSyncedAt": "2026-12-06T02:41:30.421Z",
+  "lastSyncedAt": "2026-12-06T10:57:30.731Z",
   "warDay": 282,
-  "summary": "Strait of Hormuz maritime and air skirmishes escalate as the IRGC targets tankers and a U.S. F-16 crashes, while regional diplomacy continues at the Doha Forum.",
+  "summary": "International observers continue to monitor ongoing military and diplomatic developments in the Middle East as oil prices hold at $91.63 per barrel.",
   "lastNarrativeUpdate": "2026-12-06",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.2,
     "durationDays": 21,
-    "summary": "No active ceasefire or cessation of hostilities is in place across the conflict zones."
+    "summary": "No formal ceasefire or cessation of hostilities is currently in effect across the primary theater."
   },
   "actorOverrides": {
     "usa": {
@@ -19,7 +19,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.65
+        "aggression": 0.45
       }
     },
     "israel": {
@@ -28,7 +28,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.7
+        "aggression": 0.65
       }
     },
     "iran": {
@@ -37,17 +37,17 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.55,
-        "aggression": 0.75
+        "aggression": 0.6
       }
     }
   },
   "global": {
-    "nuclearIndex": 62,
-    "escalationLevel": 78,
-    "oilDisruption": 68,
-    "tradeImpact": 63,
-    "sanctionsPressure": 66,
-    "globalPressure": 84,
+    "nuclearIndex": 42,
+    "escalationLevel": 68,
+    "oilDisruption": 58,
+    "tradeImpact": 54,
+    "sanctionsPressure": 65,
+    "globalPressure": 79,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 04",
-      "text": "An Air Force F-16 jet crashes into the Strait of Hormuz and the pilot is rescued, with investigations underway regarding potential friendly fire.",
-      "severity": "critical",
+      "date": "Dec 06",
+      "text": "Ongoing regional conflict remains the primary focus of international observers and energy markets.",
+      "severity": "info",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2798
-    },
-    {
-      "date": "Dec 04",
-      "text": "Iran's Revolutionary Guards claim responsibility for hitting five tankers in the Strait of Hormuz amid intensified naval clashes.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "DW.com",
-      "latestSinceUpdate": 2798
-    },
-    {
-      "date": "Dec 04",
-      "text": "Iranian officials at the Doha Forum state that U.S. goals have not been achieved, even as Washington weighs new strikes.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2798
-    },
-    {
-      "date": "Dec 04",
-      "text": "Hezbollah supporters block Beirut roads and launch a new political movement amid escalating domestic tensions over the group's weapons.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxQVU1CbHRSb3I4aG1tUjgydlgxQ0xZQm41MHpIakpTZHppUXlQdmFsLXRLLUdlT3I0NS1xNFlYQ1BiaTNtOVkwWnlPWWlZWlFub0wzZHBhbXFjNWVtbTd4MnFXbmptRkxnMFM1Q3hsUVhXTHVQZ2ZnVC1xSDZVV0l2QlExM0xrUkdSUXRsb0xhZnVlMTVKS01QT3RBVkVuTHpsZUhhdW5SWWZOMlZnM09sQURBUEJOUQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "NBC News",
-      "latestSinceUpdate": 2798
+      "latestSinceUpdate": 2799
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "no recent items"
     },
     {
       "source": "GDELT",
