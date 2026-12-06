@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2799,
+  "updateSequence": 2800,
   "lastUpdated": "2026-12-06",
-  "lastSyncedAt": "2026-12-06T10:57:30.731Z",
+  "lastSyncedAt": "2026-12-06T19:10:23.174Z",
   "warDay": 282,
-  "summary": "International observers continue to monitor ongoing military and diplomatic developments in the Middle East as oil prices hold at $91.63 per barrel.",
+  "summary": "Tensions persist around the Strait of Hormuz amid intensifying regional diplomacy at the Doha Forum, reports of heavy maritime engagements, and an investigation into a downed U.S. F-16 jet.",
   "lastNarrativeUpdate": "2026-12-06",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.2,
+    "confidence": 0.08,
     "durationDays": 21,
-    "summary": "No formal ceasefire or cessation of hostilities is currently in effect across the primary theater."
+    "summary": "No active ceasefire or cessation of hostilities is currently in effect across regional theaters."
   },
   "actorOverrides": {
     "usa": {
@@ -18,8 +18,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.45
+        "precision": 0.84,
+        "aggression": 0.68
       }
     },
     "israel": {
@@ -28,7 +28,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.65
+        "aggression": 0.76
       }
     },
     "iran": {
@@ -37,17 +37,17 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.55,
-        "aggression": 0.6
+        "aggression": 0.65
       }
     }
   },
   "global": {
-    "nuclearIndex": 42,
-    "escalationLevel": 68,
-    "oilDisruption": 58,
-    "tradeImpact": 54,
-    "sanctionsPressure": 65,
-    "globalPressure": 79,
+    "nuclearIndex": 64,
+    "escalationLevel": 74,
+    "oilDisruption": 68,
+    "tradeImpact": 62,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,18 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 06",
-      "text": "Ongoing regional conflict remains the primary focus of international observers and energy markets.",
-      "severity": "info",
+      "date": "Dec 05",
+      "text": "U.S. military investigates potential friendly fire involvement following the crash of an F-16 jet near the Strait of Hormuz.",
+      "severity": "critical",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2799
+      "latestSinceUpdate": 2800
+    },
+    {
+      "date": "Dec 05",
+      "text": "Iranian officials at the Doha Forum assert that the United States has failed to achieve its strategic objectives in the ongoing conflict.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2800
+    },
+    {
+      "date": "Dec 05",
+      "text": "Hezbollah launches a domestic political campaign in Lebanon to defend its presence as internal tensions over its weapons stockpile rise.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2800
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "no recent items"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",

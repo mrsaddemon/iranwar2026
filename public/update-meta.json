@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2799,
+  "updateSequence": 2800,
   "lastUpdated": "2026-12-06",
-  "lastSyncedAt": "2026-12-06T10:57:30.731Z",
+  "lastSyncedAt": "2026-12-06T19:10:23.174Z",
   "warDay": 282,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.2,
+    "confidence": 0.08,
     "durationDays": 21,
-    "summary": "No formal ceasefire or cessation of hostilities is currently in effect across the primary theater."
+    "summary": "No active ceasefire or cessation of hostilities is currently in effect across regional theaters."
   }
 }
