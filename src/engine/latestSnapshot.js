@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2801,
+  "updateSequence": 2802,
   "lastUpdated": "2026-12-07",
-  "lastSyncedAt": "2026-12-07T01:15:26.883Z",
+  "lastSyncedAt": "2026-12-07T09:55:14.983Z",
   "warDay": 283,
-  "summary": "Tensions in the Persian Gulf remain elevated as Strait of Hormuz shipping disruptions, a friendly-fire F-16 incident, and ongoing regional strikes persist amid diplomatic efforts at the Doha Forum.",
+  "summary": "International observers continue to monitor ongoing conflict dynamics in the Middle East amidst sustained high oil prices.",
   "lastNarrativeUpdate": "2026-12-07",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No active ceasefire is in place as military engagements and naval disruptions continue in the Persian Gulf."
+    "summary": "No active ceasefire agreement is currently in place."
   },
   "actorOverrides": {
     "usa": {
@@ -18,8 +18,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.65
+        "precision": 0.85,
+        "aggression": 0.4
       }
     },
     "israel": {
@@ -27,8 +27,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.78
+        "precision": 0.82,
+        "aggression": 0.65
       }
     },
     "iran": {
@@ -37,17 +37,17 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.55,
-        "aggression": 0.7
+        "aggression": 0.6
       }
     }
   },
   "global": {
-    "nuclearIndex": 48,
-    "escalationLevel": 74,
-    "oilDisruption": 68,
-    "tradeImpact": 62,
-    "sanctionsPressure": 66,
-    "globalPressure": 82,
+    "nuclearIndex": 42,
+    "escalationLevel": 68,
+    "oilDisruption": 58,
+    "tradeImpact": 54,
+    "sanctionsPressure": 65,
+    "globalPressure": 79,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 05",
-      "text": "An office tower was hit in Riyadh and multiple oil tankers were reported on fire or struck in the Strait of Hormuz.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2801
-    },
-    {
-      "date": "Dec 06",
-      "text": "A U.S. Air Force F-16 crashed into the Strait of Hormuz following an apparent friendly-fire incident involving another U.S. aircraft, with the pilot successfully rescued.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2801
-    },
-    {
-      "date": "Dec 06",
-      "text": "Regional leaders at the Doha Forum voiced frustration over the ongoing conflict as U.S. and Israeli officials weigh further potential strikes against Iran.",
+      "date": "Dec 07",
+      "text": "Ongoing conflict in the Middle East remains the primary focus of international observers.",
       "severity": "info",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2801
-    },
-    {
-      "date": "Dec 06",
-      "text": "Hezbollah launched a political campaign and supporters blocked roads in Beirut amid rising domestic tensions over its weapons status and south Lebanon strikes.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2801
+      "latestSinceUpdate": 2802
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "no recent items"
     },
     {
       "source": "GDELT",
