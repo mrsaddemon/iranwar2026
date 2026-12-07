@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2800,
-  "lastUpdated": "2026-12-06",
-  "lastSyncedAt": "2026-12-06T19:10:23.174Z",
-  "warDay": 282,
+  "updateSequence": 2801,
+  "lastUpdated": "2026-12-07",
+  "lastSyncedAt": "2026-12-07T01:15:26.883Z",
+  "warDay": 283,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 21,
-    "summary": "No active ceasefire or cessation of hostilities is currently in effect across regional theaters."
+    "summary": "No active ceasefire is in place as military engagements and naval disruptions continue in the Persian Gulf."
   }
 }
