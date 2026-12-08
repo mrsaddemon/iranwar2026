@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2804,
+  "updateSequence": 2805,
   "lastUpdated": "2026-12-08",
-  "lastSyncedAt": "2026-12-08T08:38:33.370Z",
+  "lastSyncedAt": "2026-12-08T20:55:40.247Z",
   "warDay": 284,
   "ceasefire": {
-    "active": false,
-    "status": "none",
-    "confidence": 0.1,
-    "durationDays": 21,
-    "summary": "No active ceasefire is in place as maritime blockades, diplomatic stalemates, and active military engagements continue."
+    "active": true,
+    "status": "active",
+    "confidence": 0.81,
+    "durationDays": 14,
+    "summary": "No formal ceasefire is in effect across the broader theater, though localized talks continue regarding Lebanon."
   }
 }
