@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2805,
-  "lastUpdated": "2026-12-08",
-  "lastSyncedAt": "2026-12-08T20:55:40.247Z",
-  "warDay": 284,
-  "summary": "A ceasefire is currently holding, but the situation remains fragile amid unresolved regional tensions and the risk of renewed escalation.",
-  "lastNarrativeUpdate": "2026-12-08",
+  "updateSequence": 2806,
+  "lastUpdated": "2026-12-09",
+  "lastSyncedAt": "2026-12-09T05:31:28.831Z",
+  "warDay": 285,
+  "summary": "Tensions persist as the US weighs fresh strikes and enforces new sanctions targeting Iranian oil transport amid ongoing Hormuz attacks and strategic debates.",
+  "lastNarrativeUpdate": "2026-12-09",
   "ceasefire": {
-    "active": true,
-    "status": "active",
-    "confidence": 0.81,
+    "active": false,
+    "status": "none",
+    "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No formal ceasefire is in effect across the broader theater, though localized talks continue regarding Lebanon."
+    "summary": "No active ceasefire or truce is currently in place, with military operations and strategic planning continuing."
   },
   "actorOverrides": {
     "usa": {
@@ -19,7 +19,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.6
+        "aggression": 0.65
       }
     },
     "israel": {
@@ -28,27 +28,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.65
+        "aggression": 0.78
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 62
       },
       "behavior": {
         "precision": 0.55,
-        "aggression": 0.58
+        "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 58,
-    "escalationLevel": 38,
-    "oilDisruption": 55,
-    "tradeImpact": 30,
-    "sanctionsPressure": 53,
-    "globalPressure": 57,
-    "allianceInfluence": 73
+    "nuclearIndex": 45,
+    "escalationLevel": 72,
+    "oilDisruption": 68,
+    "tradeImpact": 62,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
+    "allianceInfluence": 68
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -59,50 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 08",
-      "text": "Qatar condemns attack on LNG tanker in Strait of Hormuz as shipping security remains tense.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2805
-    },
-    {
-      "date": "Dec 08",
-      "text": "U.S. unveils new sanctions targeting Iranian oil transport and financial networks.",
+      "date": "Dec 09",
+      "text": "Treasury official Bessent states Iran's economy is collapsing as fresh sanctions target oil transport.",
       "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2805
-    },
-    {
-      "date": "Dec 08",
-      "text": "Chinese experts reportedly install machinery at an Iranian aerospace factory subject to U.S. sanctions.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": "https://news.google.com/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Reuters",
-      "latestSinceUpdate": 2805
+      "latestSinceUpdate": 2806
     },
     {
       "date": "Dec 08",
-      "text": "Israel and Lebanon military delegations schedule meetings to discuss Hezbollah disarmament provisions.",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiXEFVX3lxTFBUUENiQXNMRllUNGQ5QmUzLVJYd0FGcHNITnhNX2s1elNMRS1fZkotN2lDRGU2R1NKWGttYzFzcUI4YTdTbnR3TzRBMmpjSnREMVpmaDRsT1lnVzRS?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Jerusalem Post",
-      "latestSinceUpdate": 2805
-    },
-    {
-      "date": "Dec 08",
-      "text": "CENTCOM confirms a U.S. F-16 jet was downed near Iran due to incorrect targeting by another U.S. aircraft.",
+      "text": "US officials debate strategy as Trump weighs new strikes on Iran and Israel presses for military action.",
       "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2806
+    },
+    {
+      "date": "Dec 07",
+      "text": "CENTCOM confirms a downed US F-16 near Iran was the result of incorrect targeting by another US aircraft.",
+      "severity": "warning",
       "sourceUrl": "https://news.google.com/articles/CBMingFBVV95cUxNUXIwU2w4UUk5aUNVMXgza3diUDVRVHNYbnRyWUdVNUZ4SG5YMEZHTjdIWHhuakh6d0RmWWRDTXI0c2pscWZyVngxaFRscjV0Ulc3WlQyRUNMOWlEMDItLXpCRmtqLVR4YkIzbDVhVW9qelgtLXpzV3NxSkEwQndYMFRwbWZjTWlidzNNTlFWV2xvV2RQX2Q4NTZCZnNKUdIBngFBVV95cUxNcm8wUEN3MkJUSzRTYmN3WWZRWDFtbnZ3aUxnRFh0VHRlelp0a0pHRi1MNko3U1FJTENHcGFnSVlOYXFsTktrSmduY2lEWXlhb2lKaFhsOGVTQ29ydUpEXzlyRy0tdGhYV3lPTDFUdXpHamZhSWE2Z3d1MVJwVzIzMmhvQ2ZNSjhzSVJUVXBxZjVQOHY5Y1FSbFd5N1pvUQ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "DW.com",
-      "latestSinceUpdate": 2805
+      "latestSinceUpdate": 2806
+    },
+    {
+      "date": "Dec 07",
+      "text": "Ongoing attacks continue in the Strait of Hormuz while experts note the broader conflict remains active.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiakFVX3lxTFBqM3NBNjVrM19ZeG5JNWFZX09aUlF1dGpjc1Y1OE1mWThWYUlYUXJPS3EyZnJFdXp5UVk5NHVMd3J3Y2tiY0FfWVM3QUJsdEVUelE3VmtvVE5hVW1kOWxUTXc1TVRFQUw5blE?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Jerusalem Post",
+      "latestSinceUpdate": 2806
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (11 headlines)"
     },
     {
       "source": "GDELT",
@@ -131,25 +123,25 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "Iran & Allies",
-      "headline": "Resisting External Pressure and Blockade",
-      "summary": "Iranian officials maintain that U.S. and allied goals have failed, characterizing the ongoing naval blockade as hostile while calling for regional solidarity against external intervention. Tehran contends it can withstand economic pressures despite tightening financial constraints.",
-      "tone": "defiant",
-      "latestSinceUpdate": 2804
-    },
-    {
-      "perspective": "United States & Israel",
-      "headline": "Enforcing Sanctions and Strategic Patience",
-      "summary": "Washington and Jerusalem emphasize strict enforcement of maritime blockades and sanctions to diminish Iranian revenue, while navigating domestic political transitions and coordinating on regional security arrangements regarding Hezbollah.",
+      "perspective": "United States",
+      "headline": "Balancing Strategic Patience and Sanctions",
+      "summary": "Washington is exercising economic pressure while internal debates continue over the scope of military operations and long-term strategy. Officials emphasize degrading Iran's financial capacity through targeted sanctions.",
       "tone": "skeptical",
-      "latestSinceUpdate": 2804
+      "latestSinceUpdate": 2806
     },
     {
-      "perspective": "Energy Markets",
-      "headline": "Divergence Between Blockade and Surplus",
-      "summary": "Global energy markets exhibit downward price pressures driven by broader surplus concerns, even as physical transit risks and tanker incidents persist in the Strait of Hormuz and Gulf of Oman.",
-      "tone": "anxious",
-      "latestSinceUpdate": 2804
+      "perspective": "Israel",
+      "headline": "Pressing for Decisive Action",
+      "summary": "Israeli leadership urges intensified military measures against Iranian capabilities. Officials argue that active containment requires direct strikes rather than prolonged economic waiting periods.",
+      "tone": "strained",
+      "latestSinceUpdate": 2806
+    },
+    {
+      "perspective": "Iran",
+      "headline": "Resisting Economic Pressure and Maritime Operations",
+      "summary": "Tehran maintains defensive postures and continued maritime actions in the Strait of Hormuz despite mounting economic strain from international sanctions. External technological partnerships continue to provide support.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2806
     }
   ]
 });
