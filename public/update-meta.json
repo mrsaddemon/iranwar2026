@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2807,
-  "lastUpdated": "2026-12-09",
-  "lastSyncedAt": "2026-12-09T19:19:48.993Z",
-  "warDay": 285,
+  "updateSequence": 2808,
+  "lastUpdated": "2026-12-10",
+  "lastSyncedAt": "2026-12-10T08:20:56.175Z",
+  "warDay": 286,
   "ceasefire": {
-    "active": true,
-    "status": "active",
-    "confidence": 0.69,
+    "active": false,
+    "status": "none",
+    "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire is in place between primary belligerents, though diplomatic tracks regarding Lebanon and Hezbollah continue independently."
+    "summary": "No active ceasefire or truce is in place as military planning and regional exchanges continue."
   }
 }
