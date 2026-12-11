@@ -1,7 +1,7 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2809,
+  "updateSequence": 2810,
   "lastUpdated": "2026-12-11",
-  "lastSyncedAt": "2026-12-11T01:40:44.862Z",
+  "lastSyncedAt": "2026-12-11T17:11:06.193Z",
   "warDay": 287,
   "summary": "A ceasefire is currently holding, but the situation remains fragile amid unresolved regional tensions and the risk of renewed escalation.",
   "lastNarrativeUpdate": "2026-12-11",
@@ -10,7 +10,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     "status": "active",
     "confidence": 0.69,
     "durationDays": 14,
-    "summary": "No active ceasefire or truce is currently in place across regional conflict zones."
+    "summary": "No active ceasefire is currently in place across the theater."
   },
   "actorOverrides": {
     "usa": {
@@ -27,27 +27,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.8,
-        "aggression": 0.72
+        "precision": 0.85,
+        "aggression": 0.7
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 65
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.68
+        "precision": 0.52,
+        "aggression": 0.6
       }
     }
   },
   "global": {
     "nuclearIndex": 58,
     "escalationLevel": 38,
-    "oilDisruption": 82,
-    "tradeImpact": 50,
+    "oilDisruption": 75,
+    "tradeImpact": 45,
     "sanctionsPressure": 53,
-    "globalPressure": 61,
+    "globalPressure": 60,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 11",
-      "text": "Iran reports an oil tanker caught fire after hitting a mine east of the Strait of Hormuz.",
+      "date": "Dec 10",
+      "text": "IRGC reports that two 'rogue' tankers exploded in the Strait of Hormuz.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiuAFBVV95cUxQVjBlaEtYZDVORnQyLW9LY3oxQ0RvU3pFNlNKSGdNVm5aa0dfd2RwY3pzcXRhS2s4cTdqRnpqcGRSb3k1NnRDZk5fWTVxLVAzem9qY29PejBEZ2hza3JXLWZDZDN2TnMtbTFWdTNqZTFTOS1NbWxmUjAzb0lNLTJibGpHSk42YS1mMU5RZ2tjQjdiUFlyRnIwMVExWjZwUC1zZlN0a0RNemNzYnY5VU85SUhGYi1PZG44?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2809
+      "sourceUrl": "https://news.google.com/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2810
     },
     {
       "date": "Dec 10",
-      "text": "The U.S. House passes its fourth war powers resolution aimed at ending the conflict with Iran.",
+      "text": "US pushes for increased Hormuz traffic at an industry meeting as shipping volumes remain 80% below pre-war levels.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2809
+      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxNdWlPUlg0VXJyRmVfWFpVZnJIcndYTlhraU1UTTJmNGs3T2V6a3lVY0N6UktkbXdZU25mblpUVWlOUHpEcnBieUZUMEJISFI4UU1yUHJMZzRYZDdWemR5WkpORW41SEVRODMwNk4ycFZuUTlDMElQM3luQ2tmWWZpaEE4aWZ6OXVaN3BIS3hlX29wUGRVdm9uR0hONXljUVZxZVhlVk1NdUpqLVhhWE91bWtPc3pHUQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Times of Israel",
+      "latestSinceUpdate": 2810
     },
     {
-      "date": "Dec 09",
-      "text": "Reports indicate U.S. leadership weighs new strikes on Iran as Israel presses for action amid chemical weapons warnings.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMigAFBVV95cUxPVVhsMGFnUEhueFlmbkpjTEdvbU1LVkxiUk8wVzhQMUZ2QlNfYUo2Nmh4N3dVSzI5ZXByTHpmdU9FNE9HaTloeTBGQU51cHNEbkZ0VEZJZFgxVWdoMFJKdDJkQk00a0Q0VXJlRmQ0RlJKX2RBalV4cy1ZaVVkeFE3bQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2809
-    },
-    {
-      "date": "Dec 08",
-      "text": "Hezbollah faces mounting domestic pressure and confrontation with the Lebanese government as protests continue.",
+      "date": "Dec 10",
+      "text": "Reports indicate top military commanders and senators have raised concerns over long-term strategic fallout and planning regarding the conflict with Iran.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMirwFBVV95cUxNbTRldzdWTHVQdWh6WkRlaXVWcmpqMFgtbDdkMDgwZHpXOFZWOE5jSXdnUGY1alhZUEZmaGJ6YV8zOExYWHY4NXlhSmNCRDkwTjlhX1BSNXJMOVJxcnhQZmN5OF9abFZORUM4a18tTGgwaF9faDNiSDVuSUE5bkdsQmFfRDlkWmdHTVliNUY5SWhBZUtucmE5V2w2ZHF6OC1mUC1mM0R3d3ZrSWZfOVJj0gG0AUFVX3lxTE01WHpwNnJDQURva0plbXFXeWktM1JRLXZ5QndBSXRSRkRtQzBqYXZ6Mk1QS0czR0JkWVdsVk9IbkI1QkdHejEyd005djl5TElwY29lSmRxT0RLTFZrS1ZiNjR0dzZRY0lHa1ROX3h6elYxeWF0QjNTYUtvWXN0UnZ0QWVUX3pCX2Jla2g1dFN3ZjVCZE5JWF9jZGFadklJZTRMQk1aRXY0Z1FZQ2ZMcVVSeHBnSg?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2809
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2810
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",
