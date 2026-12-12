@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2810,
-  "lastUpdated": "2026-12-11",
-  "lastSyncedAt": "2026-12-11T17:11:06.193Z",
-  "warDay": 287,
-  "summary": "A ceasefire is currently holding, but the situation remains fragile amid unresolved regional tensions and the risk of renewed escalation.",
-  "lastNarrativeUpdate": "2026-12-11",
+  "updateSequence": 2811,
+  "lastUpdated": "2026-12-12",
+  "lastSyncedAt": "2026-12-12T08:48:09.638Z",
+  "warDay": 288,
+  "summary": "Tensions persist around the Strait of Hormuz amid tanker explosions and U.S. pressure for increased maritime traffic, while domestic political struggles intensify in Lebanon and Washington debates military actions and oversight.",
+  "lastNarrativeUpdate": "2026-12-12",
   "ceasefire": {
-    "active": true,
-    "status": "active",
-    "confidence": 0.69,
+    "active": false,
+    "status": "none",
+    "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire is currently in place across the theater."
+    "summary": "No active ceasefire or truce is currently in place as naval confrontations and strikes continue."
   },
   "actorOverrides": {
     "usa": {
@@ -18,7 +18,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.82,
+        "precision": 0.85,
         "aggression": 0.65
       }
     },
@@ -27,27 +27,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.7
+        "precision": 0.88,
+        "aggression": 0.6
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 65
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.52,
-        "aggression": 0.6
+        "precision": 0.55,
+        "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 58,
-    "escalationLevel": 38,
-    "oilDisruption": 75,
-    "tradeImpact": 45,
-    "sanctionsPressure": 53,
-    "globalPressure": 60,
+    "nuclearIndex": 78,
+    "escalationLevel": 74,
+    "oilDisruption": 65,
+    "tradeImpact": 60,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,27 +60,35 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 10",
-      "text": "IRGC reports that two 'rogue' tankers exploded in the Strait of Hormuz.",
+      "text": "IRGC reports two rogue tankers exploded in the Strait of Hormuz as shipowners face continued security risks.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2810
+      "latestSinceUpdate": 2811
     },
     {
       "date": "Dec 10",
-      "text": "US pushes for increased Hormuz traffic at an industry meeting as shipping volumes remain 80% below pre-war levels.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxNdWlPUlg0VXJyRmVfWFpVZnJIcndYTlhraU1UTTJmNGs3T2V6a3lVY0N6UktkbXdZU25mblpUVWlOUHpEcnBieUZUMEJISFI4UU1yUHJMZzRYZDdWemR5WkpORW41SEVRODMwNk4ycFZuUTlDMElQM3luQ2tmWWZpaEE4aWZ6OXVaN3BIS3hlX29wUGRVdm9uR0hONXljUVZxZVhlVk1NdUpqLVhhWE91bWtPc3pHUQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Times of Israel",
-      "latestSinceUpdate": 2810
-    },
-    {
-      "date": "Dec 10",
-      "text": "Reports indicate top military commanders and senators have raised concerns over long-term strategic fallout and planning regarding the conflict with Iran.",
+      "text": "U.S. leadership weighs potential new strikes against Iran while urging industry stakeholders to increase shipping traffic through Hormuz.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2810
+      "latestSinceUpdate": 2811
+    },
+    {
+      "date": "Dec 10",
+      "text": "Intensifying political and existential confrontation between Hezbollah and the Lebanese government unfolds inside Lebanon.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2811
+    },
+    {
+      "date": "Dec 10",
+      "text": "Casualty counts rise following a prior Iranian drone attack on a U.S. base in Kuwait, prompting congressional scrutiny over military actions.",
+      "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2811
     }
   ],
   "sourceStatuses": [
@@ -98,7 +106,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "ok (3 country baselines)"
+      "status": "unavailable"
     },
     {
       "source": "Our World in Data",
@@ -116,31 +124,31 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "narratives": [
     {
       "perspective": "United States",
-      "headline": "Strategic Reinforcement and Nuclear Prevention",
-      "summary": "Washington maintains that military presence must be sustained to prevent Iran from acquiring a nuclear weapon, despite internal congressional pushback and questions regarding the definition of victory. Lawmakers continue to debate war powers while military leadership reviews operational readiness.",
+      "headline": "Maintaining Deterrence and Securing Shipping",
+      "summary": "Washington maintains that military presence and pressure are necessary to prevent Iran from acquiring a nuclear weapon and to secure vital energy transit lanes. Officials are pressing commercial shipowners to resume normal operations in the Strait of Hormuz despite ongoing security threats.",
       "tone": "strained",
-      "latestSinceUpdate": 2809
-    },
-    {
-      "perspective": "Israel",
-      "headline": "Pressing for Decisive Action",
-      "summary": "Israeli defense officials and political figures advocate for continued aggressive measures against regional threats, highlighting chemical weapon concerns and discussing post-conflict security architecture. Cooperation with allied strikes remains a central priority.",
-      "tone": "defiant",
-      "latestSinceUpdate": 2809
+      "latestSinceUpdate": 2811
     },
     {
       "perspective": "Iran",
-      "headline": "Condemning External Escalation",
-      "summary": "Tehran denounces the ongoing reinforcement of U.S. military forces in the region and points to maritime hazards and economic pressures as evidence of external aggression. Leadership maintains defensive postures while navigating domestic and regional security challenges.",
-      "tone": "skeptical",
-      "latestSinceUpdate": 2809
+      "headline": "Defending Sovereignty Against Economic Pressure",
+      "summary": "Tehran contends that Western naval blockades and economic strangulation risk triggering wider regional escalation. Iranian authorities maintain control over regional deterrence and dismiss external demands regarding maritime transit.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2811
+    },
+    {
+      "perspective": "Israel",
+      "headline": "Calibrating Timing and Regional Threat Response",
+      "summary": "Israeli officials weigh strategic military options against Iran and its regional proxies while balancing calls for immediate action with diplomatic and political developments. Regional security remains on high alert.",
+      "tone": "anxious",
+      "latestSinceUpdate": 2811
     },
     {
       "perspective": "Lebanon",
-      "headline": "Internal Strife and Disarmament Debates",
-      "summary": "Lebanese authorities resist pressure amidst ongoing protests involving Hezbollah, while international brokers debate the viability of shortcutting disarmament efforts. The domestic government struggles to maintain stability under acute regional strain.",
+      "headline": "Internal Political Crisis and State Vulnerability",
+      "summary": "The Lebanese state faces severe internal friction as Hezbollah's protests and confrontation with the government challenge the country's institutional stability. Domestic authorities struggle to maintain governance amid regional spillover.",
       "tone": "anxious",
-      "latestSinceUpdate": 2809
+      "latestSinceUpdate": 2811
     }
   ]
 });
