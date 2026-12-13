@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2812,
+  "updateSequence": 2813,
   "lastUpdated": "2026-12-13",
-  "lastSyncedAt": "2026-12-13T00:37:57.285Z",
+  "lastSyncedAt": "2026-12-13T13:55:21.482Z",
   "warDay": 289,
-  "summary": "Tensions in the Iran war persist as maritime threats expand in the Strait of Hormuz, domestic political pushback grows in the United States, and regional power struggles unfold in Lebanon and Yemen.",
+  "summary": "Tensions persist across the region as oil tankers experience explosions in the Strait of Hormuz, while the U.S. House pursues legislative measures regarding war powers and internal political debates continue in Israel, Lebanon, and Yemen.",
   "lastNarrativeUpdate": "2026-12-13",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire or formal truce is currently in place, with military operations and legislative debates ongoing."
+    "summary": "No active ceasefire agreement is in place as maritime incidents and legislative efforts continue simultaneously."
   },
   "actorOverrides": {
     "usa": {
@@ -18,8 +18,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.62
+        "precision": 0.88,
+        "aggression": 0.52
       }
     },
     "israel": {
@@ -27,27 +27,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.68
+        "precision": 0.85,
+        "aggression": 0.65
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 65
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.7
+        "precision": 0.62,
+        "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 64,
-    "escalationLevel": 72,
+    "nuclearIndex": 48,
+    "escalationLevel": 64,
     "oilDisruption": 58,
-    "tradeImpact": 55,
-    "sanctionsPressure": 66,
-    "globalPressure": 80,
+    "tradeImpact": 53,
+    "sanctionsPressure": 64,
+    "globalPressure": 77,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,35 +60,35 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 12",
-      "text": "IRGC claims two rogue tankers exploded in the Strait of Hormuz amid escalating maritime transit warnings.",
+      "text": "The U.S. House of Representatives passes a fourth war powers resolution aimed at ending the conflict involving Iran.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The New York Times",
+      "latestSinceUpdate": 2813
+    },
+    {
+      "date": "Dec 12",
+      "text": "Multiple oil tankers encounter explosions and reported mine strikes in the Strait of Hormuz, drawing international concern.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2813
+    },
+    {
+      "date": "Dec 12",
+      "text": "A drone attack on the coastguard headquarters in Yemen's Aden leaves four individuals dead.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxNUG1nNWJXd0xGWE5GZDE1ODBjZXhuVVZoRXFGU3VZU2RHc1F4c1RaaHQwTi1HRFFXSVdUV1hwc2dJX0ZvdThfOFFSUElldXpqVjRKLU5lUm1JanJtQ2dQbjZVQ0hiTzExdkxYODl5TGh1RHA4TVNLallKUHVqa0lfaFlBTkpSNVRuOXBPaVJQX2h1NnA2MGhMd2xTbzhmSFBNcUFwQzJ6TlNmQjhRRDZDTzI4clBaYUF2VkdtdkRQd9IBxAFBVV95cUxQaWVjMjRtbVlxam9QTUxQczdyN1FDZnZrQXowbUh6U0ttN1lna0IyQ1FpWmtkRGRPRWtzai0wY2dxeDdvVUpNcG1BS0ZZcktYRzBTYTJZTTJyNjhGZEQ5R0Rjcno1WjhPSkt1d3lqbzNxQlhFRThaLXl3a1hrYWNLeWo2emdEWVVUNUFicmpNOFVjaFJpaXB2ZlZZcU9zdnFmYUFtd1dfRDloRlZFMlNCb21fTFA1VTNEWlZCZ2xMdkx2NUd3?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2812
+      "latestSinceUpdate": 2813
     },
     {
       "date": "Dec 12",
-      "text": "US House backs a resolution seeking to end the ongoing conflict with Iran as lawmakers voice frustration.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2812
-    },
-    {
-      "date": "Dec 12",
-      "text": "A drone attack on the coastguard headquarters in Aden, Yemen, results in four reported fatalities.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2812
-    },
-    {
-      "date": "Dec 11",
-      "text": "Iran escalates Hormuz transit threats to include commercial vessels calling at Israeli ports.",
+      "text": "Protests and political power struggles intensify in Beirut following device blasts and ongoing domestic crises.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2812
+      "sourceName": "Al-Monitor",
+      "latestSinceUpdate": 2813
     }
   ],
   "sourceStatuses": [
