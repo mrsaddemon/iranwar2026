@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2811,
-  "lastUpdated": "2026-12-12",
-  "lastSyncedAt": "2026-12-12T08:48:09.638Z",
-  "warDay": 288,
-  "summary": "Tensions persist around the Strait of Hormuz amid tanker explosions and U.S. pressure for increased maritime traffic, while domestic political struggles intensify in Lebanon and Washington debates military actions and oversight.",
-  "lastNarrativeUpdate": "2026-12-12",
+  "updateSequence": 2812,
+  "lastUpdated": "2026-12-13",
+  "lastSyncedAt": "2026-12-13T00:37:57.285Z",
+  "warDay": 289,
+  "summary": "Tensions in the Iran war persist as maritime threats expand in the Strait of Hormuz, domestic political pushback grows in the United States, and regional power struggles unfold in Lebanon and Yemen.",
+  "lastNarrativeUpdate": "2026-12-13",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire or truce is currently in place as naval confrontations and strikes continue."
+    "summary": "No active ceasefire or formal truce is currently in place, with military operations and legislative debates ongoing."
   },
   "actorOverrides": {
     "usa": {
@@ -19,7 +19,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.65
+        "aggression": 0.62
       }
     },
     "israel": {
@@ -27,13 +27,13 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.6
+        "precision": 0.82,
+        "aggression": 0.68
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 65
       },
       "behavior": {
         "precision": 0.55,
@@ -42,12 +42,12 @@ export const LATEST_SNAPSHOT = Object.freeze({
     }
   },
   "global": {
-    "nuclearIndex": 78,
-    "escalationLevel": 74,
-    "oilDisruption": 65,
-    "tradeImpact": 60,
+    "nuclearIndex": 64,
+    "escalationLevel": 72,
+    "oilDisruption": 58,
+    "tradeImpact": 55,
     "sanctionsPressure": 66,
-    "globalPressure": 82,
+    "globalPressure": 80,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 10",
-      "text": "IRGC reports two rogue tankers exploded in the Strait of Hormuz as shipowners face continued security risks.",
+      "date": "Dec 12",
+      "text": "IRGC claims two rogue tankers exploded in the Strait of Hormuz amid escalating maritime transit warnings.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMiwAFBVV95cUxPcnl5S250RTFHOGFHclRYNXptMHFYNVlsamRWRW9VNGpmS19lc005MVBZSlhQUzZaVTk3YVJUOWlNd2xuc2ExN0NfX0kxUFJ2ZlZsYTFDRk1WQTlJWGRXUjdsRTZsNlhidDgtd0JMMnctcmxyTDdmUTIyRjFzanQyeWhJMHh5bnlYZ1c4ZUVRZndwVm43a3ZvajVHRVdaMFdzVHJOOVY3Q2hscHVFa1oyNTNZaUczTEkwTnF1VWxGNUnSAcYBQVVfeXFMTk80NzRKdkpVT2FCdjFocG1pZVBQSm9vVF9BVjZTcXRvSGotS010ZlFHWmg2NnpvMmNXRW9hb01rTEpia21qTlV3MUhKY2ZCSkt3Mk5WUnNJSHptVV8tdmtwbHM2S21tNXFUdUc3enZIYTduNllQV3RaQTZXYnVVUG81TENheEpuUnQ5WElfTkE4WUsyUlhXbjRrc3o0LV9ZRzJmWTMzU2ktcDV1VWQyTklINTNNNzhtX3hKdUE3aHc3SnVrQ3pB?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2811
+      "latestSinceUpdate": 2812
     },
     {
-      "date": "Dec 10",
-      "text": "U.S. leadership weighs potential new strikes against Iran while urging industry stakeholders to increase shipping traffic through Hormuz.",
+      "date": "Dec 12",
+      "text": "US House backs a resolution seeking to end the ongoing conflict with Iran as lawmakers voice frustration.",
       "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2811
+      "sourceUrl": "https://news.google.com/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Reuters",
+      "latestSinceUpdate": 2812
     },
     {
-      "date": "Dec 10",
-      "text": "Intensifying political and existential confrontation between Hezbollah and the Lebanese government unfolds inside Lebanon.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2811
-    },
-    {
-      "date": "Dec 10",
-      "text": "Casualty counts rise following a prior Iranian drone attack on a U.S. base in Kuwait, prompting congressional scrutiny over military actions.",
+      "date": "Dec 12",
+      "text": "A drone attack on the coastguard headquarters in Aden, Yemen, results in four reported fatalities.",
       "severity": "critical",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2811
+      "latestSinceUpdate": 2812
+    },
+    {
+      "date": "Dec 11",
+      "text": "Iran escalates Hormuz transit threats to include commercial vessels calling at Israeli ports.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2812
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
@@ -106,7 +106,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "unavailable"
+      "status": "ok (3 country baselines)"
     },
     {
       "source": "Our World in Data",
@@ -124,31 +124,24 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "narratives": [
     {
       "perspective": "United States",
-      "headline": "Maintaining Deterrence and Securing Shipping",
-      "summary": "Washington maintains that military presence and pressure are necessary to prevent Iran from acquiring a nuclear weapon and to secure vital energy transit lanes. Officials are pressing commercial shipowners to resume normal operations in the Strait of Hormuz despite ongoing security threats.",
+      "headline": "Legislative Scrutiny and Strategic Review",
+      "summary": "Lawmakers are intensifying oversight and pushing resolutions to end the conflict, while military nominees face rigorous questioning on strategy and force protection following casualties.",
       "tone": "strained",
-      "latestSinceUpdate": 2811
+      "latestSinceUpdate": 2812
     },
     {
       "perspective": "Iran",
-      "headline": "Defending Sovereignty Against Economic Pressure",
-      "summary": "Tehran contends that Western naval blockades and economic strangulation risk triggering wider regional escalation. Iranian authorities maintain control over regional deterrence and dismiss external demands regarding maritime transit.",
+      "headline": "Asymmetric Deterrence and Energy Pressures",
+      "summary": "Tehran responds to energy shortages and blackouts while expanding maritime warnings in the Strait of Hormuz to counter economic blockades and foreign pressure.",
       "tone": "defiant",
-      "latestSinceUpdate": 2811
+      "latestSinceUpdate": 2812
     },
     {
       "perspective": "Israel",
-      "headline": "Calibrating Timing and Regional Threat Response",
-      "summary": "Israeli officials weigh strategic military options against Iran and its regional proxies while balancing calls for immediate action with diplomatic and political developments. Regional security remains on high alert.",
-      "tone": "anxious",
-      "latestSinceUpdate": 2811
-    },
-    {
-      "perspective": "Lebanon",
-      "headline": "Internal Political Crisis and State Vulnerability",
-      "summary": "The Lebanese state faces severe internal friction as Hezbollah's protests and confrontation with the government challenge the country's institutional stability. Domestic authorities struggle to maintain governance amid regional spillover.",
-      "tone": "anxious",
-      "latestSinceUpdate": 2811
+      "headline": "Regional Alignment and Border Security",
+      "summary": "Israeli leadership weighs the timing of potential regime-focused actions while managing border security and navigating an intensifying political power struggle in Lebanon.",
+      "tone": "skeptical",
+      "latestSinceUpdate": 2812
     }
   ]
 });
