@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2813,
-  "lastUpdated": "2026-12-13",
-  "lastSyncedAt": "2026-12-13T13:55:21.482Z",
-  "warDay": 289,
+  "updateSequence": 2814,
+  "lastUpdated": "2026-12-14",
+  "lastSyncedAt": "2026-12-14T04:57:31.286Z",
+  "warDay": 290,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire agreement is in place as maritime incidents and legislative efforts continue simultaneously."
+    "summary": "No active ceasefire or cessation of hostilities is currently in place between the primary belligerents."
   }
 }

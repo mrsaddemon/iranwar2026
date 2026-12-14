@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2813,
-  "lastUpdated": "2026-12-13",
-  "lastSyncedAt": "2026-12-13T13:55:21.482Z",
-  "warDay": 289,
-  "summary": "Tensions persist across the region as oil tankers experience explosions in the Strait of Hormuz, while the U.S. House pursues legislative measures regarding war powers and internal political debates continue in Israel, Lebanon, and Yemen.",
-  "lastNarrativeUpdate": "2026-12-13",
+  "updateSequence": 2814,
+  "lastUpdated": "2026-12-14",
+  "lastSyncedAt": "2026-12-14T04:57:31.286Z",
+  "warDay": 290,
+  "summary": "Tensions persist in the Strait of Hormuz amid disputed tanker explosions and ongoing U.S. legislative efforts to pass war powers resolutions regarding the Iran conflict.",
+  "lastNarrativeUpdate": "2026-12-14",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire agreement is in place as maritime incidents and legislative efforts continue simultaneously."
+    "summary": "No active ceasefire or cessation of hostilities is currently in place between the primary belligerents."
   },
   "actorOverrides": {
     "usa": {
@@ -18,8 +18,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.52
+        "precision": 0.82,
+        "aggression": 0.61
       }
     },
     "israel": {
@@ -27,8 +27,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.65
+        "precision": 0.79,
+        "aggression": 0.76
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.62,
+        "precision": 0.53,
         "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 48,
-    "escalationLevel": 64,
-    "oilDisruption": 58,
-    "tradeImpact": 53,
-    "sanctionsPressure": 64,
-    "globalPressure": 77,
+    "nuclearIndex": 64,
+    "escalationLevel": 70,
+    "oilDisruption": 65,
+    "tradeImpact": 59,
+    "sanctionsPressure": 65,
+    "globalPressure": 81,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,41 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 12",
-      "text": "The U.S. House of Representatives passes a fourth war powers resolution aimed at ending the conflict involving Iran.",
+      "text": "IRGC reports five tankers hit mines in the Strait of Hormuz, an account disputed by U.S. authorities.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The New York Times",
+      "latestSinceUpdate": 2814
+    },
+    {
+      "date": "Dec 12",
+      "text": "The U.S. House advances a fourth war powers resolution aimed at halting military engagement in the Iran war amid domestic budget discussions.",
       "severity": "warning",
       "sourceUrl": "https://news.google.com/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "The New York Times",
-      "latestSinceUpdate": 2813
+      "latestSinceUpdate": 2814
     },
     {
       "date": "Dec 12",
-      "text": "Multiple oil tankers encounter explosions and reported mine strikes in the Strait of Hormuz, drawing international concern.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2813
-    },
-    {
-      "date": "Dec 12",
-      "text": "A drone attack on the coastguard headquarters in Yemen's Aden leaves four individuals dead.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxNUG1nNWJXd0xGWE5GZDE1ODBjZXhuVVZoRXFGU3VZU2RHc1F4c1RaaHQwTi1HRFFXSVdUV1hwc2dJX0ZvdThfOFFSUElldXpqVjRKLU5lUm1JanJtQ2dQbjZVQ0hiTzExdkxYODl5TGh1RHA4TVNLallKUHVqa0lfaFlBTkpSNVRuOXBPaVJQX2h1NnA2MGhMd2xTbzhmSFBNcUFwQzJ6TlNmQjhRRDZDTzI4clBaYUF2VkdtdkRQd9IBxAFBVV95cUxQaWVjMjRtbVlxam9QTUxQczdyN1FDZnZrQXowbUh6U0ttN1lna0IyQ1FpWmtkRGRPRWtzai0wY2dxeDdvVUpNcG1BS0ZZcktYRzBTYTJZTTJyNjhGZEQ5R0Rjcno1WjhPSkt1d3lqbzNxQlhFRThaLXl3a1hrYWNLeWo2emdEWVVUNUFicmpNOFVjaFJpaXB2ZlZZcU9zdnFmYUFtd1dfRDloRlZFMlNCb21fTFA1VTNEWlZCZ2xMdkx2NUd3?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2813
-    },
-    {
-      "date": "Dec 12",
-      "text": "Protests and political power struggles intensify in Beirut following device blasts and ongoing domestic crises.",
+      "text": "Political and social friction intensifies in Lebanon as internal power struggles and investigations regarding Hezbollah explosives continue.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Al-Monitor",
-      "latestSinceUpdate": 2813
+      "sourceName": "The New York Times",
+      "latestSinceUpdate": 2814
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",
@@ -106,7 +98,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "ok (3 country baselines)"
+      "status": "unavailable"
     },
     {
       "source": "Our World in Data",
