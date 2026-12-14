@@ -1,53 +1,53 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2814,
+  "updateSequence": 2815,
   "lastUpdated": "2026-12-14",
-  "lastSyncedAt": "2026-12-14T04:57:31.286Z",
+  "lastSyncedAt": "2026-12-14T22:16:49.630Z",
   "warDay": 290,
-  "summary": "Tensions persist in the Strait of Hormuz amid disputed tanker explosions and ongoing U.S. legislative efforts to pass war powers resolutions regarding the Iran conflict.",
+  "summary": "Strait of Hormuz tanker disruptions and regional strikes continue as diplomatic maneuvering and political transitions unfold in Israel and the United States.",
   "lastNarrativeUpdate": "2026-12-14",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire or cessation of hostilities is currently in place between the primary belligerents."
+    "summary": "No active ceasefire is in place as maritime and regional hostilities persist."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 92
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.61
+        "precision": 0.88,
+        "aggression": 0.65
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 85
       },
       "behavior": {
-        "precision": 0.79,
-        "aggression": 0.76
+        "precision": 0.85,
+        "aggression": 0.72
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 70
       },
       "behavior": {
-        "precision": 0.53,
-        "aggression": 0.68
+        "precision": 0.62,
+        "aggression": 0.78
       }
     }
   },
   "global": {
-    "nuclearIndex": 64,
-    "escalationLevel": 70,
-    "oilDisruption": 65,
-    "tradeImpact": 59,
-    "sanctionsPressure": 65,
-    "globalPressure": 81,
+    "nuclearIndex": 55,
+    "escalationLevel": 78,
+    "oilDisruption": 72,
+    "tradeImpact": 66,
+    "sanctionsPressure": 66,
+    "globalPressure": 84,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,34 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 12",
-      "text": "IRGC reports five tankers hit mines in the Strait of Hormuz, an account disputed by U.S. authorities.",
+      "date": "Dec 13",
+      "text": "IRGC reports multiple commercial tankers struck by mines in the Strait of Hormuz, causing severe disruptions to Gulf oil exports.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The New York Times",
-      "latestSinceUpdate": 2814
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2815
     },
     {
-      "date": "Dec 12",
-      "text": "The U.S. House advances a fourth war powers resolution aimed at halting military engagement in the Iran war amid domestic budget discussions.",
+      "date": "Dec 13",
+      "text": "Iran claims responsibility for a drone attack targeting a Kuwaiti air base utilized by US forces.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The New York Times",
-      "latestSinceUpdate": 2814
+      "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxNS0YxSWF3RWJERXcyUHU0bnhDREtsSmc2RFR6QUgybjdZMjR4OWRBcTRnbjF1dGNtYkdNc1ZjRWgzY3NKSGczTktvUDRLN09fcmVTdkQ2eExDc0xFY1JJNmlmRFdwdy1MM3E2N0tSSlZQVkxReE5PU1N3T0lHUzZYRnJjV0RtclVVUnFwM1NFSGh3QTcydG00OFh1OHdPeDB6LUtRd0w3VndaRU00VDkwYmptWEYwMUhuMHJORHlaemVycU1HYkVrYQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "WTOP News",
+      "latestSinceUpdate": 2815
     },
     {
-      "date": "Dec 12",
-      "text": "Political and social friction intensifies in Lebanon as internal power struggles and investigations regarding Hezbollah explosives continue.",
+      "date": "Dec 13",
+      "text": "US President Donald Trump states that any decision to strike Iran rests with Israel, while advising caution pending a new Israeli government formation.",
+      "severity": "info",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2815
+    },
+    {
+      "date": "Dec 13",
+      "text": "Israeli airstrikes target Hezbollah weapons storage sites in Lebanon amid ongoing domestic political tension and fallout from past security incidents.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "The New York Times",
-      "latestSinceUpdate": 2814
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2815
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (17 headlines)"
     },
     {
       "source": "GDELT",
