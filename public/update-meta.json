@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2815,
-  "lastUpdated": "2026-12-14",
-  "lastSyncedAt": "2026-12-14T22:16:49.630Z",
-  "warDay": 290,
+  "updateSequence": 2816,
+  "lastUpdated": "2026-12-15",
+  "lastSyncedAt": "2026-12-15T16:03:21.053Z",
+  "warDay": 291,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire is in place as maritime and regional hostilities persist."
+    "summary": "No durable ceasefire signal was detected across the latest source mix."
   }
 }

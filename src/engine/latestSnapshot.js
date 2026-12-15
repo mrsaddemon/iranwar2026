@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2815,
-  "lastUpdated": "2026-12-14",
-  "lastSyncedAt": "2026-12-14T22:16:49.630Z",
-  "warDay": 290,
+  "updateSequence": 2816,
+  "lastUpdated": "2026-12-15",
+  "lastSyncedAt": "2026-12-15T16:03:21.053Z",
+  "warDay": 291,
   "summary": "Strait of Hormuz tanker disruptions and regional strikes continue as diplomatic maneuvering and political transitions unfold in Israel and the United States.",
-  "lastNarrativeUpdate": "2026-12-14",
+  "lastNarrativeUpdate": "2026-12-15",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire is in place as maritime and regional hostilities persist."
+    "summary": "No durable ceasefire signal was detected across the latest source mix."
   },
   "actorOverrides": {
     "usa": {
@@ -59,42 +59,58 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 13",
-      "text": "IRGC reports multiple commercial tankers struck by mines in the Strait of Hormuz, causing severe disruptions to Gulf oil exports.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2815
-    },
-    {
-      "date": "Dec 13",
-      "text": "Iran claims responsibility for a drone attack targeting a Kuwaiti air base utilized by US forces.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxNS0YxSWF3RWJERXcyUHU0bnhDREtsSmc2RFR6QUgybjdZMjR4OWRBcTRnbjF1dGNtYkdNc1ZjRWgzY3NKSGczTktvUDRLN09fcmVTdkQ2eExDc0xFY1JJNmlmRFdwdy1MM3E2N0tSSlZQVkxReE5PU1N3T0lHUzZYRnJjV0RtclVVUnFwM1NFSGh3QTcydG00OFh1OHdPeDB6LUtRd0w3VndaRU00VDkwYmptWEYwMUhuMHJORHlaemVycU1HYkVrYQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "WTOP News",
-      "latestSinceUpdate": 2815
-    },
-    {
-      "date": "Dec 13",
-      "text": "US President Donald Trump states that any decision to strike Iran rests with Israel, while advising caution pending a new Israeli government formation.",
+      "date": "Dec 15",
+      "text": "Iran war updates: IRGC says 5 tankers hit mines; 2 children killed in Yemen",
       "severity": "info",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2815
+      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxNdGlfdDBVZndlLVFaSHNnZnpUSWFOQVZCMFdtV0lERXZVUnVCaDgyLUZHWEVyMGh4c1RGN1R0UmtZN3dMWHp4WmlWcXZzcmVEOUk1eVlKY1pCODBQa3dpTVBpS1R6MmlhTXlPQzQyczE0NVFLNDZ3UjQxWlNyZTBES1R3cXBJa2JiQzVtRjZybDVVcURWVExiYnBJNXM5MXlQeXNtNXhxaUFuNHh3eUI3Z2lsVTFNMkQ2ZVQ3cNIBwgFBVV95cUxPU1h3N1FHRFE0ajNFT25ubEh5QWZDTDQxU3JUNkdDNzhjYWZ5MzA5ekJaaEx3Y3ZVcXJiVDFzVGNmSWhOWnBYYUlLLWtsbEtvS1RMa1hxZVo5Wm44N2pzMWNyTVhVZkxZSFJvUWI0a1g2dGdDeXVvbzZYSGIwS2c0NGthTktOa2wxXzktRFd0Q3p0MHBCRnVpMlAtRUlZRWltLTdMZnJDUkg3R01YVGpSbEZOdm1aM3puN2kxSDdRV09OZw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2816
     },
     {
-      "date": "Dec 13",
-      "text": "Israeli airstrikes target Hezbollah weapons storage sites in Lebanon amid ongoing domestic political tension and fallout from past security incidents.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2815
+      "date": "Dec 15",
+      "text": "Iran Update, December 14, 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxOaEpPNlNhTDdRV1R5YkFUcjRoT29YN0p2MWR2N3JRaEJOOU8wNEhiNmRWa3JEQU5nMDVJeS1MNnAwZHZuWTZmeExiNjJBUjhSQ0pYekpHRzRRNXZLNmR1cGtIMnA1TVloeXU0V2EyWnBHMGNnSktaWjhJMXBzM1NNZnZ1TEJZZw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Institute for the Study of War",
+      "latestSinceUpdate": 2816
+    },
+    {
+      "date": "Dec 15",
+      "text": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPZ0VfNnJnbFRwc3Zjd2ljMEhDYU9vWU1MUUdWcm0tOHQ5MmR5VjlxdE9NaElYSGVWV3F0VFpHLTRfdmxKREc1YWpnYjczZklyaUlWVDQwMUkxbUgyRFJDa3Rkb0xGc1NjeGV2Mmh0QzJoeTlPMW9pc2pxNEFvMkV5Q0FqNDMwQ1FVMEdqa1YxZTQ0cmxuQnJQS2p6bmtVeTdfLUt5ejJTRV8yWlBOb2M5SWhXOVh5RkQ0bUp0ZW5n0gHDAUFVX3lxTE8waWtGbXo2a0Rza0RHd3dGMENuT1N4ODNDajBQYmxBTDhfc3hnMVNJVnVWZHBlWUJ3SzREZUxYUURBaWdJYjMwejZOYWdTMm9Kb2tKUWFaTXlIS01xRXVDUV9ha3V5bGY4dEFUT21RTkphN0NNNGZJNU1WSnp1c1QyYk9FbllIbkNRZGdFTFBfNzM0QXhUZW1MUTdsZ2NfcHh5RUdlYkVsY1Jrd2NkMjFhOURtb051YkljQk5SUmFfTWR4MA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2816
+    },
+    {
+      "date": "Dec 15",
+      "text": "Iran Update, December 13, 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxOX1FiLWtCTmttZVNOdUtnRXpDZmw2Y1FjZUNfckZnRkdZd2trbzZ2Ykw2LWU2QXhVdF9FdTNpVGdrZnJVdU9UcEJOTFFsb3VXUXYtc3RmeWlublpIc0t3TzY4UjlYTmlldFA2cTNBbnBldlFoRGZlNWY4VHlldC01VXczY3dGdw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Institute for the Study of War",
+      "latestSinceUpdate": 2816
+    },
+    {
+      "date": "Dec 15",
+      "text": "Donald Trump says choice to strike Iran is Israel's to make",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Jerusalem Post",
+      "latestSinceUpdate": 2816
+    },
+    {
+      "date": "Dec 15",
+      "text": "Anxious Israelis Watch for Which Comes First: New Government or Renewed War",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMihwFBVV95cUxQM25BeWFBeXJPeTBzZDEwWHFvYVRMQVU1X0xjVl9oQTdlRko0MF9VUE0wazhiSlREdEtwSGJPc250Si0yMFh6cXVfM1VVZzFIdlpmSjJOY3Bibk11alhVS04yb1d2WU1iaUNFTXFhV0xzVDdMaWs0M0pta3FVR1YyeXp6T0kxSVk?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The New York Times",
+      "latestSinceUpdate": 2816
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (17 headlines)"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",
