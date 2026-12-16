@@ -1,7 +1,7 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2817,
+  "updateSequence": 2818,
   "lastUpdated": "2026-12-16",
-  "lastSyncedAt": "2026-12-16T07:40:06.581Z",
+  "lastSyncedAt": "2026-12-16T18:25:58.422Z",
   "warDay": 292,
   "summary": "Tensions escalated as Iran ordered steps to neutralize the U.S. naval blockade following tanker attacks in the Strait of Hormuz and Israeli airstrikes targeting Hezbollah infrastructure in Lebanon.",
   "lastNarrativeUpdate": "2026-12-16",
@@ -10,7 +10,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     "status": "none",
     "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No active ceasefire or truce is currently in place across the theater of operations."
+    "summary": "No durable ceasefire signal was detected across the latest source mix."
   },
   "actorOverrides": {
     "usa": {
@@ -59,42 +59,58 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 14",
-      "text": "Iran issued orders and initiated measures to break the U.S. naval blockade, warning of actions against U.S. assets.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMikgFBVV95cUxOUm9vbVMza1o4dkVsSDRwOHNoWC15dS1xa2Y0dDBEWHpFNW4telFOMnl2ZU9xSFppSEJjOTNHMjJhS1o5bUstRzZveGlPMi1RaTZnRnE4ZElDUnBxQ2YtZmtVek9RSFhlZTlnb3ZRalFCdXAwZFBYcWVwaVdNR2R3Q09zSTZtTUl5Q2Z2TDFEdlQxUdIBlwFBVV95cUxOTC1uZ0MzZUhPbXAxWG11elJuUEkzc0lGVmFOeXlsQzBBOWRaUHh2YjlKMGFCSHVoNFZ5N2toQ3A5bmZ1WkpySXNIUWluM3dlUUdTYzRkSzFWOHdidks1czBMdHlwREdzMjI1TXhYQXJDd0lMeEJTWXo1YUVsdjhJTFlHTGEzWDlYNTBFQjFGRlZ0UWZPT09R?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "NewsNation",
-      "latestSinceUpdate": 2817
-    },
-    {
-      "date": "Dec 14",
-      "text": "Multiple oil tankers were reported attacked in the Strait of Hormuz amid rising regional maritime insecurity.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2817
-    },
-    {
-      "date": "Dec 14",
-      "text": "Israel conducted airstrikes in Lebanon targeting Hezbollah underground missile complexes under the new Eisenkot government.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?hl=en-US&gl=US&ceid=US:en",
+      "date": "Dec 16",
+      "text": "Iran war live: Tanker hit, sinks off Djibouti as vessels attacked in Gulf",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2817
+      "latestSinceUpdate": 2818
     },
     {
-      "date": "Dec 14",
-      "text": "Iran's security chief pledged retaliatory strikes against any military base used by the U.S. or Israel to conduct attacks.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2817
+      "date": "Dec 16",
+      "text": "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2818
+    },
+    {
+      "date": "Dec 16",
+      "text": "Iran Update, December 14, 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxOaEpPNlNhTDdRV1R5YkFUcjRoT29YN0p2MWR2N3JRaEJOOU8wNEhiNmRWa3JEQU5nMDVJeS1MNnAwZHZuWTZmeExiNjJBUjhSQ0pYekpHRzRRNXZLNmR1cGtIMnA1TVloeXU0V2EyWnBHMGNnSktaWjhJMXBzM1NNZnZ1TEJZZw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Institute for the Study of War",
+      "latestSinceUpdate": 2818
+    },
+    {
+      "date": "Dec 16",
+      "text": "Misinformers of the year: Fox’s Iran war hawks were dead wrong in 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMipwFBVV95cUxPTHV0X0hmM1JrMWNuWkFfWkdZbThKZjZ0VGdwNXl4MXgtS053bjlYTnM0dHJXUThtYnVFcWJvcU42QmFIaEdTRkpYVWVQU0U0RlhCSjlxX0JJMmdxX2lrRE5neFFrbkJUWTUxdGlNNEtTT0Q4cmQxZ3hJTThMRm9tYzdtZ0s4OVltLUR5c0VSREMxSVRqUTlmR0J0YVNhYVF5SWdSQ2k2MA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Media Matters for America",
+      "latestSinceUpdate": 2818
+    },
+    {
+      "date": "Dec 16",
+      "text": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPZ0VfNnJnbFRwc3Zjd2ljMEhDYU9vWU1MUUdWcm0tOHQ5MmR5VjlxdE9NaElYSGVWV3F0VFpHLTRfdmxKREc1YWpnYjczZklyaUlWVDQwMUkxbUgyRFJDa3Rkb0xGc1NjeGV2Mmh0QzJoeTlPMW9pc2pxNEFvMkV5Q0FqNDMwQ1FVMEdqa1YxZTQ0cmxuQnJQS2p6bmtVeTdfLUt5ejJTRV8yWlBOb2M5SWhXOVh5RkQ0bUp0ZW5n0gHDAUFVX3lxTE8waWtGbXo2a0Rza0RHd3dGMENuT1N4ODNDajBQYmxBTDhfc3hnMVNJVnVWZHBlWUJ3SzREZUxYUURBaWdJYjMwejZOYWdTMm9Kb2tKUWFaTXlIS01xRXVDUV9ha3V5bGY4dEFUT21RTkphN0NNNGZJNU1WSnp1c1QyYk9FbllIbkNRZGdFTFBfNzM0QXhUZW1MUTdsZ2NfcHh5RUdlYkVsY1Jrd2NkMjFhOURtb051YkljQk5SUmFfTWR4MA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2818
+    },
+    {
+      "date": "Dec 16",
+      "text": "Donald Trump says choice to strike Iran is Israel's to make",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Jerusalem Post",
+      "latestSinceUpdate": 2818
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (17 headlines)"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",
