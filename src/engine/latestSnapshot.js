@@ -1,21 +1,21 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2816,
-  "lastUpdated": "2026-12-15",
-  "lastSyncedAt": "2026-12-15T16:03:21.053Z",
-  "warDay": 291,
-  "summary": "Strait of Hormuz tanker disruptions and regional strikes continue as diplomatic maneuvering and political transitions unfold in Israel and the United States.",
-  "lastNarrativeUpdate": "2026-12-15",
+  "updateSequence": 2817,
+  "lastUpdated": "2026-12-16",
+  "lastSyncedAt": "2026-12-16T07:40:06.581Z",
+  "warDay": 292,
+  "summary": "Tensions escalated as Iran ordered steps to neutralize the U.S. naval blockade following tanker attacks in the Strait of Hormuz and Israeli airstrikes targeting Hezbollah infrastructure in Lebanon.",
+  "lastNarrativeUpdate": "2026-12-16",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No durable ceasefire signal was detected across the latest source mix."
+    "summary": "No active ceasefire or truce is currently in place across the theater of operations."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 92
+        "militaryPower": 95
       },
       "behavior": {
         "precision": 0.88,
@@ -24,7 +24,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     "israel": {
       "metrics": {
-        "militaryPower": 85
+        "militaryPower": 88
       },
       "behavior": {
         "precision": 0.85,
@@ -33,7 +33,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     "iran": {
       "metrics": {
-        "militaryPower": 70
+        "militaryPower": 72
       },
       "behavior": {
         "precision": 0.62,
@@ -42,11 +42,11 @@ export const LATEST_SNAPSHOT = Object.freeze({
     }
   },
   "global": {
-    "nuclearIndex": 55,
-    "escalationLevel": 78,
-    "oilDisruption": 72,
-    "tradeImpact": 66,
-    "sanctionsPressure": 66,
+    "nuclearIndex": 64,
+    "escalationLevel": 79,
+    "oilDisruption": 68,
+    "tradeImpact": 63,
+    "sanctionsPressure": 67,
     "globalPressure": 84,
     "allianceInfluence": 73
   },
@@ -59,58 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 15",
-      "text": "Iran war updates: IRGC says 5 tankers hit mines; 2 children killed in Yemen",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxNdGlfdDBVZndlLVFaSHNnZnpUSWFOQVZCMFdtV0lERXZVUnVCaDgyLUZHWEVyMGh4c1RGN1R0UmtZN3dMWHp4WmlWcXZzcmVEOUk1eVlKY1pCODBQa3dpTVBpS1R6MmlhTXlPQzQyczE0NVFLNDZ3UjQxWlNyZTBES1R3cXBJa2JiQzVtRjZybDVVcURWVExiYnBJNXM5MXlQeXNtNXhxaUFuNHh3eUI3Z2lsVTFNMkQ2ZVQ3cNIBwgFBVV95cUxPU1h3N1FHRFE0ajNFT25ubEh5QWZDTDQxU3JUNkdDNzhjYWZ5MzA5ekJaaEx3Y3ZVcXJiVDFzVGNmSWhOWnBYYUlLLWtsbEtvS1RMa1hxZVo5Wm44N2pzMWNyTVhVZkxZSFJvUWI0a1g2dGdDeXVvbzZYSGIwS2c0NGthTktOa2wxXzktRFd0Q3p0MHBCRnVpMlAtRUlZRWltLTdMZnJDUkg3R01YVGpSbEZOdm1aM3puN2kxSDdRV09OZw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2816
-    },
-    {
-      "date": "Dec 15",
-      "text": "Iran Update, December 14, 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxOaEpPNlNhTDdRV1R5YkFUcjRoT29YN0p2MWR2N3JRaEJOOU8wNEhiNmRWa3JEQU5nMDVJeS1MNnAwZHZuWTZmeExiNjJBUjhSQ0pYekpHRzRRNXZLNmR1cGtIMnA1TVloeXU0V2EyWnBHMGNnSktaWjhJMXBzM1NNZnZ1TEJZZw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Institute for the Study of War",
-      "latestSinceUpdate": 2816
-    },
-    {
-      "date": "Dec 15",
-      "text": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
+      "date": "Dec 14",
+      "text": "Iran issued orders and initiated measures to break the U.S. naval blockade, warning of actions against U.S. assets.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPZ0VfNnJnbFRwc3Zjd2ljMEhDYU9vWU1MUUdWcm0tOHQ5MmR5VjlxdE9NaElYSGVWV3F0VFpHLTRfdmxKREc1YWpnYjczZklyaUlWVDQwMUkxbUgyRFJDa3Rkb0xGc1NjeGV2Mmh0QzJoeTlPMW9pc2pxNEFvMkV5Q0FqNDMwQ1FVMEdqa1YxZTQ0cmxuQnJQS2p6bmtVeTdfLUt5ejJTRV8yWlBOb2M5SWhXOVh5RkQ0bUp0ZW5n0gHDAUFVX3lxTE8waWtGbXo2a0Rza0RHd3dGMENuT1N4ODNDajBQYmxBTDhfc3hnMVNJVnVWZHBlWUJ3SzREZUxYUURBaWdJYjMwejZOYWdTMm9Kb2tKUWFaTXlIS01xRXVDUV9ha3V5bGY4dEFUT21RTkphN0NNNGZJNU1WSnp1c1QyYk9FbllIbkNRZGdFTFBfNzM0QXhUZW1MUTdsZ2NfcHh5RUdlYkVsY1Jrd2NkMjFhOURtb051YkljQk5SUmFfTWR4MA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2816
+      "sourceUrl": "https://news.google.com/articles/CBMikgFBVV95cUxOUm9vbVMza1o4dkVsSDRwOHNoWC15dS1xa2Y0dDBEWHpFNW4telFOMnl2ZU9xSFppSEJjOTNHMjJhS1o5bUstRzZveGlPMi1RaTZnRnE4ZElDUnBxQ2YtZmtVek9RSFhlZTlnb3ZRalFCdXAwZFBYcWVwaVdNR2R3Q09zSTZtTUl5Q2Z2TDFEdlQxUdIBlwFBVV95cUxOTC1uZ0MzZUhPbXAxWG11elJuUEkzc0lGVmFOeXlsQzBBOWRaUHh2YjlKMGFCSHVoNFZ5N2toQ3A5bmZ1WkpySXNIUWluM3dlUUdTYzRkSzFWOHdidks1czBMdHlwREdzMjI1TXhYQXJDd0lMeEJTWXo1YUVsdjhJTFlHTGEzWDlYNTBFQjFGRlZ0UWZPT09R?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "NewsNation",
+      "latestSinceUpdate": 2817
     },
     {
-      "date": "Dec 15",
-      "text": "Iran Update, December 13, 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxOX1FiLWtCTmttZVNOdUtnRXpDZmw2Y1FjZUNfckZnRkdZd2trbzZ2Ykw2LWU2QXhVdF9FdTNpVGdrZnJVdU9UcEJOTFFsb3VXUXYtc3RmeWlublpIc0t3TzY4UjlYTmlldFA2cTNBbnBldlFoRGZlNWY4VHlldC01VXczY3dGdw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Institute for the Study of War",
-      "latestSinceUpdate": 2816
-    },
-    {
-      "date": "Dec 15",
-      "text": "Donald Trump says choice to strike Iran is Israel's to make",
+      "date": "Dec 14",
+      "text": "Multiple oil tankers were reported attacked in the Strait of Hormuz amid rising regional maritime insecurity.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Jerusalem Post",
-      "latestSinceUpdate": 2816
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2817
     },
     {
-      "date": "Dec 15",
-      "text": "Anxious Israelis Watch for Which Comes First: New Government or Renewed War",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMihwFBVV95cUxQM25BeWFBeXJPeTBzZDEwWHFvYVRMQVU1X0xjVl9oQTdlRko0MF9VUE0wazhiSlREdEtwSGJPc250Si0yMFh6cXVfM1VVZzFIdlpmSjJOY3Bibk11alhVS04yb1d2WU1iaUNFTXFhV0xzVDdMaWs0M0pta3FVR1YyeXp6T0kxSVk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The New York Times",
-      "latestSinceUpdate": 2816
+      "date": "Dec 14",
+      "text": "Israel conducted airstrikes in Lebanon targeting Hezbollah underground missile complexes under the new Eisenkot government.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2817
+    },
+    {
+      "date": "Dec 14",
+      "text": "Iran's security chief pledged retaliatory strikes against any military base used by the U.S. or Israel to conduct attacks.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2817
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (17 headlines)"
     },
     {
       "source": "GDELT",
@@ -122,7 +106,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "unavailable"
+      "status": "ok (3 country baselines)"
     },
     {
       "source": "Our World in Data",
@@ -139,25 +123,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "United States",
-      "headline": "Legislative Scrutiny and Strategic Review",
-      "summary": "Lawmakers are intensifying oversight and pushing resolutions to end the conflict, while military nominees face rigorous questioning on strategy and force protection following casualties.",
-      "tone": "strained",
-      "latestSinceUpdate": 2812
-    },
-    {
-      "perspective": "Iran",
-      "headline": "Asymmetric Deterrence and Energy Pressures",
-      "summary": "Tehran responds to energy shortages and blackouts while expanding maritime warnings in the Strait of Hormuz to counter economic blockades and foreign pressure.",
+      "perspective": "Tehran",
+      "headline": "Defending Maritime Sovereignty",
+      "summary": "Iranian leadership maintains that operations to neutralize the U.S. naval blockade are necessary responses to economic warfare. Tehran has warned that any regional base utilized for hostile actions remains a legitimate target.",
       "tone": "defiant",
-      "latestSinceUpdate": 2812
+      "latestSinceUpdate": 2817
     },
     {
-      "perspective": "Israel",
-      "headline": "Regional Alignment and Border Security",
-      "summary": "Israeli leadership weighs the timing of potential regime-focused actions while managing border security and navigating an intensifying political power struggle in Lebanon.",
-      "tone": "skeptical",
-      "latestSinceUpdate": 2812
+      "perspective": "Washington & Jerusalem",
+      "headline": "Deterring Regional Aggression",
+      "summary": "U.S. and Israeli officials emphasize the necessity of maintaining maritime security in key shipping lanes and degrading allied militant networks such as Hezbollah. Ongoing discussions focus on coordinated defense and potential further military steps.",
+      "tone": "strained",
+      "latestSinceUpdate": 2817
     }
   ]
 });
