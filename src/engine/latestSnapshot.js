@@ -1,34 +1,34 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2818,
-  "lastUpdated": "2026-12-16",
-  "lastSyncedAt": "2026-12-16T18:25:58.422Z",
-  "warDay": 292,
-  "summary": "Tensions escalated as Iran ordered steps to neutralize the U.S. naval blockade following tanker attacks in the Strait of Hormuz and Israeli airstrikes targeting Hezbollah infrastructure in Lebanon.",
-  "lastNarrativeUpdate": "2026-12-16",
+  "updateSequence": 2819,
+  "lastUpdated": "2026-12-17",
+  "lastSyncedAt": "2026-12-17T00:33:18.365Z",
+  "warDay": 293,
+  "summary": "Maritime disruptions continue in the Strait of Hormuz and Gulf region as Iran issues orders to counter the U.S. naval blockade amid ongoing regional clashes.",
+  "lastNarrativeUpdate": "2026-12-17",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.9,
     "durationDays": 14,
-    "summary": "No durable ceasefire signal was detected across the latest source mix."
+    "summary": "No active ceasefire agreements are in place between the primary belligerents."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 91
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.65
+        "precision": 0.84,
+        "aggression": 0.62
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 87
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.72
+        "precision": 0.81,
+        "aggression": 0.68
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.62,
-        "aggression": 0.78
+        "precision": 0.53,
+        "aggression": 0.76
       }
     }
   },
   "global": {
-    "nuclearIndex": 64,
-    "escalationLevel": 79,
+    "nuclearIndex": 48,
+    "escalationLevel": 74,
     "oilDisruption": 68,
-    "tradeImpact": 63,
-    "sanctionsPressure": 67,
-    "globalPressure": 84,
+    "tradeImpact": 62,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,58 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 16",
-      "text": "Iran war live: Tanker hit, sinks off Djibouti as vessels attacked in Gulf",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2818
-    },
-    {
-      "date": "Dec 16",
-      "text": "Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh",
+      "date": "Dec 14",
+      "text": "Vessels hit in the Strait of Hormuz and a tanker sunk off Djibouti as regional maritime attacks persist.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPNXdGTWFCbEs4cUV1LXd6RmtXOFNIeDRVeC00X1BHMGZFNENKRFhFdU5MaDVKMUxXS0x1V1JaMHRlR05NOVJETURSQXNYNEpJaHRFdGhjLXVILVdKWDI2YVQ0WjY3OW8tMjNNQmFZSG9yRE1YR01QSDhhbEFlODdvRnRaU3FldXZGUFE1TGo5bHM2UHZsd25jZlJNYTlGQldPS3lJakxtOHZabUF3YkN2cFVocU1hZVQ4U3l6NWlR0gHDAUFVX3lxTFBFR0ZZWjlueXZwaU94ZE43NXlCTUZXVDh4NGRwQlBWMV9qdzhZTFlZM3V4R29XOW1kcndSSjhkTWo5RU81c19zQTY0RTV6ak1TSFFGTERmM0dpSmhLQlUwR1VwNlV1TUNJMWZSVGdfNmIxVkFHU1daRmxOek5zMFJqQ1pYZnB3aEYtOVc1blVZZGlDb1A0Zi13X29GTXFuWFlnOHdZNXZPYjFtMXVXSC1nTG9QUWxnTmZlX2FMOXVLcm4tcw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2818
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2819
     },
     {
-      "date": "Dec 16",
-      "text": "Iran Update, December 14, 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxOaEpPNlNhTDdRV1R5YkFUcjRoT29YN0p2MWR2N3JRaEJOOU8wNEhiNmRWa3JEQU5nMDVJeS1MNnAwZHZuWTZmeExiNjJBUjhSQ0pYekpHRzRRNXZLNmR1cGtIMnA1TVloeXU0V2EyWnBHMGNnSktaWjhJMXBzM1NNZnZ1TEJZZw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Institute for the Study of War",
-      "latestSinceUpdate": 2818
+      "date": "Dec 14",
+      "text": "Iran orders its military to neutralize the U.S. naval blockade and issues warnings regarding U.S. aircraft.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2819
     },
     {
-      "date": "Dec 16",
-      "text": "Misinformers of the year: Fox’s Iran war hawks were dead wrong in 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMipwFBVV95cUxPTHV0X0hmM1JrMWNuWkFfWkdZbThKZjZ0VGdwNXl4MXgtS053bjlYTnM0dHJXUThtYnVFcWJvcU42QmFIaEdTRkpYVWVQU0U0RlhCSjlxX0JJMmdxX2lrRE5neFFrbkJUWTUxdGlNNEtTT0Q4cmQxZ3hJTThMRm9tYzdtZ0s4OVltLUR5c0VSREMxSVRqUTlmR0J0YVNhYVF5SWdSQ2k2MA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Media Matters for America",
-      "latestSinceUpdate": 2818
-    },
-    {
-      "date": "Dec 16",
-      "text": "Iran war updates: Tehran says eight tankers strike mines in Hormuz Strait",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPZ0VfNnJnbFRwc3Zjd2ljMEhDYU9vWU1MUUdWcm0tOHQ5MmR5VjlxdE9NaElYSGVWV3F0VFpHLTRfdmxKREc1YWpnYjczZklyaUlWVDQwMUkxbUgyRFJDa3Rkb0xGc1NjeGV2Mmh0QzJoeTlPMW9pc2pxNEFvMkV5Q0FqNDMwQ1FVMEdqa1YxZTQ0cmxuQnJQS2p6bmtVeTdfLUt5ejJTRV8yWlBOb2M5SWhXOVh5RkQ0bUp0ZW5n0gHDAUFVX3lxTE8waWtGbXo2a0Rza0RHd3dGMENuT1N4ODNDajBQYmxBTDhfc3hnMVNJVnVWZHBlWUJ3SzREZUxYUURBaWdJYjMwejZOYWdTMm9Kb2tKUWFaTXlIS01xRXVDUV9ha3V5bGY4dEFUT21RTkphN0NNNGZJNU1WSnp1c1QyYk9FbllIbkNRZGdFTFBfNzM0QXhUZW1MUTdsZ2NfcHh5RUdlYkVsY1Jrd2NkMjFhOURtb051YkljQk5SUmFfTWR4MA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2818
-    },
-    {
-      "date": "Dec 16",
-      "text": "Donald Trump says choice to strike Iran is Israel's to make",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Jerusalem Post",
-      "latestSinceUpdate": 2818
+      "date": "Dec 14",
+      "text": "IDF conducts airstrikes on Hezbollah sites in eastern Lebanon amid rising domestic crackdowns and security drills.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2819
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (15 headlines)"
     },
     {
       "source": "GDELT",
@@ -122,7 +98,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "ok (3 country baselines)"
+      "status": "unavailable"
     },
     {
       "source": "Our World in Data",
@@ -139,18 +115,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "Tehran",
-      "headline": "Defending Maritime Sovereignty",
-      "summary": "Iranian leadership maintains that operations to neutralize the U.S. naval blockade are necessary responses to economic warfare. Tehran has warned that any regional base utilized for hostile actions remains a legitimate target.",
-      "tone": "defiant",
-      "latestSinceUpdate": 2817
+      "perspective": "United States",
+      "headline": "Enforcing Maritime Security and Containment",
+      "summary": "Washington maintains its naval blockade and operational posture in the region to protect commercial shipping and counter Iranian escalation. Officials emphasize deterrence while managing domestic pressure and personnel dissent.",
+      "tone": "strained",
+      "latestSinceUpdate": 2819
     },
     {
-      "perspective": "Washington & Jerusalem",
-      "headline": "Deterring Regional Aggression",
-      "summary": "U.S. and Israeli officials emphasize the necessity of maintaining maritime security in key shipping lanes and degrading allied militant networks such as Hezbollah. Ongoing discussions focus on coordinated defense and potential further military steps.",
-      "tone": "strained",
-      "latestSinceUpdate": 2817
+      "perspective": "Iran",
+      "headline": "Challenging the Blockade and Asserting Regional Rights",
+      "summary": "Tehran directs its armed forces to break the U.S. naval blockade and retaliate against regional infrastructure targets. Iranian leadership frames ongoing operations as a necessary response to foreign interference.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2819
     }
   ]
 });
