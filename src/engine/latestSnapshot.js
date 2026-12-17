@@ -1,53 +1,53 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2819,
+  "updateSequence": 2820,
   "lastUpdated": "2026-12-17",
-  "lastSyncedAt": "2026-12-17T00:33:18.365Z",
+  "lastSyncedAt": "2026-12-17T06:28:50.212Z",
   "warDay": 293,
-  "summary": "Maritime disruptions continue in the Strait of Hormuz and Gulf region as Iran issues orders to counter the U.S. naval blockade amid ongoing regional clashes.",
+  "summary": "As Iran issues orders to challenge the U.S. naval blockade and multiple tankers are damaged in the Strait of Hormuz, Israel halts direct strikes following U.S. diplomatic engagement while continuing military operations against Hezbollah in Lebanon.",
   "lastNarrativeUpdate": "2026-12-17",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.9,
+    "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire agreements are in place between the primary belligerents."
+    "summary": "No formal ceasefire is in effect, though Israel has temporarily paused direct strikes on Iran amid reported nuclear diplomatic progress."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 91
+        "militaryPower": 92
       },
       "behavior": {
-        "precision": 0.84,
-        "aggression": 0.62
+        "precision": 0.82,
+        "aggression": 0.65
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 87
+        "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.81,
+        "precision": 0.8,
         "aggression": 0.68
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 74
       },
       "behavior": {
-        "precision": 0.53,
-        "aggression": 0.76
+        "precision": 0.55,
+        "aggression": 0.72
       }
     }
   },
   "global": {
-    "nuclearIndex": 48,
-    "escalationLevel": 74,
+    "nuclearIndex": 72,
+    "escalationLevel": 78,
     "oilDisruption": 68,
-    "tradeImpact": 62,
+    "tradeImpact": 63,
     "sanctionsPressure": 66,
-    "globalPressure": 82,
+    "globalPressure": 84,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,34 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 14",
-      "text": "Vessels hit in the Strait of Hormuz and a tanker sunk off Djibouti as regional maritime attacks persist.",
+      "date": "Dec 16",
+      "text": "Iran announces orders to break the U.S. naval blockade and threatens military actions, while multiple tankers are reported ablaze in the Strait of Hormuz.",
       "severity": "critical",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2819
+      "latestSinceUpdate": 2820
     },
     {
-      "date": "Dec 14",
-      "text": "Iran orders its military to neutralize the U.S. naval blockade and issues warnings regarding U.S. aircraft.",
+      "date": "Dec 16",
+      "text": "Israel halts Iran strikes after U.S. claims progress toward nuclear talks, though the new Eisenkot government continues operations against Hezbollah sites in Lebanon.",
       "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2819
+      "sourceUrl": "https://news.google.com/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2820
     },
     {
-      "date": "Dec 14",
-      "text": "IDF conducts airstrikes on Hezbollah sites in eastern Lebanon amid rising domestic crackdowns and security drills.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2819
+      "date": "Dec 16",
+      "text": "The Pentagon approves its first conscientious objector discharge related to the ongoing conflict following air force personnel departures.",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2820
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (15 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
