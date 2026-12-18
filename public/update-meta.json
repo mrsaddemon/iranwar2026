@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2826,
+  "updateSequence": 2827,
   "lastUpdated": "2026-12-18",
-  "lastSyncedAt": "2026-12-18T13:59:21.664Z",
+  "lastSyncedAt": "2026-12-18T18:45:38.032Z",
   "warDay": 294,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.08,
     "durationDays": 14,
-    "summary": "No formal ceasefire is active, though temporary pauses in specific sectors are being discussed alongside potential nuclear talks."
+    "summary": "No durable ceasefire signal was detected across the latest source mix."
   }
 }
