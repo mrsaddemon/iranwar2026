@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2824,
+  "updateSequence": 2825,
   "lastUpdated": "2026-12-18",
-  "lastSyncedAt": "2026-12-18T01:42:31.230Z",
+  "lastSyncedAt": "2026-12-18T07:17:44.680Z",
   "warDay": 294,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire agreement is currently in place between the primary belligerents."
+    "summary": "No active ceasefire is in place as maritime attacks in the Persian Gulf and military operations in Lebanon continue."
   }
 }

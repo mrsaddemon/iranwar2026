@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2824,
+  "updateSequence": 2825,
   "lastUpdated": "2026-12-18",
-  "lastSyncedAt": "2026-12-18T01:42:31.230Z",
+  "lastSyncedAt": "2026-12-18T07:17:44.680Z",
   "warDay": 294,
-  "summary": "Ongoing conflict in the Middle East remains the primary focus of international observers as diplomatic efforts continue without a formal cessation of hostilities.",
+  "summary": "Iran escalates attempts to break the U.S. naval blockade by targeting multiple oil tankers in the Hormuz Strait, while Israel conducts initial strikes in Lebanon under a new government and political talks stall.",
   "lastNarrativeUpdate": "2026-12-18",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire agreement is currently in place between the primary belligerents."
+    "summary": "No active ceasefire is in place as maritime attacks in the Persian Gulf and military operations in Lebanon continue."
   },
   "actorOverrides": {
     "usa": {
@@ -18,36 +18,36 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.45
+        "precision": 0.82,
+        "aggression": 0.75
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 82
+        "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.8,
-        "aggression": 0.65
+        "precision": 0.84,
+        "aggression": 0.78
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 70
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.6
+        "precision": 0.61,
+        "aggression": 0.85
       }
     }
   },
   "global": {
-    "nuclearIndex": 35,
-    "escalationLevel": 58,
-    "oilDisruption": 42,
-    "tradeImpact": 41,
-    "sanctionsPressure": 63,
-    "globalPressure": 72,
+    "nuclearIndex": 78,
+    "escalationLevel": 84,
+    "oilDisruption": 89,
+    "tradeImpact": 79,
+    "sanctionsPressure": 67,
+    "globalPressure": 90,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,18 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 18",
-      "text": "International monitors report continued low-intensity engagements across established regional friction points.",
-      "severity": "info",
+      "date": "Dec 16",
+      "text": "Iran reportedly strikes at least eight oil tankers across the Middle East within 24 hours, expanding its targets in the Hormuz Strait.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Times of Israel",
+      "latestSinceUpdate": 2825
+    },
+    {
+      "date": "Dec 16",
+      "text": "Israel halts Iran strikes temporarily following claims of progress toward nuclear talks, though separate strikes occur in Lebanon under the new Eisenkot government.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2825
+    },
+    {
+      "date": "Dec 16",
+      "text": "Reports surface that U.S. military personnel were housed in Gulf hotels during Operation Epic Fury, drawing criticism over civilian safety.",
+      "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2824
+      "latestSinceUpdate": 2825
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "no recent items"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",
