@@ -1,53 +1,53 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2832,
+  "updateSequence": 2833,
   "lastUpdated": "2026-12-19",
-  "lastSyncedAt": "2026-12-19T17:32:50.961Z",
+  "lastSyncedAt": "2026-12-19T20:28:29.351Z",
   "warDay": 295,
-  "summary": "As the new Eisenkot government in Israel resumes strikes and regional maritime attacks escalate, oil prices rise amid expanded Iranian actions beyond the Strait of Hormuz and ongoing diplomatic talks.",
+  "summary": "Oil prices surged as Iran escalated tanker attacks in the Persian Gulf and Houthis struck Jazan, even as Israel reportedly paused some strikes amid potential nuclear talks.",
   "lastNarrativeUpdate": "2026-12-19",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire is in place as Israel resumes military operations and maritime attacks persist."
+    "summary": "No formal ceasefire is in effect, though Israel has temporarily halted some strikes amid nascent diplomatic discussions."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 92
+        "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.75
+        "precision": 0.85,
+        "aggression": 0.65
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 85
+        "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.8,
-        "aggression": 0.78
+        "precision": 0.82,
+        "aggression": 0.7
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 68
+        "militaryPower": 65
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.82
+        "precision": 0.5,
+        "aggression": 0.75
       }
     }
   },
   "global": {
-    "nuclearIndex": 64,
-    "escalationLevel": 79,
-    "oilDisruption": 72,
-    "tradeImpact": 66,
-    "sanctionsPressure": 67,
-    "globalPressure": 85,
+    "nuclearIndex": 62,
+    "escalationLevel": 74,
+    "oilDisruption": 68,
+    "tradeImpact": 62,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,35 +60,35 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 18",
-      "text": "IRGC reports two tankers on fire in the Strait of Hormuz as Houthi forces strike Jazan.",
+      "text": "IRGC reports two tankers on fire in the Strait of Hormuz amid expanded Iranian maritime attacks.",
       "severity": "critical",
       "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2832
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2833
     },
     {
       "date": "Dec 18",
-      "text": "Israel carries out strikes in Lebanon following the formation of the new Eisenkot government.",
+      "text": "Israel halts certain Iran strikes following U.S. statements regarding progress toward nuclear talks.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2832
-    },
-    {
-      "date": "Dec 17",
-      "text": "Reports indicate U.S. military personnel were housed in Gulf hotels during Operation Epic Fury, drawing criticism regarding civilian risk.",
-      "severity": "info",
       "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2832
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2833
     },
     {
-      "date": "Dec 16",
-      "text": "Oil gains over 5% for the week as Iranian tanker attacks expand beyond the Strait of Hormuz.",
+      "date": "Dec 18",
+      "text": "Reports emerge that U.S. military personnel were boarded in Gulf hotels during Operation Epic Fury, raising civilian safety concerns.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "CNBC",
-      "latestSinceUpdate": 2832
+      "sourceUrl": null,
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2833
+    },
+    {
+      "date": "Dec 18",
+      "text": "Global coal use hits a record 8.9 billion metric tons in 2026, defying expectations of decline.",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMimAFBVV95cUxNSld2dWgwS2NWSEhrMU45dktMMEdRcnVZUkdaM2ZaZV9ITEU0WHZSWHVQa256SkR2Ul9iQmV2N3VzMFZSTlREZWZYM3loV0lQRnpHcHBCTVowSW9iTWUwUUdEM1FXN1NFWE4zR1JfQ0Q5R3VqNXBvNTdsNHRnOUhucldMdEY0c1JOV0NKNGFLeW5OcEl3dnBTTw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2833
     }
   ],
   "sourceStatuses": [
