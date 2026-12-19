@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2829,
+  "updateSequence": 2830,
   "lastUpdated": "2026-12-19",
-  "lastSyncedAt": "2026-12-19T01:35:37.455Z",
+  "lastSyncedAt": "2026-12-19T06:54:11.305Z",
   "warDay": 295,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.12,
     "durationDays": 14,
-    "summary": "No formal ceasefire is in effect, though localized tactical pauses and diplomatic maneuverings regarding nuclear talks are reported."
+    "summary": "No active ceasefire is in place as regional strikes and maritime attacks continue to escalate."
   }
 }

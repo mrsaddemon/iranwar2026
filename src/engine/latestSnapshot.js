@@ -1,21 +1,21 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2829,
+  "updateSequence": 2830,
   "lastUpdated": "2026-12-19",
-  "lastSyncedAt": "2026-12-19T01:35:37.455Z",
+  "lastSyncedAt": "2026-12-19T06:54:11.305Z",
   "warDay": 295,
-  "summary": "Oil prices climbed past $88 per barrel as Iranian tanker attacks expanded beyond the Strait of Hormuz, while diplomatic talks and military actions continued involving Israel, the U.S., and regional proxy forces.",
+  "summary": "As Israel initiates strikes under its new government and tanker attacks expand across the Middle East, diplomatic efforts to avert full-scale escalation continue alongside rising friction over military protocols and proxy conflicts.",
   "lastNarrativeUpdate": "2026-12-19",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.12,
     "durationDays": 14,
-    "summary": "No formal ceasefire is in effect, though localized tactical pauses and diplomatic maneuverings regarding nuclear talks are reported."
+    "summary": "No active ceasefire is in place as regional strikes and maritime attacks continue to escalate."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 92
+        "militaryPower": 94
       },
       "behavior": {
         "precision": 0.81,
@@ -27,27 +27,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.83,
-        "aggression": 0.7
+        "precision": 0.79,
+        "aggression": 0.76
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 74
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.6,
-        "aggression": 0.75
+        "precision": 0.62,
+        "aggression": 0.78
       }
     }
   },
   "global": {
-    "nuclearIndex": 62,
-    "escalationLevel": 71,
+    "nuclearIndex": 58,
+    "escalationLevel": 74,
     "oilDisruption": 68,
     "tradeImpact": 62,
-    "sanctionsPressure": 65,
-    "globalPressure": 81,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,33 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 17",
-      "text": "The IRGC reported two oil tankers on fire in the Persian Gulf amid expanding attacks, while oil prices gained over 5% for the week.",
+      "text": "Iran hits at least 8 oil tankers across the Middle East as attacks spread beyond the Strait of Hormuz.",
       "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2829
+      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2830
     },
     {
       "date": "Dec 17",
-      "text": "Israel temporarily halted strikes on Iran following claims of progress toward nuclear talks, though regional clashes and missile threats persist.",
+      "text": "Israel carries out strikes in Lebanon following internal political transitions and government restructuring.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2829
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2830
     },
     {
       "date": "Dec 17",
-      "text": "Reports emerged criticizing the U.S. military for housing personnel in Gulf hotels during Operation Epic Fury, raising civilian safety concerns.",
+      "text": "Reports surface criticizing U.S. military lodging decisions during Operation Epic Fury regarding civilian proximity.",
       "severity": "info",
       "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2829
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2830
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
