@@ -1,53 +1,53 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2831,
+  "updateSequence": 2832,
   "lastUpdated": "2026-12-19",
-  "lastSyncedAt": "2026-12-19T13:04:58.450Z",
+  "lastSyncedAt": "2026-12-19T17:32:50.961Z",
   "warDay": 295,
-  "summary": "Tensions in the Strait of Hormuz persist as the IRGC reports burning tankers following mine strikes, while Israel halts targeted strikes amid diplomatic discussions involving U.S. nuclear talks.",
+  "summary": "As the new Eisenkot government in Israel resumes strikes and regional maritime attacks escalate, oil prices rise amid expanded Iranian actions beyond the Strait of Hormuz and ongoing diplomatic talks.",
   "lastNarrativeUpdate": "2026-12-19",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No formal ceasefire is in effect, though Israel has temporarily paused direct strikes amid nascent diplomatic and nuclear discussions."
+    "summary": "No active ceasefire is in place as Israel resumes military operations and maritime attacks persist."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 96
+        "militaryPower": 92
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.72
+        "precision": 0.82,
+        "aggression": 0.75
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 91
+        "militaryPower": 85
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.7
+        "precision": 0.8,
+        "aggression": 0.78
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 68
       },
       "behavior": {
-        "precision": 0.62,
-        "aggression": 0.8
+        "precision": 0.55,
+        "aggression": 0.82
       }
     }
   },
   "global": {
-    "nuclearIndex": 68,
-    "escalationLevel": 76,
-    "oilDisruption": 82,
-    "tradeImpact": 73,
-    "sanctionsPressure": 66,
-    "globalPressure": 86,
+    "nuclearIndex": 64,
+    "escalationLevel": 79,
+    "oilDisruption": 72,
+    "tradeImpact": 66,
+    "sanctionsPressure": 67,
+    "globalPressure": 85,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 17",
-      "text": "IRGC reports two tankers on fire in the Strait of Hormuz after hitting mines, while Houthis strike Jazan.",
+      "date": "Dec 18",
+      "text": "IRGC reports two tankers on fire in the Strait of Hormuz as Houthi forces strike Jazan.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2832
+    },
+    {
+      "date": "Dec 18",
+      "text": "Israel carries out strikes in Lebanon following the formation of the new Eisenkot government.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2831
+      "latestSinceUpdate": 2832
     },
     {
       "date": "Dec 17",
-      "text": "Israel halts Iran strikes following U.S. claims of progress toward nuclear talks and appeals for restraint pending a new government.",
-      "severity": "warning",
+      "text": "Reports indicate U.S. military personnel were housed in Gulf hotels during Operation Epic Fury, drawing criticism regarding civilian risk.",
+      "severity": "info",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2831
+      "latestSinceUpdate": 2832
     },
     {
-      "date": "Dec 17",
-      "text": "Reports surface criticizing the U.S. military for placing personnel in Gulf hotels during Operation Epic Fury, raising civilian risk concerns.",
+      "date": "Dec 16",
+      "text": "Oil gains over 5% for the week as Iranian tanker attacks expand beyond the Strait of Hormuz.",
       "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2831
-    },
-    {
-      "date": "Dec 17",
-      "text": "Clashes erupt in Beirut amid ongoing Hezbollah crackdown threats and local unrest challenging government disarmament pledges.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiWEFVX3lxTE1ZTVRxa2hpc05IaC1UWlVydjM2VlA2ZVMzeEQxRHdreTg1S1d1MVJGS3RMd2NmSjlGTjRWelo5TXIxcU1GSzFjUUVMTS1nenp0S19SdWh2ZTk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "BBC",
-      "latestSinceUpdate": 2831
+      "sourceUrl": "https://news.google.com/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "CNBC",
+      "latestSinceUpdate": 2832
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
