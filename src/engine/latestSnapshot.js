@@ -1,34 +1,34 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2830,
+  "updateSequence": 2831,
   "lastUpdated": "2026-12-19",
-  "lastSyncedAt": "2026-12-19T06:54:11.305Z",
+  "lastSyncedAt": "2026-12-19T13:04:58.450Z",
   "warDay": 295,
-  "summary": "As Israel initiates strikes under its new government and tanker attacks expand across the Middle East, diplomatic efforts to avert full-scale escalation continue alongside rising friction over military protocols and proxy conflicts.",
+  "summary": "Tensions in the Strait of Hormuz persist as the IRGC reports burning tankers following mine strikes, while Israel halts targeted strikes amid diplomatic discussions involving U.S. nuclear talks.",
   "lastNarrativeUpdate": "2026-12-19",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.12,
+    "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire is in place as regional strikes and maritime attacks continue to escalate."
+    "summary": "No formal ceasefire is in effect, though Israel has temporarily paused direct strikes amid nascent diplomatic and nuclear discussions."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 94
+        "militaryPower": 96
       },
       "behavior": {
-        "precision": 0.81,
-        "aggression": 0.65
+        "precision": 0.88,
+        "aggression": 0.72
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 91
       },
       "behavior": {
-        "precision": 0.79,
-        "aggression": 0.76
+        "precision": 0.85,
+        "aggression": 0.7
       }
     },
     "iran": {
@@ -37,17 +37,17 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.62,
-        "aggression": 0.78
+        "aggression": 0.8
       }
     }
   },
   "global": {
-    "nuclearIndex": 58,
-    "escalationLevel": 74,
-    "oilDisruption": 68,
-    "tradeImpact": 62,
+    "nuclearIndex": 68,
+    "escalationLevel": 76,
+    "oilDisruption": 82,
+    "tradeImpact": 73,
     "sanctionsPressure": 66,
-    "globalPressure": 82,
+    "globalPressure": 86,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,33 +60,41 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 17",
-      "text": "Iran hits at least 8 oil tankers across the Middle East as attacks spread beyond the Strait of Hormuz.",
+      "text": "IRGC reports two tankers on fire in the Strait of Hormuz after hitting mines, while Houthis strike Jazan.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2830
+      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2831
     },
     {
       "date": "Dec 17",
-      "text": "Israel carries out strikes in Lebanon following internal political transitions and government restructuring.",
+      "text": "Israel halts Iran strikes following U.S. claims of progress toward nuclear talks and appeals for restraint pending a new government.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2830
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2831
     },
     {
       "date": "Dec 17",
-      "text": "Reports surface criticizing U.S. military lodging decisions during Operation Epic Fury regarding civilian proximity.",
-      "severity": "info",
+      "text": "Reports surface criticizing the U.S. military for placing personnel in Gulf hotels during Operation Epic Fury, raising civilian risk concerns.",
+      "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2830
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2831
+    },
+    {
+      "date": "Dec 17",
+      "text": "Clashes erupt in Beirut amid ongoing Hezbollah crackdown threats and local unrest challenging government disarmament pledges.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiWEFVX3lxTE1ZTVRxa2hpc05IaC1UWlVydjM2VlA2ZVMzeEQxRHdreTg1S1d1MVJGS3RMd2NmSjlGTjRWelo5TXIxcU1GSzFjUUVMTS1nenp0S19SdWh2ZTk?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2831
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
