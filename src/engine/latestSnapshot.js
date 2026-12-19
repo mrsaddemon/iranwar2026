@@ -1,25 +1,25 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2828,
-  "lastUpdated": "2026-12-18",
-  "lastSyncedAt": "2026-12-18T22:28:36.722Z",
-  "warDay": 294,
-  "summary": "Tensions in the Middle East persist as Iranian forces target multiple oil tankers across the region and Houthi strikes hit Jazan, while internal political friction mounts in Israel over potential military actions against Iran.",
-  "lastNarrativeUpdate": "2026-12-18",
+  "updateSequence": 2829,
+  "lastUpdated": "2026-12-19",
+  "lastSyncedAt": "2026-12-19T01:35:37.455Z",
+  "warDay": 295,
+  "summary": "Oil prices climbed past $88 per barrel as Iranian tanker attacks expanded beyond the Strait of Hormuz, while diplomatic talks and military actions continued involving Israel, the U.S., and regional proxy forces.",
+  "lastNarrativeUpdate": "2026-12-19",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.15,
     "durationDays": 14,
-    "summary": "No active ceasefire is in place as maritime attacks and regional military operations continue."
+    "summary": "No formal ceasefire is in effect, though localized tactical pauses and diplomatic maneuverings regarding nuclear talks are reported."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 92
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.55
+        "precision": 0.81,
+        "aggression": 0.65
       }
     },
     "israel": {
@@ -27,13 +27,13 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.68
+        "precision": 0.83,
+        "aggression": 0.7
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 74
       },
       "behavior": {
         "precision": 0.6,
@@ -42,12 +42,12 @@ export const LATEST_SNAPSHOT = Object.freeze({
     }
   },
   "global": {
-    "nuclearIndex": 42,
-    "escalationLevel": 78,
-    "oilDisruption": 65,
-    "tradeImpact": 61,
-    "sanctionsPressure": 66,
-    "globalPressure": 83,
+    "nuclearIndex": 62,
+    "escalationLevel": 71,
+    "oilDisruption": 68,
+    "tradeImpact": 62,
+    "sanctionsPressure": 65,
+    "globalPressure": 81,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,41 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 17",
-      "text": "The IRGC reports two tankers on fire in the Strait of Hormuz and warns against unauthorized ship-to-ship oil transfers, while reports indicate at least eight tankers were hit across the Middle East within 24 hours.",
+      "text": "The IRGC reported two oil tankers on fire in the Persian Gulf amid expanding attacks, while oil prices gained over 5% for the week.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Times of Israel",
-      "latestSinceUpdate": 2828
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2829
     },
     {
       "date": "Dec 17",
-      "text": "Political divisions emerge in Israel as reports indicate Prime Minister Netanyahu attempted to secure support for an Iran strike amid resistance from military leadership and political rivals.",
+      "text": "Israel temporarily halted strikes on Iran following claims of progress toward nuclear talks, though regional clashes and missile threats persist.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2828
+      "latestSinceUpdate": 2829
     },
     {
       "date": "Dec 17",
-      "text": "Clashes erupt in Beirut amid threats of a Hezbollah crackdown, following recent Israeli strikes on underground missile complexes and court-ordered compensation rulings.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiWEFVX3lxTE1ZTVRxa2hpc05IaC1UWlVydjM2VlA2ZVMzeEQxRHdreTg1S1d1MVJGS3RMd2NmSjlGTjRWelo5TXIxcU1GSzFjUUVMTS1nenp0S19SdWh2ZTk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "BBC",
-      "latestSinceUpdate": 2828
-    },
-    {
-      "date": "Dec 17",
-      "text": "A new briefing report criticizes U.S. military lodging practices during Operation Epic Fury, alleging civilian risk from housing troops in hotels.",
+      "text": "Reports emerged criticizing the U.S. military for housing personnel in Gulf hotels during Operation Epic Fury, raising civilian safety concerns.",
       "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMi5wFBVV95cUxNZ1dlaVhMQnFRMk1PQnBHUWlCblRITjg3dm9weEotLTRrM3RGWjl1THRneXIzbDc0UHpiVXNTNWFodFM2SGluemdBUjIyRlF6cFVSMVNMTmNEdktlbXhqNW1Qb05FaVNZU000X0NmS0V0T3ZHejNpaWVVT3pMSF9GVkZBcWd5c0NUNDZzQ1VwSTNTSTVkQWtTWm9aV1Z4dWZfdVdzTDZueENvV1RoZnJMZU83NDJKTDB4a3lELWVIdTlFNmJ0SFR6WDJMX1lGRG5kcWhsd2toZ2hrNjRkLW41UERQLTNQb2s?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Amnesty International",
-      "latestSinceUpdate": 2828
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2829
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
@@ -123,18 +115,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "Regional Security",
-      "headline": "Protracted Operations Continue",
-      "summary": "Defense analysts note that military operations have settled into a sustained posture without decisive strategic shifts. Energy markets continue to monitor developments closely amid elevated baseline prices.",
-      "tone": "neutral",
-      "latestSinceUpdate": 2824
+      "perspective": "Western & Israeli",
+      "headline": "Targeted Operations and Diplomatic Pressures",
+      "summary": "Officials maintain defensive postures while weighing potential nuclear negotiations against ongoing maritime security threats in the Persian Gulf and Lebanon. Strategic pauses are being evaluated to test diplomatic openings.",
+      "tone": "skeptical",
+      "latestSinceUpdate": 2829
     },
     {
-      "perspective": "Economic Impact",
-      "headline": "Energy Markets Adapt to Prolonged Tensions",
-      "summary": "Financial institutions maintain risk premiums on crude benchmarks as transit routes remain subject to heightened security protocols. Supply chains continue to absorb the persistent geopolitical friction.",
-      "tone": "strained",
-      "latestSinceUpdate": 2824
+      "perspective": "Iranian & Regional",
+      "headline": "Resistance to Foreign Pressure and Maritime Retaliation",
+      "summary": "Tehran and allied networks continue asymmetric responses, targeting shipping lanes and demanding compensation from regional actors while asserting readiness to counter pre-emptive military moves.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2829
     }
   ]
 });
