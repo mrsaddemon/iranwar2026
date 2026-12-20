@@ -1,25 +1,25 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2835,
+  "updateSequence": 2836,
   "lastUpdated": "2026-12-20",
-  "lastSyncedAt": "2026-12-20T02:16:18.342Z",
+  "lastSyncedAt": "2026-12-20T08:18:55.435Z",
   "warDay": 296,
-  "summary": "Regional tensions persist as Houthi strikes target Saudi ports and the Strait of Hormuz experiences tanker disruptions, while Israel pauses direct strikes amid discussions involving potential nuclear talks.",
+  "summary": "Iran escalates retaliatory strikes against oil tankers and regional targets amid a persistent U.S. naval blockade, while diplomatic engagement over nuclear talks prompts a temporary halt in Israeli strikes.",
   "lastNarrativeUpdate": "2026-12-20",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.2,
     "durationDays": 14,
-    "summary": "No formal ceasefire is in effect, though Israel has temporarily halted direct strikes on Iran amid ongoing diplomatic maneuvers."
+    "summary": "No active ceasefire is in place, though Israel has temporarily paused direct strikes on Iran pending diplomatic developments."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 92
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.45
+        "aggression": 0.55
       }
     },
     "israel": {
@@ -28,26 +28,26 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.55
+        "aggression": 0.6
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 65
       },
       "behavior": {
-        "precision": 0.5,
-        "aggression": 0.75
+        "precision": 0.52,
+        "aggression": 0.78
       }
     }
   },
   "global": {
-    "nuclearIndex": 68,
-    "escalationLevel": 74,
-    "oilDisruption": 65,
-    "tradeImpact": 60,
+    "nuclearIndex": 72,
+    "escalationLevel": 78,
+    "oilDisruption": 82,
+    "tradeImpact": 73,
     "sanctionsPressure": 66,
-    "globalPressure": 82,
+    "globalPressure": 86,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,33 +60,41 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 18",
-      "text": "Houthis threaten Saudi ports after coalition hits Ras Isa.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2835
-    },
-    {
-      "date": "Dec 17",
-      "text": "IRGC reports two tankers on fire in Hormuz and Houthi strikes hit Jazan.",
+      "text": "IRGC reports multiple oil tankers on fire in the Strait of Hormuz following expanded Iranian strikes.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmONIBxAFBVV95cUxQbTRCZHN1ck5xWWpac0pBSkxBb1cwdzlZdTVCWllLX0M0a0pLbmhQZ1dTVmVSQjlWME9aYXVZTFMwM1ozWWlDQnJsc2YtZmplQzZmR2xIQVV1d2NJU1EyMGU2UGJUdDJ1TTYwXzNjTi1WT0l3SGltQW1SelpON0FNMzZYY0ZxNi1uMHd5NXNsSnZDbzVIcWZWeEZrdTY1VjdsTkt3UjJ2cmphWHUtQlY3ZkF3cWR5NEMtTE1CRElseDF5UWVt?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2835
-    },
-    {
-      "date": "Dec 17",
-      "text": "Israel halts Iran strikes following U.S. claims of progress toward nuclear talks.",
-      "severity": "info",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2835
+      "latestSinceUpdate": 2836
+    },
+    {
+      "date": "Dec 18",
+      "text": "Israel halts direct strikes on Iran after reports of progress toward nuclear talks and U.S. administration appeals.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2836
+    },
+    {
+      "date": "Dec 17",
+      "text": "Yemen's Houthis claim a strike on Jazan as maritime disruptions widen across the region.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2836
+    },
+    {
+      "date": "Dec 16",
+      "text": "U.S. naval forces face continued operational strain enforcing the blockade as Iran targets shipping lanes beyond the Strait of Hormuz.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2836
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (12 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",

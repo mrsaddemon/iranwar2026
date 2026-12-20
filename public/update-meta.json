@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2835,
+  "updateSequence": 2836,
   "lastUpdated": "2026-12-20",
-  "lastSyncedAt": "2026-12-20T02:16:18.342Z",
+  "lastSyncedAt": "2026-12-20T08:18:55.435Z",
   "warDay": 296,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.2,
     "durationDays": 14,
-    "summary": "No formal ceasefire is in effect, though Israel has temporarily halted direct strikes on Iran amid ongoing diplomatic maneuvers."
+    "summary": "No active ceasefire is in place, though Israel has temporarily paused direct strikes on Iran pending diplomatic developments."
   }
 }
