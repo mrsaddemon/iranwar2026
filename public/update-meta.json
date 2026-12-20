@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2838,
+  "updateSequence": 2839,
   "lastUpdated": "2026-12-20",
-  "lastSyncedAt": "2026-12-20T18:54:12.907Z",
+  "lastSyncedAt": "2026-12-20T22:14:34.557Z",
   "warDay": 296,
   "ceasefire": {
     "active": false,
-    "status": "fragile",
-    "confidence": 0.35,
+    "status": "none",
+    "confidence": 0.15,
     "durationDays": 2,
-    "summary": "A temporary and partial halt on Israeli strikes has been signaled amid nascent diplomatic talks, though wider hostilities and maritime attacks continue."
+    "summary": "No active ceasefire is in place, though temporary tactical pauses have occurred alongside preliminary diplomatic discussions."
   }
 }
