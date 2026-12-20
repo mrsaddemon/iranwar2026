@@ -1,25 +1,25 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2836,
+  "updateSequence": 2837,
   "lastUpdated": "2026-12-20",
-  "lastSyncedAt": "2026-12-20T08:18:55.435Z",
+  "lastSyncedAt": "2026-12-20T14:39:24.702Z",
   "warDay": 296,
-  "summary": "Iran escalates retaliatory strikes against oil tankers and regional targets amid a persistent U.S. naval blockade, while diplomatic engagement over nuclear talks prompts a temporary halt in Israeli strikes.",
+  "summary": "As Israel pauses strikes amid discussions on nuclear talks, Iran expands its maritime attacks on oil tankers beyond the Strait of Hormuz, coinciding with domestic security incidents and internal political shifts in Lebanon.",
   "lastNarrativeUpdate": "2026-12-20",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.2,
+    "confidence": 0.1,
     "durationDays": 14,
-    "summary": "No active ceasefire is in place, though Israel has temporarily paused direct strikes on Iran pending diplomatic developments."
+    "summary": "No formal ceasefire is active, though localized and temporary operational halts have occurred alongside ongoing diplomatic contacts."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 92
+        "militaryPower": 91
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.55
+        "aggression": 0.65
       }
     },
     "israel": {
@@ -33,22 +33,22 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     "iran": {
       "metrics": {
-        "militaryPower": 65
+        "militaryPower": 64
       },
       "behavior": {
-        "precision": 0.52,
+        "precision": 0.55,
         "aggression": 0.78
       }
     }
   },
   "global": {
-    "nuclearIndex": 72,
-    "escalationLevel": 78,
-    "oilDisruption": 82,
-    "tradeImpact": 73,
+    "nuclearIndex": 62,
+    "escalationLevel": 74,
+    "oilDisruption": 68,
+    "tradeImpact": 62,
     "sanctionsPressure": 66,
-    "globalPressure": 86,
-    "allianceInfluence": 73
+    "globalPressure": 82,
+    "allianceInfluence": 68
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -60,41 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 18",
-      "text": "IRGC reports multiple oil tankers on fire in the Strait of Hormuz following expanded Iranian strikes.",
+      "text": "Two cars explode west of Tehran resulting in reported casualties amid ongoing conflict conditions.",
       "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2836
+      "sourceUrl": "https://news.google.com/articles/CBMi8AFBVV95cUxQdkl1M1ljYUdSaHZEc0dRRGNOXzFObUZ0MWRxMmlsWW8xWVNQM1ZtRHNYWEh1RUVOb0JVWXBWNmZqeDhkTHo2LVFkc3ZnNW5nXzByeE9odGk4elF5bDZiM09YbjVVSVFoMlQ5ZTZwZnowTzV0RDNzNGFhNUptcG1SakNHSFpjZUNSRmdxSUJNaUhhLWl2ZWV2OHhnbkRkdG9VZXBnQjRERzZaekxKUEJGeG04ZWpyaFZKS0FZZ0FJVDR6cHhMLUJfLV9uejlRSWdCZG90R2gzQldmX25mcklqUGZUU3NvWVJySjBZRzBOZUnSAfcBQVVfeXFMT1FvR0huM1pqQm5iYmgyZjJTNjVkVnByTDFrVjU5RHZhS2hqRDFiRW44bC0xQ2RKcFdWWXpQWWd3ejhTbVVMaWFOTENMRTBHX0ZteVVkTzJlVTJ4VzFlU0ZuallkQmN1dE5tR0stUlhBaFQ2ZTBjZmhIVXpLdDFLd0xQRjlqVW5DQUhuY20wekJ4UEROMHd4c0g2WU1YSjgwRWVUbExVNkl3SThHZVBPZkc5QVVkVm90ZnRvOV9YWHotRWozTGNDbnUwZDFtVnFDaGFra29lajRualdZTjJtWkJ2OEduZUJOQ25PcjVfb0VPWklacFVwdw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Indian Express",
+      "latestSinceUpdate": 2837
     },
     {
       "date": "Dec 18",
-      "text": "Israel halts direct strikes on Iran after reports of progress toward nuclear talks and U.S. administration appeals.",
+      "text": "Israel halts Iran strikes following diplomatic indications of progress toward nuclear negotiations.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2836
+      "latestSinceUpdate": 2837
     },
     {
       "date": "Dec 17",
-      "text": "Yemen's Houthis claim a strike on Jazan as maritime disruptions widen across the region.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2836
-    },
-    {
-      "date": "Dec 16",
-      "text": "U.S. naval forces face continued operational strain enforcing the blockade as Iran targets shipping lanes beyond the Strait of Hormuz.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2836
+      "text": "Iran reportedly targets at least eight oil tankers across the Middle East within a 24-hour period, expanding strikes outside the Strait of Hormuz.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Times of Israel",
+      "latestSinceUpdate": 2837
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
