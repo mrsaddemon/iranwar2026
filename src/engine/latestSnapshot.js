@@ -1,34 +1,34 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2839,
-  "lastUpdated": "2026-12-20",
-  "lastSyncedAt": "2026-12-20T22:14:34.557Z",
-  "warDay": 296,
-  "summary": "Regional tensions persist as Iran escalates tanker attacks in the Strait of Hormuz and Houthis threaten Saudi ports following coalition strikes, while Israel pauses direct strikes on Iran amid evolving diplomatic talks.",
-  "lastNarrativeUpdate": "2026-12-20",
+  "updateSequence": 2840,
+  "lastUpdated": "2026-12-21",
+  "lastSyncedAt": "2026-12-21T01:19:32.369Z",
+  "warDay": 297,
+  "summary": "As the Iran war enters its 297th day, hostilities continue with reported tanker attacks in the Strait of Hormuz and targeted strikes in Lebanon, even as diplomatic discussions and temporary tactical pauses are explored.",
+  "lastNarrativeUpdate": "2026-12-21",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.2,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place, though temporary tactical pauses have occurred alongside preliminary diplomatic discussions."
+    "summary": "No formal ceasefire is in effect, though temporary tactical pauses and diplomatic channels remain under consideration."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 94
+        "militaryPower": 95
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.62
+        "aggression": 0.55
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 89
+        "militaryPower": 88
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.68
+        "aggression": 0.7
       }
     },
     "iran": {
@@ -36,16 +36,16 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.51,
-        "aggression": 0.78
+        "precision": 0.6,
+        "aggression": 0.75
       }
     }
   },
   "global": {
-    "nuclearIndex": 64,
+    "nuclearIndex": 68,
     "escalationLevel": 74,
-    "oilDisruption": 68,
-    "tradeImpact": 62,
+    "oilDisruption": 65,
+    "tradeImpact": 60,
     "sanctionsPressure": 66,
     "globalPressure": 82,
     "allianceInfluence": 73
@@ -59,42 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 18",
-      "text": "Iran reportedly targets at least 8 oil tankers in the Middle East and Strait of Hormuz within a 24-hour window.",
+      "date": "Dec 21",
+      "text": "Iran reportedly struck at least eight oil tankers across the Middle East within a 24-hour window amid ongoing US blockades.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "The Times of Israel",
-      "latestSinceUpdate": 2839
+      "latestSinceUpdate": 2840
     },
     {
-      "date": "Dec 18",
-      "text": "Israel halts direct strikes on Iran after diplomatic indications regarding potential nuclear talks.",
+      "date": "Dec 20",
+      "text": "Israel reportedly halted certain strikes against Iran following U.S. claims of progress toward nuclear talks.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2839
+      "latestSinceUpdate": 2840
     },
     {
-      "date": "Dec 18",
-      "text": "Houthis threaten Saudi ports following coalition airstrikes on Ras Isa.",
+      "date": "Dec 19",
+      "text": "Continued exchanges in Lebanon resulted in further casualties, with extensive structural damage reported in southern border areas.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2839
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2840
     },
     {
       "date": "Dec 18",
-      "text": "Clashes and political friction escalate in Beirut amid domestic pressure and Israeli strikes against Hezbollah.",
-      "severity": "warning",
+      "text": "Reports highlighted ongoing strains on U.S. naval forces maintaining the blockade and managing logistical footprints in the region.",
+      "severity": "info",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2839
+      "latestSinceUpdate": 2840
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
@@ -123,18 +123,25 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "Western / Diplomatic",
-      "headline": "Potential Opening for Nuclear Diplomacy",
-      "summary": "U.S. assertions of progress toward nuclear talks have contributed to a temporary pause in direct Israeli strikes against Iran. International stakeholders continue to press for diplomatic engagement to curb regional escalation.",
-      "tone": "skeptical",
-      "latestSinceUpdate": 2835
+      "perspective": "Western / U.S.",
+      "headline": "Enforcing maritime security and deterrence",
+      "summary": "Operations continue to counter Iranian regional proxies and secure critical energy corridors. Officials emphasize the sustainability of the blockade despite logistical strains.",
+      "tone": "strained",
+      "latestSinceUpdate": 2840
     },
     {
-      "perspective": "Regional / Axis",
-      "headline": "Continued Maritime and Gulf Operations",
-      "summary": "Embattled Iranian forces and aligned groups such as the Houthis maintain pressure across regional shipping lanes and infrastructure targets in the Gulf. Coalition responses have intensified around contested maritime checkpoints.",
+      "perspective": "Iranian",
+      "headline": "Resisting foreign blockade and asymmetric retaliation",
+      "summary": "Tehran maintains that asymmetric pressure and targeting of maritime traffic are valid responses to economic blockades. State figures decry ongoing foreign military operations.",
       "tone": "defiant",
-      "latestSinceUpdate": 2835
+      "latestSinceUpdate": 2840
+    },
+    {
+      "perspective": "Israeli",
+      "headline": "Decisive campaigns against regional threats",
+      "summary": "Military actions persist to degrade hostile infrastructure along northern borders and curb regional proliferation risks. Coordination with international partners remains active.",
+      "tone": "neutral",
+      "latestSinceUpdate": 2840
     }
   ]
 });

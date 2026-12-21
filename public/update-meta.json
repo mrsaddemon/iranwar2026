@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2839,
-  "lastUpdated": "2026-12-20",
-  "lastSyncedAt": "2026-12-20T22:14:34.557Z",
-  "warDay": 296,
+  "updateSequence": 2840,
+  "lastUpdated": "2026-12-21",
+  "lastSyncedAt": "2026-12-21T01:19:32.369Z",
+  "warDay": 297,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.2,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place, though temporary tactical pauses have occurred alongside preliminary diplomatic discussions."
+    "summary": "No formal ceasefire is in effect, though temporary tactical pauses and diplomatic channels remain under consideration."
   }
 }
