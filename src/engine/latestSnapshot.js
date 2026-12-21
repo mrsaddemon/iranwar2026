@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2841,
+  "updateSequence": 2842,
   "lastUpdated": "2026-12-21",
-  "lastSyncedAt": "2026-12-21T07:22:14.422Z",
+  "lastSyncedAt": "2026-12-21T16:58:44.327Z",
   "warDay": 297,
-  "summary": "As the U.S. blockade and tanker attacks persist in the Gulf, Israel halts certain strikes amid reported nuclear talks, while domestic political tensions rise in Lebanon.",
+  "summary": "As the Iran-U.S. conflict reaches its 297th day, hostilities in the Strait of Hormuz persist alongside escalating political friction in Lebanon and domestic debates within Israel and the United States.",
   "lastNarrativeUpdate": "2026-12-21",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.9,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in effect, though tactical pauses have occurred alongside tentative diplomatic discussions."
+    "summary": "No active ceasefire or truce is currently in place between the belligerents."
   },
   "actorOverrides": {
     "usa": {
@@ -18,37 +18,37 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 91
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.61
+        "precision": 0.85,
+        "aggression": 0.62
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 85
+        "militaryPower": 84
       },
       "behavior": {
-        "precision": 0.84,
-        "aggression": 0.65
+        "precision": 0.82,
+        "aggression": 0.78
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 62
+        "militaryPower": 68
       },
       "behavior": {
-        "precision": 0.48,
-        "aggression": 0.73
+        "precision": 0.55,
+        "aggression": 0.75
       }
     }
   },
   "global": {
-    "nuclearIndex": 72,
-    "escalationLevel": 68,
-    "oilDisruption": 64,
-    "tradeImpact": 58,
-    "sanctionsPressure": 65,
-    "globalPressure": 80,
-    "allianceInfluence": 68
+    "nuclearIndex": 42,
+    "escalationLevel": 74,
+    "oilDisruption": 65,
+    "tradeImpact": 60,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
+    "allianceInfluence": 73
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -59,42 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 17",
-      "text": "Israel temporarily halts Iran strikes following U.S. claims of progress toward nuclear talks.",
-      "severity": "info",
+      "date": "Dec 21",
+      "text": "U.S. officials state that resolution with Iran remains distant as attacks in the Strait of Hormuz continue.",
+      "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2841
+      "latestSinceUpdate": 2842
     },
     {
-      "date": "Dec 17",
-      "text": "Iran escalates maritime actions, reportedly hitting at least 8 oil tankers across the Middle East within 24 hours.",
+      "date": "Dec 20",
+      "text": "Strait of Hormuz ship attacks reach a new weekly record, according to ongoing maritime tracking.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Times of Israel",
-      "latestSinceUpdate": 2841
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2842
     },
     {
-      "date": "Dec 17",
-      "text": "Deadly anti-government clashes and rallies staged by Hezbollah occur in Beirut amid intensifying political power struggles.",
+      "date": "Dec 19",
+      "text": "A drone strike disrupts oil pumping infrastructure in southern Iraq.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Euronews.com",
+      "latestSinceUpdate": 2842
+    },
+    {
+      "date": "Dec 18",
+      "text": "Israeli military strikes Hezbollah targets in Lebanon as the regional conflict intensifies.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2841
-    },
-    {
-      "date": "Dec 17",
-      "text": "Reports indicate U.S. military logistics and naval forces face ongoing strain from the blockade and operational requirements in the region.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2841
+      "latestSinceUpdate": 2842
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
