@@ -1,51 +1,51 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2842,
+  "updateSequence": 2843,
   "lastUpdated": "2026-12-21",
-  "lastSyncedAt": "2026-12-21T16:58:44.327Z",
+  "lastSyncedAt": "2026-12-21T23:30:19.599Z",
   "warDay": 297,
-  "summary": "As the Iran-U.S. conflict reaches its 297th day, hostilities in the Strait of Hormuz persist alongside escalating political friction in Lebanon and domestic debates within Israel and the United States.",
+  "summary": "On Day 297 of the conflict, maritime attacks continue in the Strait of Hormuz alongside domestic political strains in the United States and Lebanon, while officials signal that a resolution to the war remains distant.",
   "lastNarrativeUpdate": "2026-12-21",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.9,
+    "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire or truce is currently in place between the belligerents."
+    "summary": "No active ceasefire or truce is in effect, with hostilities continuing across regional fronts."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 91
+        "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.62
+        "precision": 0.88,
+        "aggression": 0.65
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 84
+        "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.78
+        "precision": 0.85,
+        "aggression": 0.7
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 68
+        "militaryPower": 65
       },
       "behavior": {
         "precision": 0.55,
-        "aggression": 0.75
+        "aggression": 0.72
       }
     }
   },
   "global": {
-    "nuclearIndex": 42,
+    "nuclearIndex": 62,
     "escalationLevel": 74,
-    "oilDisruption": 65,
-    "tradeImpact": 60,
+    "oilDisruption": 68,
+    "tradeImpact": 62,
     "sanctionsPressure": 66,
     "globalPressure": 82,
     "allianceInfluence": 73
@@ -60,41 +60,41 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 21",
-      "text": "U.S. officials state that resolution with Iran remains distant as attacks in the Strait of Hormuz continue.",
+      "text": "Tankers hit by projectiles in the Strait of Hormuz as maritime disruptions continue.",
+      "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2843
+    },
+    {
+      "date": "Dec 21",
+      "text": "U.S. officials state that the country is not close to resolving the Iran war amid ongoing regional clashes.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2842
+      "latestSinceUpdate": 2843
     },
     {
       "date": "Dec 20",
-      "text": "Strait of Hormuz ship attacks reach a new weekly record, according to ongoing maritime tracking.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?hl=en-US&gl=US&ceid=US:en",
+      "text": "Tens of thousands of Hezbollah supporters stage a mass protest in central Beirut, resulting in reported casualties.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "BBC",
-      "latestSinceUpdate": 2842
+      "latestSinceUpdate": 2843
     },
     {
       "date": "Dec 19",
-      "text": "A drone strike disrupts oil pumping infrastructure in southern Iraq.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMixAFBVV95cUxPY3NMTXFlT0JoUDNoa01CcWRpYVF1QWtDVjRFTEdmM0swa21CY1FzeE1oQ0RqU0E5V05xV3MwTlRwc0NNVWZpMFBRcjRGb01ycS1lRFBXT3FYSFMydVo4cVF3MjM2bmFJcGFwbVAzWlFuYXZRRHRyUHpDc2ZQdFMzWnlDR0ZodXNkTWpUSVByX0lmYjNuWmhkTHpMOEJqWVZpeC1ZS3JIRG05Nm14dWVnNWRZMjd6dzZybDQzci1pVGJ0bDdt?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Euronews.com",
-      "latestSinceUpdate": 2842
-    },
-    {
-      "date": "Dec 18",
-      "text": "Israeli military strikes Hezbollah targets in Lebanon as the regional conflict intensifies.",
-      "severity": "warning",
+      "text": "Political disclosures emerge in Israel regarding past directives concerning potential military actions against Iran.",
+      "severity": "info",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2842
+      "latestSinceUpdate": 2843
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
