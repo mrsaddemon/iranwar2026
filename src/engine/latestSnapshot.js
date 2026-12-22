@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2845,
+  "updateSequence": 2846,
   "lastUpdated": "2026-12-22",
-  "lastSyncedAt": "2026-12-22T11:24:36.771Z",
+  "lastSyncedAt": "2026-12-22T18:11:49.780Z",
   "warDay": 298,
   "summary": "Regional hostilities continue as US airstrikes target Iranian-backed militias in Iraq, Strait of Hormuz shipping attacks reach new weekly highs, and political turmoil escalates in Lebanon following large Hezbollah-led protests.",
   "lastNarrativeUpdate": "2026-12-22",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.95,
+    "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire or diplomatic truce is currently in place between the belligerents."
+    "summary": "No durable ceasefire signal was detected across the latest source mix."
   },
   "actorOverrides": {
     "usa": {
@@ -60,35 +60,51 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 22",
-      "text": "US forces execute a deadly airstrike in Iraq targeting an Iranian-backed militia following ongoing regional tensions.",
+      "text": "Iran war live: Tehran pledges ‘painful revenge’ after deadly strike in Iraq",
       "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2845
+      "sourceUrl": "https://news.google.com/articles/CBMiwAFBVV95cUxNWWdjR1NRZEFfWUYyNnMya2xQYnllNFZlN0FQaTFtTEdPVWZDRjNLcGpmX0IyWUl4V0FJenBLTXduTHlNRkFRQS14SGVWVnQyVjVpSXdMVlFoVE1JeUhXaFl3bWFoeDN5WjZ0eXlDQ2NKSlFXZGRUR0hmYjVmMUZxZXdSTk1NMHFBWU1ROTZsa3gydFp2QzRVX0kyVmlZRm5HQmFRTDVyZDA5LXRTZ2JJTmNZaGJHcEo3ZEpwLTRBOEfSAcYBQVVfeXFMTmVVQ1NScl85OEczaUQwQk1HQV9LRFVzeXJpdVAycWl1bC0tYkhISUtwVXVYbU5tRlZRNUdVeG9RTUpaTVc3Rm5DSzdrSTEtaVVFd1Q3MzJZOU9YbEo2bTdSSVRxbG1JM3NfWmZldG1EMFhOeXhSTmpTZ2twOXZ4S1N1alFRMnpwaVU1RVQ2SVdlTzVndVp2UHFNdWswUjVrM1dmdEowNFNXZElOTXFJRlFHSmNzbUVESWI4YXJMX1drYmpsckp3?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2846
     },
     {
       "date": "Dec 22",
-      "text": "Strait of Hormuz ship attacks reach a new weekly record amid persistent disruptions to maritime traffic.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2845
+      "text": "Iran Update, December 21, 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxNaURBVjMxOUZiMkVZaVozcHFYTWpDQldVeHc3Slp4Qk41Wk5UR0JjckVKM2xRQVdZcTI3ZmZYS2dvenVqSUJOTV9SS0FCUmhiWERuRjRRMWhwZlc1RktvTDBiYWI2NmQyZFA2VWpyN3djaEZ0VWlybUpmR1ZiS1c4aWNmaGJudw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Institute for the Study of War",
+      "latestSinceUpdate": 2846
     },
     {
       "date": "Dec 22",
-      "text": "Hezbollah stages large anti-government protests in Beirut resulting in one fatality and heightened political stand-offs.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2845
+      "text": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "CNBC",
+      "latestSinceUpdate": 2846
     },
     {
       "date": "Dec 22",
-      "text": "Iran claims a missile and drone barrage targeted a US air base and Patriot defenses in Kuwait.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMirgFBVV95cUxPR2tEOTZWN0VxcVN0NVRiZEpQNXhwQTFRRFI5TE9rSjBUbDU2aEJUWTkzeHg2R3hoSHJYbEJON3RKZVJ3WWlETUM2OUVfSEZNM2Y2TWp1MjIwUThPMnVNc2ItcG81dGlvdmJfc0J1Yi04X0xFTmVFMkxqZFFnRFJOdzVOVHFpc2JkcjBDU0gwRS1IUkVZSjBEVXVhUWJnU2VRaDkxY2FXT1poMnN1eUHSAbMBQVVfeXFMTjY4OGgxRzBDQzJ2Tm1QQ2xIWlhHak1jNGdIdWxobEZLcktBbFFnVk92VXBZV05tbEo4TWhMQ09SaUNtRkliRGRLRGdQeXA3bUVzMUlLelRPRlFqcDl3Wks1UENsdEVWQWxpMTJRNllibGZDSHZ2YzJJTGNGVHJtMmtwX1FvRFBoWXdpbHphQy1oRWdOT3IwRTVKSG1FX0xIMk84TU5hQkkwdUxQZERVVzRBdEk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2845
+      "text": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMirgFBVV95cUxORE9YUWRxd0FlbnAxdHZub2RucGx0RDYyMFc5LTZFcTI0dVJXdVM3MnlXQjF4b2tMVFNHcHk2c1pTc09VRC1ISzczeFduSlp6dEdmeENQeENWcjlTakxZNk1xRUwzM3dQcXI1UFpNYUxUWXFTdFFVRDM0RWVuOHVxZzYxRUNDMG5OX2loRENxTUNvODRVaFNEYklucF9mdy1DaG9tWkZ5X2FaaFJaUXc?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Guardian",
+      "latestSinceUpdate": 2846
+    },
+    {
+      "date": "Dec 22",
+      "text": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Axios",
+      "latestSinceUpdate": 2846
+    },
+    {
+      "date": "Dec 22",
+      "text": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxObFNKVTRiWkRJZ19HUTRIdlJYa2xiczJiZzRMRjhFRlNkVzkxSDdxdmFPZzV2WnBQemNFeHhHZXNtQjNoLVhIQV94NVdKM2ZLelRJTW1xOU9rT1ZzZTlubGxaanlDcXEwRjRKaGJyb0JhUGlPdjl5VGxlOWVfczhzcXdBU2tsYWd3SlZCeUpoeU1LZlRKN2ZWdVJSVDhXTjFlVGp5UTUxemxfdXg3dUk0YjZHS1ctREVBUDBB?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "WSJ",
+      "latestSinceUpdate": 2846
     }
   ],
   "sourceStatuses": [
