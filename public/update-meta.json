@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2850,
+  "updateSequence": 2851,
   "lastUpdated": "2026-12-23",
-  "lastSyncedAt": "2026-12-23T17:37:23.576Z",
+  "lastSyncedAt": "2026-12-23T22:08:46.689Z",
   "warDay": 299,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in place, though recent statements indicate a temporary tactical pause in major offensive strikes against Iran."
+    "summary": "No active ceasefire is in place as maritime attacks and targeted strikes continue."
   }
 }

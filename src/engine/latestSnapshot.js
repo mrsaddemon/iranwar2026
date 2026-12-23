@@ -1,53 +1,53 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2850,
+  "updateSequence": 2851,
   "lastUpdated": "2026-12-23",
-  "lastSyncedAt": "2026-12-23T17:37:23.576Z",
+  "lastSyncedAt": "2026-12-23T22:08:46.689Z",
   "warDay": 299,
-  "summary": "Tensions persist in the Strait of Hormuz amid tanker attacks and US-Iran strikes, while US and Israeli leadership indicate a temporary pause in broader military escalation.",
+  "summary": "Strait of Hormuz tanker attacks reach a new weekly high while diplomatic signals remain mixed amid ongoing regional clashes.",
   "lastNarrativeUpdate": "2026-12-23",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in place, though recent statements indicate a temporary tactical pause in major offensive strikes against Iran."
+    "summary": "No active ceasefire is in place as maritime attacks and targeted strikes continue."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 96
+        "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.62
+        "precision": 0.85,
+        "aggression": 0.55
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 89
+        "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.9,
-        "aggression": 0.68
+        "precision": 0.82,
+        "aggression": 0.75
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 68
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.45,
-        "aggression": 0.72
+        "precision": 0.55,
+        "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 42,
-    "escalationLevel": 67,
-    "oilDisruption": 64,
-    "tradeImpact": 58,
-    "sanctionsPressure": 65,
-    "globalPressure": 79,
+    "nuclearIndex": 45,
+    "escalationLevel": 78,
+    "oilDisruption": 68,
+    "tradeImpact": 63,
+    "sanctionsPressure": 66,
+    "globalPressure": 84,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,33 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 22",
-      "text": "Four tankers are reported on fire in the Strait of Hormuz alongside ongoing shipping disruptions and a downed US drone near Qeshm.",
+      "text": "Strait of Hormuz ship attacks reach a new weekly record as regional maritime clashes persist.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiwgFBVV95cUxNd3hHZk5GQktZcDVwMDdxR2lkLU9kZ0thbmhiQUxoYVhINU1wVDJpLUIxbU1vT2I0QTI5WG1mMGI1Zzc5Nk95LW54eER4Sy11UjhyX2JnOWx3MFlfakJIZTdfTFVBMEl0TVNPUjdoaXJldVE0bFBBZjN2RVVQeF9LX25IczRNVGo1VDVHTDNsVUFYSG91RDJpajZEMDFFSHVMVXBNNmFDSXcxTXpQbk9vZXV6NTgxVGxxNTZMVkRxZElOUQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2850
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2851
     },
     {
       "date": "Dec 22",
-      "text": "US President Trump and Israeli official Eisenkot meet, stating there are no immediate plans to renew large-scale strikes against Iran.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxORk5yZERrdGZoUk9lUUdoaW81OS1vMl9vVFpBSHN5cVhxZlRqVGVnOGdfZS1BZTR1SDVuRzFEbGtUWWd1cVZQYnppYk1TUWVOZjctQjFiLW9RS0NmT0pQSXpvTnNiSEZFbVlxU2hCSHpITmNEdEVpV0J4c0dxYS02LXhJa9IBiAFBVV95cUxNeXdsMnZBYmg2cWI5VjRzUXgybVU0V2pOR1k3SU1WRWhITTdRRzkwbzAyM1FfM0Q0TWVsT1JpNnpKd2hxRlNsdE5JR2ltNnVoRDF2b3JYWkxpSUpTaEJVNGs3M0JGY3NGbl9hdG5YYVozUkVET2dIQTdrcjF3am0wOHdoOHBkejZs?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Hill",
-      "latestSinceUpdate": 2850
+      "text": "US President Trump states there is no immediate plan for new military action against Iran following a meeting with Israel's Eisenkot.",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "CNBC",
+      "latestSinceUpdate": 2851
     },
     {
       "date": "Dec 22",
-      "text": "Deadly clashes and protests emerge in Lebanon as pressure grows on Hezbollah to disarm, accompanied by Israeli strikes on eastern Bekaa.",
+      "text": "Israel launches new strikes on Hezbollah weapons sites in east Bekaa amid rising domestic tensions in Lebanon.",
       "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2850
+      "sourceUrl": "https://news.google.com/articles/CBMiuAFBVV95cUxQOXExQ2NIQ1RnNWdJRENnaW9BTnF0UlZ2NEdDUk1WbTFqeC1Hc3hVQ0VkUTZYSHpwMU1KeVhhOTNYVld6MFRtTmVjZUVac3dUZHJad1lEWXZsLU9fbnBQVXpBeU9NYVZlUmo5ZFRTYW15Y0hXTEk5UmhGSHB0QlNPMUVXTTRDRXFjZmFnT1hwdFdEa3JVRF9jZ2gtZlk3RWUya3FMTzZtUTRnZkNDT0puU1BiSmhmZ3h3?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Naharnet",
+      "latestSinceUpdate": 2851
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
