@@ -1,54 +1,54 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2849,
+  "updateSequence": 2850,
   "lastUpdated": "2026-12-23",
-  "lastSyncedAt": "2026-12-23T10:46:05.587Z",
+  "lastSyncedAt": "2026-12-23T17:37:23.576Z",
   "warDay": 299,
-  "summary": "Strait of Hormuz ship attacks reach a new weekly record as U.S. and Israeli leadership signal no immediate plans for new large-scale military strikes following high-level consultations.",
+  "summary": "Tensions persist in the Strait of Hormuz amid tanker attacks and US-Iran strikes, while US and Israeli leadership indicate a temporary pause in broader military escalation.",
   "lastNarrativeUpdate": "2026-12-23",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.15,
     "durationDays": 2,
-    "summary": "No active ceasefire or formal truce is currently in place, with ongoing maritime clashes and regional strikes continuing."
+    "summary": "No formal ceasefire is in place, though recent statements indicate a temporary tactical pause in major offensive strikes against Iran."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 94
+        "militaryPower": 96
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.55
+        "precision": 0.88,
+        "aggression": 0.62
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 89
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.6
+        "precision": 0.9,
+        "aggression": 0.68
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 62
+        "militaryPower": 68
       },
       "behavior": {
-        "precision": 0.5,
-        "aggression": 0.7
+        "precision": 0.45,
+        "aggression": 0.72
       }
     }
   },
   "global": {
-    "nuclearIndex": 48,
-    "escalationLevel": 72,
-    "oilDisruption": 65,
-    "tradeImpact": 60,
-    "sanctionsPressure": 66,
-    "globalPressure": 81,
-    "allianceInfluence": 68
+    "nuclearIndex": 42,
+    "escalationLevel": 67,
+    "oilDisruption": 64,
+    "tradeImpact": 58,
+    "sanctionsPressure": 65,
+    "globalPressure": 79,
+    "allianceInfluence": 73
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -60,35 +60,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 22",
-      "text": "CENTCOM disables a vessel in the region while Iranian sources report a tanker struck a sea mine.",
+      "text": "Four tankers are reported on fire in the Strait of Hormuz alongside ongoing shipping disruptions and a downed US drone near Qeshm.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiwAFBVV95cUxNWWdjR1NRZEFfWUYyNnMya2xQYnllNFZlN0FQaTFtTEdPVWZDRjNLcGpmX0IyWUl4V0FJenBLTXduTHlNRkFRQS14SGVWVnQyVjVpSXdMVlFoVE1JeUhXaFl3bWFoeDN5WjZ0eXlDQ2NKSlFXZGRUR0hmYjVmMUZxZXdSTk1NMHFBWU1ROTZsa3gydFp2QzRVX0kyVmlZRm5HQmFRTDVyZDA5LXRTZ2JJTmNZaGJHcEo3ZEpwLTRBOEfSAcYBQVVfeXFMTmVVQ1NScl85OEczaUQwQk1HQV9LRFVzeXJpdVAycWl1bC0tYkhISUtwVXVYbU5tRlZRNUdVeG9RTUpaTVc3Rm5DSzdrSTEtaVVFd1Q3MzJZOU9YbEo2bTdSSVRxbG1JM3NfWmZldG1EMFhOeXhSTmpTZ2twOXZ4S1N1alFRMnpwaVU1RVQ2SVdlTzVndVp2UHFNdWswUjVrM1dmdEowNFNXZElOTXFJRlFHSmNzbUVESWI4YXJMX1drYmpsckp3?hl=en-US&gl=US&ceid=US:en",
+      "sourceUrl": "https://news.google.com/articles/CBMiwgFBVV95cUxNd3hHZk5GQktZcDVwMDdxR2lkLU9kZ0thbmhiQUxoYVhINU1wVDJpLUIxbU1vT2I0QTI5WG1mMGI1Zzc5Nk95LW54eER4Sy11UjhyX2JnOWx3MFlfakJIZTdfTFVBMEl0TVNPUjdoaXJldVE0bFBBZjN2RVVQeF9LX25IczRNVGo1VDVHTDNsVUFYSG91RDJpajZEMDFFSHVMVXBNNmFDSXcxTXpQbk9vZXV6NTgxVGxxNTZMVkRxZElOUQ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2849
+      "latestSinceUpdate": 2850
     },
     {
       "date": "Dec 22",
-      "text": "U.S. Secretary of State Rubio confirms the conflict is not close to resolution as maritime attacks continue.",
+      "text": "US President Trump and Israeli official Eisenkot meet, stating there are no immediate plans to renew large-scale strikes against Iran.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMidkFVX3lxTFA0Wm9JaUlEaF9MbktoSm1MRjB5elIzenV0MnBKeFhEMnhIYlRKVGFZZThibDhRVWxYUFhtNS1JSFV5bXFGazZ0eW1ZbUk5TmplSVNWc1RDUU1lREl3UktqcmVlVkptZFVHaHE5cVdOb25IelVsVUHSAXtBVV95cUxOT1JsZmZOQ3RpNVFUNFNPaWN1bW9VXzh5UHliNVVfMXMtcFk0bzRpeGJhZ2ZmUm13OGpIdjZWYXlyZjJOOHI4cmpEVERNYmprdGxkXzI5cHFpUnNTelU5N29PaW41ZHoxdXlfS1NONldELWFFcjBib252Ulk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "CNBC",
-      "latestSinceUpdate": 2849
-    },
-    {
-      "date": "Dec 22",
-      "text": "President Trump and Israeli official Eisenkot state there are no immediate plans for renewed military strikes on Iran.",
-      "severity": "info",
       "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxORk5yZERrdGZoUk9lUUdoaW81OS1vMl9vVFpBSHN5cVhxZlRqVGVnOGdfZS1BZTR1SDVuRzFEbGtUWWd1cVZQYnppYk1TUWVOZjctQjFiLW9RS0NmT0pQSXpvTnNiSEZFbVlxU2hCSHpITmNEdEVpV0J4c0dxYS02LXhJa9IBiAFBVV95cUxNeXdsMnZBYmg2cWI5VjRzUXgybVU0V2pOR1k3SU1WRWhITTdRRzkwbzAyM1FfM0Q0TWVsT1JpNnpKd2hxRlNsdE5JR2ltNnVoRDF2b3JYWkxpSUpTaEJVNGs3M0JGY3NGbl9hdG5YYVozUkVET2dIQTdrcjF3am0wOHdoOHBkejZs?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "The Hill",
-      "latestSinceUpdate": 2849
+      "latestSinceUpdate": 2850
     },
     {
       "date": "Dec 22",
-      "text": "U.S. forces execute a strike in Iraq targeting an Iranian-backed militia.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Washington Post",
-      "latestSinceUpdate": 2849
+      "text": "Deadly clashes and protests emerge in Lebanon as pressure grows on Hezbollah to disarm, accompanied by Israeli strikes on eastern Bekaa.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2850
     }
   ],
   "sourceStatuses": [
