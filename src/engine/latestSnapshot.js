@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2847,
-  "lastUpdated": "2026-12-22",
-  "lastSyncedAt": "2026-12-22T23:15:11.974Z",
-  "warDay": 298,
-  "summary": "Strait of Hormuz ship attacks reach a new weekly high as U.S. and regional forces exchange strikes, while political friction mounts in Washington and Israel over war strategy.",
-  "lastNarrativeUpdate": "2026-12-22",
+  "updateSequence": 2848,
+  "lastUpdated": "2026-12-23",
+  "lastSyncedAt": "2026-12-23T03:22:38.621Z",
+  "warDay": 299,
+  "summary": "Strait of Hormuz ship attacks reach a new weekly record as regional clashes expand to Iraq and Kuwait, while political debates intensify in Washington and mass protests occur in Beirut.",
+  "lastNarrativeUpdate": "2026-12-23",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as maritime attacks and targeted strikes continue across the region."
+    "summary": "No active ceasefire or cessation of hostilities is currently in place across the Persian Gulf or regional operational theaters."
   },
   "actorOverrides": {
     "usa": {
@@ -19,7 +19,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.65
+        "aggression": 0.55
       }
     },
     "israel": {
@@ -28,7 +28,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.7
+        "aggression": 0.5
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 62
       },
       "behavior": {
-        "precision": 0.5,
-        "aggression": 0.75
+        "precision": 0.45,
+        "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 58,
-    "escalationLevel": 74,
-    "oilDisruption": 68,
-    "tradeImpact": 62,
+    "nuclearIndex": 55,
+    "escalationLevel": 72,
+    "oilDisruption": 65,
+    "tradeImpact": 60,
     "sanctionsPressure": 66,
-    "globalPressure": 82,
+    "globalPressure": 81,
     "allianceInfluence": 68
   },
   "alliance": {
@@ -60,27 +60,35 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 21",
-      "text": "CENTCOM disables a vessel in the Persian Gulf as attacks in the Strait of Hormuz reach a new weekly record.",
+      "text": "CENTCOM disables a vessel as Strait of Hormuz ship attacks reach a new weekly high and strikes affect targets in Iraq and Kuwait.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "BBC",
-      "latestSinceUpdate": 2847
+      "latestSinceUpdate": 2848
     },
     {
       "date": "Dec 21",
-      "text": "U.S. forces launch a strike in Iraq against an Iranian-backed militia following reported regional attacks.",
+      "text": "President Trump states there are no immediate plans to renew strikes on Iran following a meeting with Israeli figures, even as regional skirmishes continue.",
       "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxORk5yZERrdGZoUk9lUUdoaW81OS1vMl9vVFpBSHN5cVhxZlRqVGVnOGdfZS1BZTR1SDVuRzFEbGtUWWd1cVZQYnppYk1TUWVOZjctQjFiLW9RS0NmT0pQSXpvTnNiSEZFbVlxU2hCSHpITmNEdEVpV0J4c0dxYS02LXhJa9IBiAFBVV95cUxNeXdsMnZBYmg2cWI5VjRzUXgybVU0V2pOR1k3SU1WRWhITTdRRzkwbzAyM1FfM0Q0TWVsT1JpNnpKd2hxRlNsdE5JR2ltNnVoRDF2b3JYWkxpSUpTaEJVNGs3M0JGY3NGbl9hdG5YYVozUkVET2dIQTdrcjF3am0wOHdoOHBkejZs?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Hill",
+      "latestSinceUpdate": 2848
+    },
+    {
+      "date": "Dec 21",
+      "text": "Tens of thousands of Hezbollah supporters stage a mass anti-government protest in central Beirut amid domestic political transition.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2848
+    },
+    {
+      "date": "Dec 21",
+      "text": "U.S. forces launch a strike in Iraq against an Iranian-backed militia following attacks on regional assets.",
+      "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "The Washington Post",
-      "latestSinceUpdate": 2847
-    },
-    {
-      "date": "Dec 21",
-      "text": "Secretary of State Rubio confirms that the United States is not close to resolving the conflict as naval skirmishes persist.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2847
+      "latestSinceUpdate": 2848
     }
   ],
   "sourceStatuses": [
@@ -115,25 +123,25 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "United States and Allies",
-      "headline": "Sustaining Pressure in Maritime Chokepoints",
-      "summary": "U.S. and coalition officials maintain defensive and retaliatory operations to secure regional waterways and counter proxy threats. Washington emphasizes long-term deterrence despite persistent escalations.",
-      "tone": "skeptical",
-      "latestSinceUpdate": 2844
+      "perspective": "United States",
+      "headline": "Maintaining Deterrence Amid Regional Friction",
+      "summary": "U.S. leadership indicates no immediate plans for major new military actions while maintaining active defense of shipping lanes and responding to militia strikes in Iraq. Congressional scrutiny over conflict costs and strategy continues to grow.",
+      "tone": "strained",
+      "latestSinceUpdate": 2848
     },
     {
-      "perspective": "Iranian Leadership and Proxies",
-      "headline": "Resisting External Pressure and Regional Coalition Strikes",
-      "summary": "Tehran and its regional allies condemn ongoing coalition airstrikes and U.S. interventions in Iraq and Yemen. Allied groups continue asymmetric operations across maritime routes and domestic protest arenas.",
+      "perspective": "Iran",
+      "headline": "Defending Sovereignty Against Maritime and Regional Aggression",
+      "summary": "Tehran attributes ongoing maritime incidents to external intervention and regional mine hazards while maintaining asymmetric pressure through allied networks in the Gulf and Levant.",
       "tone": "defiant",
-      "latestSinceUpdate": 2844
+      "latestSinceUpdate": 2848
     },
     {
-      "perspective": "Internal Domestic Actors",
-      "headline": "Political Friction and Domestic Upheaval",
-      "summary": "Internal political debates in Israel regarding past strike orders, combined with severe anti-government protests and security concerns in Lebanon, reflect deepening domestic strains across the region.",
+      "perspective": "Lebanon / Regional Observers",
+      "headline": "Navigating Domestic Turmoil and Post-War Realities",
+      "summary": "Civilian populations and political factions in Lebanon grapple with Hezbollah's future role and severe economic strain as mass demonstrations unfold in Beirut.",
       "tone": "anxious",
-      "latestSinceUpdate": 2844
+      "latestSinceUpdate": 2848
     }
   ]
 });
