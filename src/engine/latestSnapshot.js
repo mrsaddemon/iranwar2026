@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2851,
-  "lastUpdated": "2026-12-23",
-  "lastSyncedAt": "2026-12-23T22:08:46.689Z",
-  "warDay": 299,
-  "summary": "Strait of Hormuz tanker attacks reach a new weekly high while diplomatic signals remain mixed amid ongoing regional clashes.",
-  "lastNarrativeUpdate": "2026-12-23",
+  "updateSequence": 2852,
+  "lastUpdated": "2026-12-24",
+  "lastSyncedAt": "2026-12-24T02:43:19.958Z",
+  "warDay": 300,
+  "summary": "As the Iran war reaches Day 300, fighting continues in the Strait of Hormuz alongside ongoing regional strikes and mixed signals from U.S. and Israeli leadership regarding future military escalation.",
+  "lastNarrativeUpdate": "2026-12-24",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as maritime attacks and targeted strikes continue."
+    "summary": "No formal ceasefire is in place as maritime clashes and regional airstrikes persist."
   },
   "actorOverrides": {
     "usa": {
@@ -18,36 +18,36 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.85,
+        "precision": 0.88,
         "aggression": 0.55
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 85
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.75
+        "precision": 0.85,
+        "aggression": 0.65
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 65
       },
       "behavior": {
-        "precision": 0.55,
+        "precision": 0.62,
         "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 45,
-    "escalationLevel": 78,
-    "oilDisruption": 68,
-    "tradeImpact": 63,
-    "sanctionsPressure": 66,
-    "globalPressure": 84,
+    "nuclearIndex": 42,
+    "escalationLevel": 68,
+    "oilDisruption": 60,
+    "tradeImpact": 55,
+    "sanctionsPressure": 65,
+    "globalPressure": 79,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,27 +60,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 22",
-      "text": "Strait of Hormuz ship attacks reach a new weekly record as regional maritime clashes persist.",
+      "text": "Strikes target Yemen's Sanaa as tanker attacks continue in the Strait of Hormuz, reaching a new weekly record.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "BBC",
-      "latestSinceUpdate": 2851
+      "latestSinceUpdate": 2852
     },
     {
       "date": "Dec 22",
-      "text": "US President Trump states there is no immediate plan for new military action against Iran following a meeting with Israel's Eisenkot.",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "CNBC",
-      "latestSinceUpdate": 2851
-    },
-    {
-      "date": "Dec 22",
-      "text": "Israel launches new strikes on Hezbollah weapons sites in east Bekaa amid rising domestic tensions in Lebanon.",
+      "text": "U.S. officials state there is no immediate plan for further military action following discussions between President Trump and Israel's Eisenkot, though conflicting reports note ongoing deliberation.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiuAFBVV95cUxQOXExQ2NIQ1RnNWdJRENnaW9BTnF0UlZ2NEdDUk1WbTFqeC1Hc3hVQ0VkUTZYSHpwMU1KeVhhOTNYVld6MFRtTmVjZUVac3dUZHJad1lEWXZsLU9fbnBQVXpBeU9NYVZlUmo5ZFRTYW15Y0hXTEk5UmhGSHB0QlNPMUVXTTRDRXFjZmFnT1hwdFdEa3JVRF9jZ2gtZlk3RWUya3FMTzZtUTRnZkNDT0puU1BiSmhmZ3h3?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Naharnet",
-      "latestSinceUpdate": 2851
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2852
+    },
+    {
+      "date": "Dec 22",
+      "text": "Israeli forces launch new strikes on Hezbollah weapons sites in eastern Bekaa amid warnings of renewed conflict.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2852
     }
   ],
   "sourceStatuses": [
@@ -116,24 +116,24 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "narratives": [
     {
       "perspective": "United States",
-      "headline": "Maintaining Deterrence Amid Regional Friction",
-      "summary": "U.S. leadership indicates no immediate plans for major new military actions while maintaining active defense of shipping lanes and responding to militia strikes in Iraq. Congressional scrutiny over conflict costs and strategy continues to grow.",
+      "headline": "Evaluating Next Steps Amid Hormuz Disruptions",
+      "summary": "U.S. leadership weighs strategic options as shipping lanes face persistent attacks and enforcement challenges continue. Officials emphasize caution while maintaining readiness for potential future actions.",
       "tone": "strained",
-      "latestSinceUpdate": 2848
+      "latestSinceUpdate": 2852
+    },
+    {
+      "perspective": "Israel",
+      "headline": "Maintaining Deterrence on Multiple Fronts",
+      "summary": "Israeli authorities stress the necessity of continued military readiness and targeted strikes against regional proxies. Warnings are issued to prevent adversary consolidation near state borders.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2852
     },
     {
       "perspective": "Iran",
-      "headline": "Defending Sovereignty Against Maritime and Regional Aggression",
-      "summary": "Tehran attributes ongoing maritime incidents to external intervention and regional mine hazards while maintaining asymmetric pressure through allied networks in the Gulf and Levant.",
+      "headline": "Sustaining Asymmetric Pressure",
+      "summary": "Iranian channels highlight ongoing resilience against external pressure and operations affecting regional trade routes. Tehran maintains its defensive posture amid diplomatic stagnation.",
       "tone": "defiant",
-      "latestSinceUpdate": 2848
-    },
-    {
-      "perspective": "Lebanon / Regional Observers",
-      "headline": "Navigating Domestic Turmoil and Post-War Realities",
-      "summary": "Civilian populations and political factions in Lebanon grapple with Hezbollah's future role and severe economic strain as mass demonstrations unfold in Beirut.",
-      "tone": "anxious",
-      "latestSinceUpdate": 2848
+      "latestSinceUpdate": 2852
     }
   ]
 });

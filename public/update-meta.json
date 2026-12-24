@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2851,
-  "lastUpdated": "2026-12-23",
-  "lastSyncedAt": "2026-12-23T22:08:46.689Z",
-  "warDay": 299,
+  "updateSequence": 2852,
+  "lastUpdated": "2026-12-24",
+  "lastSyncedAt": "2026-12-24T02:43:19.958Z",
+  "warDay": 300,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as maritime attacks and targeted strikes continue."
+    "summary": "No formal ceasefire is in place as maritime clashes and regional airstrikes persist."
   }
 }
