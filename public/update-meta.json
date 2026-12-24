@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2852,
+  "updateSequence": 2853,
   "lastUpdated": "2026-12-24",
-  "lastSyncedAt": "2026-12-24T02:43:19.958Z",
+  "lastSyncedAt": "2026-12-24T09:29:05.625Z",
   "warDay": 300,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in place as maritime clashes and regional airstrikes persist."
+    "summary": "No formal ceasefire is in effect, though recent diplomatic statements indicate a temporary pause in large-scale offensive strikes."
   }
 }

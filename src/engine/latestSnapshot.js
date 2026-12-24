@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2852,
+  "updateSequence": 2853,
   "lastUpdated": "2026-12-24",
-  "lastSyncedAt": "2026-12-24T02:43:19.958Z",
+  "lastSyncedAt": "2026-12-24T09:29:05.625Z",
   "warDay": 300,
-  "summary": "As the Iran war reaches Day 300, fighting continues in the Strait of Hormuz alongside ongoing regional strikes and mixed signals from U.S. and Israeli leadership regarding future military escalation.",
+  "summary": "As the Iran war reaches Day 300, US and Israeli leadership signal no immediate plans for new strikes while maintaining pressure, amid ongoing disruptions in the Strait of Hormuz and domestic political tensions.",
   "lastNarrativeUpdate": "2026-12-24",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in place as maritime clashes and regional airstrikes persist."
+    "summary": "No formal ceasefire is in effect, though recent diplomatic statements indicate a temporary pause in large-scale offensive strikes."
   },
   "actorOverrides": {
     "usa": {
@@ -19,16 +19,16 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.88,
-        "aggression": 0.55
+        "aggression": 0.65
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 85
+        "militaryPower": 88
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.65
+        "aggression": 0.7
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 65
       },
       "behavior": {
-        "precision": 0.62,
-        "aggression": 0.7
+        "precision": 0.55,
+        "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 42,
-    "escalationLevel": 68,
-    "oilDisruption": 60,
-    "tradeImpact": 55,
-    "sanctionsPressure": 65,
-    "globalPressure": 79,
+    "nuclearIndex": 48,
+    "escalationLevel": 72,
+    "oilDisruption": 64,
+    "tradeImpact": 59,
+    "sanctionsPressure": 66,
+    "globalPressure": 81,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,33 +60,41 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 22",
-      "text": "Strikes target Yemen's Sanaa as tanker attacks continue in the Strait of Hormuz, reaching a new weekly record.",
+      "text": "US and Israeli officials indicate no immediate plans to renew strikes on Iran following high-level meetings between Trump and Eisenkot.",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMigwFBVV95cUxORk5yZERrdGZoUk9lUUdoaW81OS1vMl9vVFpBSHN5cVhxZlRqVGVnOGdfZS1BZTR1SDVuRzFEbGtUWWd1cVZQYnppYk1TUWVOZjctQjFiLW9RS0NmT0pQSXpvTnNiSEZFbVlxU2hCSHpITmNEdEVpV0J4c0dxYS02LXhJa9IBiAFBVV95cUxNeXdsMnZBYmg2cWI5VjRzUXgybVU0V2pOR1k3SU1WRWhITTdRRzkwbzAyM1FfM0Q0TWVsT1JpNnpKd2hxRlNsdE5JR2ltNnVoRDF2b3JYWkxpSUpTaEJVNGs3M0JGY3NGbl9hdG5YYVozUkVET2dIQTdrcjF3am0wOHdoOHBkejZs?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Hill",
+      "latestSinceUpdate": 2853
+    },
+    {
+      "date": "Dec 22",
+      "text": "The IRGC reports three tankers hit in the Strait of Hormuz and two US drones destroyed, while tensions persist over maritime control.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "BBC",
-      "latestSinceUpdate": 2852
+      "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxNSzRxeTVoU0Y1aFF2aWFQSmZwZjdUaWRhaEhremR4a0x5aDREbDd1UTg3VnV4M2l5RVRyMVNSc19DTkFnN281LVY1NFB5MlNvbUFQRDB4ck1HU05pYmtFc18xYnNuZkhtYVNpZTJHSHNua1lfRkxUSERGSjVBb1o4Znh1bkhyNEZMNnIxQ0ZiQ2plNUgtTjdvQ2EyVjJQenlhSmJPS2hydTE4Q3NEUERYT3F1bm9TczA4ZERiMVNSSdIBxAFBVV95cUxPRFhVcE5wWkhHWFlNQmxRSERHVXVBdlhJeEIwZGVNUTI1TkVQcFpqLTZMa1poaUowYkF5SFNzYUN6djdMVWd6ek5tS3hZUnFmY2xFa3NrY05EZkpSQ29FejE4MTg5MjlQcXhNZGZpYUhjRmFmOVpMQV9zWlVmbkZabTNpYlF5dmY4TjNxVEhxNE9MX1l0RzhyVTZDbzJJYTI5amxYNG5la19qVVNfaURFeGp3OFBWU2xkM0JQSHVNR0t3a2NR?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2853
     },
     {
       "date": "Dec 22",
-      "text": "U.S. officials state there is no immediate plan for further military action following discussions between President Trump and Israel's Eisenkot, though conflicting reports note ongoing deliberation.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "BBC",
-      "latestSinceUpdate": 2852
-    },
-    {
-      "date": "Dec 22",
-      "text": "Israeli forces launch new strikes on Hezbollah weapons sites in eastern Bekaa amid warnings of renewed conflict.",
+      "text": "Deadly protests emerge in Lebanon surrounding Hezbollah as pressure mounts on the group to disarm amid ongoing Israeli strikes.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2852
+      "latestSinceUpdate": 2853
+    },
+    {
+      "date": "Dec 22",
+      "text": "US agencies discover Nvidia chips inside AI-guided Iranian drones used against US forces.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2853
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",
