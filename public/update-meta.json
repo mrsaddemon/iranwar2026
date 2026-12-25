@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2855,
-  "lastUpdated": "2026-12-24",
-  "lastSyncedAt": "2026-12-24T21:38:23.637Z",
-  "warDay": 300,
+  "updateSequence": 2856,
+  "lastUpdated": "2026-12-25",
+  "lastSyncedAt": "2026-12-25T01:54:52.936Z",
+  "warDay": 301,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.15,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in effect, though U.S. and Israeli officials have temporarily shelved plans for immediate large-scale offensive strikes."
+    "summary": "No formal ceasefire is in effect, though allied leadership has temporarily shelved immediate plans for new large-scale airstrikes."
   }
 }
