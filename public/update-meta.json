@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2858,
+  "updateSequence": 2859,
   "lastUpdated": "2026-12-25",
-  "lastSyncedAt": "2026-12-25T16:26:40.036Z",
+  "lastSyncedAt": "2026-12-25T21:30:25.007Z",
   "warDay": 301,
   "ceasefire": {
     "active": false,
     "status": "fragile",
-    "confidence": 0.45,
+    "confidence": 0.35,
     "durationDays": 2,
-    "summary": "A temporary halt to direct military strikes is in effect amid reported progress toward nuclear talks, though maritime incidents in the Strait of Hormuz continue."
+    "summary": "A tactical halt in direct military airstrikes has been announced by Israel and the US, though maritime hostilities and mine incidents continue in the Strait of Hormuz."
   }
 }

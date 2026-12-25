@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2858,
+  "updateSequence": 2859,
   "lastUpdated": "2026-12-25",
-  "lastSyncedAt": "2026-12-25T16:26:40.036Z",
+  "lastSyncedAt": "2026-12-25T21:30:25.007Z",
   "warDay": 301,
-  "summary": "Military strikes against Iran are temporarily halted following discussions between US and Israeli leadership, though maritime disruptions in the Strait of Hormuz and regional proxy clashes persist.",
+  "summary": "Tensions persist in the Strait of Hormuz as four oil tankers strike mines and catch fire, while the US and Israel indicate a temporary pause in direct military strikes amid discussions on nuclear talks.",
   "lastNarrativeUpdate": "2026-12-25",
   "ceasefire": {
     "active": false,
     "status": "fragile",
-    "confidence": 0.45,
+    "confidence": 0.35,
     "durationDays": 2,
-    "summary": "A temporary halt to direct military strikes is in effect amid reported progress toward nuclear talks, though maritime incidents in the Strait of Hormuz continue."
+    "summary": "A tactical halt in direct military airstrikes has been announced by Israel and the US, though maritime hostilities and mine incidents continue in the Strait of Hormuz."
   },
   "actorOverrides": {
     "usa": {
@@ -19,12 +19,12 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.88,
-        "aggression": 0.52
+        "aggression": 0.6
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 89
+        "militaryPower": 88
       },
       "behavior": {
         "precision": 0.85,
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.68
+        "precision": 0.5,
+        "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 74,
-    "escalationLevel": 62,
-    "oilDisruption": 78,
-    "tradeImpact": 67,
-    "sanctionsPressure": 64,
-    "globalPressure": 80,
+    "nuclearIndex": 68,
+    "escalationLevel": 74,
+    "oilDisruption": 82,
+    "tradeImpact": 72,
+    "sanctionsPressure": 66,
+    "globalPressure": 85,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,41 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 24",
-      "text": "Four oil tankers struck by mines and catch fire in the Strait of Hormuz, according to Iranian reports.",
+      "text": "Four oil tankers hit naval mines and catch fire in the Strait of Hormuz, prompting ongoing disruptions to regional shipping.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMisgFBVV95cUxNbm9vb3pjeGZtYTlCdlMwSlZ6aHVWcldRTHZSbEVoZ29UZXppQ2NJbHJvbHpXMW5HbEhmTUxDaXpfNWRhekxCWVhiNzROWFAwMWxGTm92b09XN0ttcl9ENUxIb01sQzlmcGhtVGh3NzNiNkhWMEZpR3RnN1AtRXBBTVdyV1lZekt2dlI3cEs5SEpiSE9jV3MzZldjR0M4YllHMGttNTFGbERzaTQ3MXAxMFBB?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Euronews.com",
-      "latestSinceUpdate": 2858
+      "latestSinceUpdate": 2859
     },
     {
       "date": "Dec 24",
-      "text": "US and Israeli leadership signal no immediate plans for new military strikes as nuclear talks progress.",
+      "text": "US President Trump and Israeli officials indicate no immediate plans for new military strikes against Iran following progress toward nuclear talks.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "CNBC",
+      "latestSinceUpdate": 2859
+    },
+    {
+      "date": "Dec 24",
+      "text": "An Iraqi-claimed drone or proxy attack targets Bahrain amid ongoing regional spillover concerns.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2858
-    },
-    {
-      "date": "Dec 24",
-      "text": "IRGC threatens to target US AI infrastructure if active hostilities resume.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2858
-    },
-    {
-      "date": "Dec 24",
-      "text": "IDF demolishes five Hezbollah tunnels in southern Lebanon buffer zone amid ongoing border tensions.",
-      "severity": "info",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2858
+      "latestSinceUpdate": 2859
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
@@ -106,7 +98,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "unavailable"
+      "status": "ok (3 country baselines)"
     },
     {
       "source": "Our World in Data",
