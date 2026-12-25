@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2856,
+  "updateSequence": 2857,
   "lastUpdated": "2026-12-25",
-  "lastSyncedAt": "2026-12-25T01:54:52.936Z",
+  "lastSyncedAt": "2026-12-25T08:52:39.608Z",
   "warDay": 301,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.15,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in effect, though allied leadership has temporarily shelved immediate plans for new large-scale airstrikes."
+    "summary": "No active ceasefire is in place, though direct airstrikes have paused amid a shift toward maritime blockades and mine incidents in the Persian Gulf."
   }
 }
