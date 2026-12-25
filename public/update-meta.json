@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2857,
+  "updateSequence": 2858,
   "lastUpdated": "2026-12-25",
-  "lastSyncedAt": "2026-12-25T08:52:39.608Z",
+  "lastSyncedAt": "2026-12-25T16:26:40.036Z",
   "warDay": 301,
   "ceasefire": {
     "active": false,
-    "status": "none",
-    "confidence": 0.15,
+    "status": "fragile",
+    "confidence": 0.45,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place, though direct airstrikes have paused amid a shift toward maritime blockades and mine incidents in the Persian Gulf."
+    "summary": "A temporary halt to direct military strikes is in effect amid reported progress toward nuclear talks, though maritime incidents in the Strait of Hormuz continue."
   }
 }
