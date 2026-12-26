@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2859,
-  "lastUpdated": "2026-12-25",
-  "lastSyncedAt": "2026-12-25T21:30:25.007Z",
-  "warDay": 301,
+  "updateSequence": 2860,
+  "lastUpdated": "2026-12-26",
+  "lastSyncedAt": "2026-12-26T01:36:03.472Z",
+  "warDay": 302,
   "ceasefire": {
     "active": false,
     "status": "fragile",
     "confidence": 0.35,
     "durationDays": 2,
-    "summary": "A tactical halt in direct military airstrikes has been announced by Israel and the US, though maritime hostilities and mine incidents continue in the Strait of Hormuz."
+    "summary": "An operational pause on direct airstrikes against Iran has been announced by U.S. and Israeli leadership, though maritime blockades and regional proxy friction remain active."
   }
 }
