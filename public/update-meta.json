@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2862,
+  "updateSequence": 2863,
   "lastUpdated": "2026-12-26",
-  "lastSyncedAt": "2026-12-26T14:28:18.902Z",
+  "lastSyncedAt": "2026-12-26T19:02:34.706Z",
   "warDay": 302,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.95,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire or diplomatic truce is currently in place across the conflict zones."
+    "summary": "No active ceasefire is in place as maritime disruptions and regional engagements continue across multiple fronts."
   }
 }
