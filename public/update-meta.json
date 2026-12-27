@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2865,
+  "updateSequence": 2866,
   "lastUpdated": "2026-12-27",
-  "lastSyncedAt": "2026-12-27T01:57:46.050Z",
+  "lastSyncedAt": "2026-12-27T08:38:05.372Z",
   "warDay": 303,
   "ceasefire": {
-    "active": true,
-    "status": "fragile",
-    "confidence": 0.85,
+    "active": false,
+    "status": "none",
+    "confidence": 0.9,
     "durationDays": 2,
-    "summary": "The June ceasefire between Israel and Hezbollah has collapsed following recent targeted strikes near Beirut."
+    "summary": "No active ceasefire is in place as kinetic operations and maritime disruptions continue across the region."
   }
 }
