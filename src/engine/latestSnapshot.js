@@ -1,53 +1,53 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2868,
+  "updateSequence": 2869,
   "lastUpdated": "2026-12-27",
-  "lastSyncedAt": "2026-12-27T20:08:40.779Z",
+  "lastSyncedAt": "2026-12-27T23:59:35.348Z",
   "warDay": 303,
-  "summary": "Regional hostilities escalate as Israeli strikes in Lebanon kill a senior Hezbollah commander, triggering retaliatory threats and ongoing disruptions to maritime trade in the Strait of Hormuz.",
+  "summary": "Military operations continue across Lebanon and the Strait of Hormuz amid ongoing regional strikes, internal US strategic assessments, and supply route adjustments.",
   "lastNarrativeUpdate": "2026-12-27",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire or truce is currently in place across the conflict zones."
+    "summary": "No formal ceasefire or cessation of hostilities is currently in effect between the engaged parties."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 91
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.55
+        "aggression": 0.75
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 84
       },
       "behavior": {
-        "precision": 0.84,
-        "aggression": 0.8
+        "precision": 0.8,
+        "aggression": 0.88
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 76
+        "militaryPower": 68
       },
       "behavior": {
-        "precision": 0.65,
-        "aggression": 0.75
+        "precision": 0.58,
+        "aggression": 0.72
       }
     }
   },
   "global": {
     "nuclearIndex": 42,
     "escalationLevel": 78,
-    "oilDisruption": 85,
-    "tradeImpact": 75,
+    "oilDisruption": 81,
+    "tradeImpact": 72,
     "sanctionsPressure": 66,
-    "globalPressure": 87,
+    "globalPressure": 86,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,41 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 27",
-      "text": "A funeral is held for a senior Hezbollah military commander killed in an Israeli strike south of Beirut.",
+      "text": "Israeli airstrikes continue across eastern and southern Lebanon following the targeted killing of a Hezbollah military commander.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "BBC",
-      "latestSinceUpdate": 2868
+      "sourceUrl": "https://news.google.com/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Reuters",
+      "latestSinceUpdate": 2869
     },
     {
-      "date": "Dec 27",
-      "text": "Israeli military announces plans for further strikes in the Bekaa Valley following the targeted killing.",
+      "date": "Dec 26",
+      "text": "Reports emerge indicating the Strait of Hormuz blockade is driving significant shifts in maritime transit, with Iran facilitating passage for Chinese vessels.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2868
+      "latestSinceUpdate": 2869
     },
     {
-      "date": "Dec 27",
-      "text": "Iraqi armed group claims a drone attack targeting Kuwait amid broader regional spillover concerns.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPVWFiMFhSUGpzcS1NRVlLMnRWUi1YY2tUTXVzdm1OMzYtS3JFVGQzbDJCZnRZb2FGZlVDaUxPT1VfUEFoeFRnMTlDbExsYkFvNnJrVXdVQWtJQWctejk1eDNyLWFZc3BzbkFFSC1xUWNFb2MtZDF4VGRraDRHekgtdU9SbWdsRG8xQTRVV2Mwb2xUakU2R1ZVME9jUHI4d3hPbUNhQXpoSEJuRk00N2pnTFNKaktjam1leUY2M2F30gHDAUFVX3lxTFBQRlZmRkRyM1JPYkltNmdGY2Zqa05YaUR1c2hZMVJvRUlJWjRuMnFVclJabU9nLUkzYW4yODdFQ0Jab3dsaXRBWC1oTGVqSTVGTWJNbTdKV2Y4MDM0YUJObWlzcFF0dW1vNzgxTTlDaUNrNWp1Y3Q2YzVTY3FHYTltS0NuTVZwNWlfLXduMl9pQmxGZlFOY3pMT3hzR2ZMTXRHN2tyOXNfdmFSUk5iaDhlRnZHTU1JV3R0ZENpMm9OaXpmZw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2868
-    },
-    {
-      "date": "Dec 27",
-      "text": "Ongoing Strait of Hormuz blockade continues to impact global oil markets while facilitating selective Chinese vessel passage.",
+      "date": "Dec 25",
+      "text": "Leaked US Air Force studies indicate supply and munition strains resulting from the ongoing conflict with Iran.",
       "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2868
+      "latestSinceUpdate": 2869
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (15 headlines)"
+      "status": "ok (18 headlines)"
     },
     {
       "source": "GDELT",
