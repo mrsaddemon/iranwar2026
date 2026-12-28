@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2870,
+  "updateSequence": 2871,
   "lastUpdated": "2026-12-28",
-  "lastSyncedAt": "2026-12-28T05:57:59.401Z",
+  "lastSyncedAt": "2026-12-28T16:16:01.487Z",
   "warDay": 304,
   "summary": "Regional tensions remain high as ongoing strikes in Lebanon and threats surrounding the Strait of Hormuz continue to impact global oil shipping and international diplomatic alignment.",
   "lastNarrativeUpdate": "2026-12-28",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.9,
+    "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire agreement is in place as military operations and retaliatory strikes continue across multiple fronts."
+    "summary": "No durable ceasefire signal was detected across the latest source mix."
   },
   "actorOverrides": {
     "usa": {
@@ -60,35 +60,51 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 28",
-      "text": "Kataib Hezbollah threatens US embassy in Baghdad amidst ongoing regional escalations.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxNRlY5R2oxWTdBWDA3YzZMMnQ4RlQzc0kwMk5FUUF6THI3TjJGUW84SThZSE1HWVJCYXZoUDZ0Q2gwdVB2NzR2R1JDT3NCRm9OcmkzTmF3Szl3YVB3ZktZaG1kQ3FQNDZEODYyX2ZzNmZpVm5LS19TZm12cHBydHRZV0FLNGVETVZ4N3BXdFpVVEtoMzZLWXdGUFBrQWtMRzBMYXBVR1luTTVxVEpTWElnVXl1Mm56eFRYMkpQMVp30gHDAUFVX3lxTFBYelJtQzhHVXVyME5pRVZXMzlGeDRCREc1QkxKUHIzRGtDb25sUExyaklKN21aSDM1bU9KVTB1M2JkOU5YUXhfd0RLeTFZRWowVUQzVW5qOGdqTDd0a2pMWjZESjU5SDNoVlpQZlZkeTg5OW1XVk83ZlZkNXJKaTloNjZMNGVQYUw2dTVwUEJ1V2d1ZmhXcXE2dTZPMkY5aE9hTWlrbkxQcFgwS01CeFByUGxuVE9wNjgyaVRxLTJBVlh6VQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2870
-    },
-    {
-      "date": "Dec 28",
-      "text": "Israel carries out additional airstrikes in Lebanon following the targeted killing of a Hezbollah commander.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "CNN",
-      "latestSinceUpdate": 2870
-    },
-    {
-      "date": "Dec 28",
-      "text": "Strait of Hormuz disruptions and tanker attacks drive significant market volatility and environmental concerns.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2870
-    },
-    {
-      "date": "Dec 28",
-      "text": "US lawmakers and officials debate ongoing military engagements, with reports highlighting internal strategic assessments.",
+      "text": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
       "severity": "info",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2870
+      "sourceUrl": "https://news.google.com/articles/CBMiggFBVV95cUxOMVFCc09OeGozZFRzRDNfbS1ad0VVLVlNRE5GZXR3U3kxSWxOcnBfY192bTBBdHpKTERCb1JaV1RIeWxLa2JKWk1Ub01vUkRGQmViRHR4aUg3aDhSbXlkUmpiSnF6eHUxUXdLNEdpUlkwZENlbmN2MVRVSzd6bnZFMlVB?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The New York Times",
+      "latestSinceUpdate": 2871
+    },
+    {
+      "date": "Dec 28",
+      "text": "Iran war live: Trump boasts US in ‘total control’ of Hormuz",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPV2ktT2Y3WnFjOTkxQ05aSzNsSzhyVDhGQlJFQ1AyMnNhTDdXVXBxeVZQdnRwOE4tYUJVZm1uOUctQXhYREpZVy1MSlpCeUtCZmVod0JsTm1hVlkxU3ZqZVRXTWlqdDNOczNsM0Vha2J5Z3FXX29fUnBacUdsTlpHTU40bDBmYTdiV2s3dmkxZ1kycE1zTjR3N25wNGZhcTdXM0tRUjF1Tk5CelBPcUFZMVM2SHBMV1FaVVctdzFR0gHDAUFVX3lxTE42bF81M3o2VkNHSk8zbGJuZnBfbC1nY0dUZFA1cGdHc3NxUF9ZRnpjdGEwd1NwQi1nb2xSX19oMW1CdTR5T0NwSENEcWJZU05OT2J3aXNjMGNvWDRlTG9ucS1feG5zYlFYb0tWNkJWb1dFWGQ4TDcxdjVMSDFTYmtXanF4aHZwTFU2VzBkVFhQSFZGXy1UR1AzTTdDUmpub05BNVQ1V1RBdHhlVFpBR2RZTjR2NHB3YkxpU0thM1FNLVpoOA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2871
+    },
+    {
+      "date": "Dec 28",
+      "text": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Bloomberg.com",
+      "latestSinceUpdate": 2871
+    },
+    {
+      "date": "Dec 28",
+      "text": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMingFBVV95cUxQM0czYkQ1dlN3X25hM3l1WE4xZm1kRUljbVllZHhZYkh2TV9uSDlHVnF3RFVQOW4tTTlWSnpKVGVYdV9KRTRYUUJjQWxqOENjNFIzaTF5bWY1X0plYmpZbkJ4S3FwaEFZRl9XaDhhdUVrMGM3dXFMSkxUNnJIenRJaHptUEkta2IyOUxaN0k5WXotRVA2OExpV0wxRTl4QQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Guardian",
+      "latestSinceUpdate": 2871
+    },
+    {
+      "date": "Dec 28",
+      "text": "Israel military denies strikes that caused large fire near Beirut",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Reuters",
+      "latestSinceUpdate": 2871
+    },
+    {
+      "date": "Dec 28",
+      "text": "Israel Indicts Air Force Major Over $52,000 in Polymarket Bets on Iran Strikes",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxNaTduNFV0dE92VzNfa2pLb2RqTm9TNzNiQnVrVF80aE1nbFI1aElPRF9ZQ2hKZmJKa2wtaF8tZUpJa09ONkJ1WmtKR0tpQXpWRHh3SlpIVlZ1SjFEanRZc0oxR3JOVVd2VnBhRVBWaDlxZlFnUnVfUmtlUmR1WVI0a2RXbXNiR2JVYU5admNDUF8wNkpxU2lwUWJWRlhuVm52a0g1V1JSMVpGRlNDdjMtUzcxY21sZw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Defense Post",
+      "latestSinceUpdate": 2871
     }
   ],
   "sourceStatuses": [
