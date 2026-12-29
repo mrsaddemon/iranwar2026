@@ -1,25 +1,25 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2873,
+  "updateSequence": 2874,
   "lastUpdated": "2026-12-29",
-  "lastSyncedAt": "2026-12-29T07:43:31.101Z",
+  "lastSyncedAt": "2026-12-29T15:58:55.114Z",
   "warDay": 305,
-  "summary": "On War Day 305, oil prices rose to $88.64 amid ongoing tanker attacks in the Strait of Hormuz, while Israeli strikes in Lebanon killed a top Hezbollah military commander and U.S. strikes targeted Cuba.",
+  "summary": "Military operations expand across the Middle East and Caribbean as US forces secure the Strait of Hormuz and target Iranian-aligned networks in Lebanon and Cuba.",
   "lastNarrativeUpdate": "2026-12-29",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.95,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as kinetic operations expand across Lebanon, the Strait of Hormuz, and the Caribbean."
+    "summary": "No active ceasefire agreements are in place as active engagements continue across multiple operational theaters."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 96
+        "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.72
+        "precision": 0.85,
+        "aggression": 0.75
       }
     },
     "israel": {
@@ -27,26 +27,26 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.78
+        "precision": 0.82,
+        "aggression": 0.8
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 74
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.62,
-        "aggression": 0.7
+        "precision": 0.6,
+        "aggression": 0.78
       }
     }
   },
   "global": {
-    "nuclearIndex": 42,
-    "escalationLevel": 78,
-    "oilDisruption": 68,
-    "tradeImpact": 63,
-    "sanctionsPressure": 66,
+    "nuclearIndex": 58,
+    "escalationLevel": 79,
+    "oilDisruption": 65,
+    "tradeImpact": 61,
+    "sanctionsPressure": 67,
     "globalPressure": 84,
     "allianceInfluence": 73
   },
@@ -60,33 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 28",
-      "text": "Israeli strike near Beirut kills a top Hezbollah military commander, prompting retaliatory threats and subsequent strikes in the Bekaa valley.",
+      "text": "US forces neutralize an Iranian sea drone attempting to deploy mines in a critical waterway.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiuAFBVV95cUxObkRRT3QybHhoQmRTb3RNWlZBNll1SXpUM0tySTc4YW4yMHpzOUJENkkwLVZ5dmN3cm9maUp0Nk9raUxmUF9YN0dtY18yd3hwWjRQZ1ZTQko4NE5mdDFSU1ZyZGYtcjFzNVBhRG8xei1qVEZ5dXpObG5MVzVmSHFtVmpwd1JpNGxVOUxrQnFNaTVLUWdnbFBtU2lyamMxYWl0aW5PU2Z4NEgzSlJzVTNtRXhzam5FRTdk0gG-AUFVX3lxTE1KUGFyNURLQmRBSmpYSVhqUVEtUnMxMnRod2Qwc2pocUdkc2F4Wm4ycUJQa1N0ZUNZUDBzSjgwQmc5bXlTeU11b2t5bXdBdUFyYlBxMjVkNm5mb0dUMGlzYlVHM3VldUJsOXdWaUpQeTdrT2c4WlhBV0ZxM18zeDhmS3dQZ2J5WC1QMEpQMnhFYVNXVGJLdk5GQWVJWFJnUHlNNkxyVkFOazRDTzBiWVRzM2I3MDAxd29iOFNmNkE?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Fox News",
+      "latestSinceUpdate": 2874
+    },
+    {
+      "date": "Dec 28",
+      "text": "Israeli strikes in Lebanon result in the death of a senior Hezbollah military commander, prompting retaliatory rocket fire and regional escalation.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2873
-    },
-    {
-      "date": "Dec 28",
-      "text": "U.S. President Donald Trump asserts total control over the Strait of Hormuz as tanker attacks renew global supply concerns and push oil prices to $88.64.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPV2ktT2Y3WnFjOTkxQ05aSzNsSzhyVDhGQlJFQ1AyMnNhTDdXVXBxeVZQdnRwOE4tYUJVZm1uOUctQXhYREpZVy1MSlpCeUtCZmVod0JsTm1hVlkxU3ZqZVRXTWlqdDNOczNsM0Vha2J5Z3FXX29fUnBacUdsTlpHTU40bDBmYTdiV2s3dmkxZ1kycE1zTjR3N25wNGZhcTdXM0tRUjF1Tk5CelBPcUFZMVM2SHBMV1FaVVctdzFR0gHDAUFVX3lxTE42bF81M3o2VkNHSk8zbGJuZnBfbC1nY0dUZFA1cGdHc3NxUF9ZRnpjdGEwd1NwQi1nb2xSX19oMW1CdTR5T0NwSENEcWJZU05OT2J3aXNjMGNvWDRlTG9ucS1feG5zYlFYb0tWNkJWb1dFWGQ4TDcxdjVMSDFTYmtXanF4aHZwTFU2VzBkVFhQSFZGXy1UR1AzTTdDUmpub05BNVQ1V1RBdHhlVFpBR2RZTjR2NHB3YkxpU0thM1FNLVpoOA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2873
-    },
-    {
-      "date": "Dec 28",
-      "text": "U.S. military action in Cuba highlights expanding regional flashpoints and draws international reactions amid reports of Russian and Iranian assistance.",
-      "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2873
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2874
+    },
+    {
+      "date": "Dec 28",
+      "text": "US strikes target facilities linked to Iranian military influence in Cuba amid reports of foreign military assistance.",
+      "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2874
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
