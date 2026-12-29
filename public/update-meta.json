@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2872,
+  "updateSequence": 2873,
   "lastUpdated": "2026-12-29",
-  "lastSyncedAt": "2026-12-29T00:39:18.050Z",
+  "lastSyncedAt": "2026-12-29T07:43:31.101Z",
   "warDay": 305,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as military operations continue across multiple regional theaters and maritime chokepoints."
+    "summary": "No active ceasefire is in place as kinetic operations expand across Lebanon, the Strait of Hormuz, and the Caribbean."
   }
 }

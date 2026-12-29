@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2872,
+  "updateSequence": 2873,
   "lastUpdated": "2026-12-29",
-  "lastSyncedAt": "2026-12-29T00:39:18.050Z",
+  "lastSyncedAt": "2026-12-29T07:43:31.101Z",
   "warDay": 305,
-  "summary": "On War Day 305, regional tensions expand as US forces strike targets in Cuba amid ongoing maritime escalations and tanker attacks in the Strait of Hormuz, while Israeli strikes in Lebanon follow the killing of a Hezbollah commander.",
+  "summary": "On War Day 305, oil prices rose to $88.64 amid ongoing tanker attacks in the Strait of Hormuz, while Israeli strikes in Lebanon killed a top Hezbollah military commander and U.S. strikes targeted Cuba.",
   "lastNarrativeUpdate": "2026-12-29",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as military operations continue across multiple regional theaters and maritime chokepoints."
+    "summary": "No active ceasefire is in place as kinetic operations expand across Lebanon, the Strait of Hormuz, and the Caribbean."
   },
   "actorOverrides": {
     "usa": {
@@ -18,17 +18,17 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 96
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.78
+        "precision": 0.88,
+        "aggression": 0.72
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 89
+        "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.8
+        "precision": 0.85,
+        "aggression": 0.78
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 74
       },
       "behavior": {
-        "precision": 0.58,
-        "aggression": 0.76
+        "precision": 0.62,
+        "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 48,
-    "escalationLevel": 84,
+    "nuclearIndex": 42,
+    "escalationLevel": 78,
     "oilDisruption": 68,
-    "tradeImpact": 64,
-    "sanctionsPressure": 67,
-    "globalPressure": 86,
+    "tradeImpact": 63,
+    "sanctionsPressure": 66,
+    "globalPressure": 84,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 29",
-      "text": "Three ships experience explosions in the Strait of Hormuz amid ongoing maritime security incidents and US claims of control.",
+      "date": "Dec 28",
+      "text": "Israeli strike near Beirut kills a top Hezbollah military commander, prompting retaliatory threats and subsequent strikes in the Bekaa valley.",
       "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2872
+      "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2873
     },
     {
-      "date": "Dec 29",
-      "text": "US military conducts strikes in Cuba, prompting warnings from Washington regarding regional influence and security.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2872
-    },
-    {
-      "date": "Dec 29",
-      "text": "Israeli forces carry out further strikes in Lebanon following the targeted killing of a Hezbollah commander.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "CNN",
-      "latestSinceUpdate": 2872
-    },
-    {
-      "date": "Dec 29",
-      "text": "Iran dismisses a leaked US diplomatic talks proposal as political spin ahead of anticipated military actions.",
+      "date": "Dec 28",
+      "text": "U.S. President Donald Trump asserts total control over the Strait of Hormuz as tanker attacks renew global supply concerns and push oil prices to $88.64.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMikgFBVV95cUxOZlc4a0pERC11dUlsei1zd1l3VDZSRFZmVlBMYXk2RDdLR05JVXFBQUVqM0xmT0QyWTFvOC12aWVvR3IwY1ZuXzU0aWhoUF85Wmp4TzZKaGxhd1pKcGJSUUxLdzlkcEpNT3QzY2txN2l5bGphNm11M0xEOFZUUmJKSDRNTUpnX3JsRVNtRGVTZDI2dw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Guardian",
-      "latestSinceUpdate": 2872
+      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPV2ktT2Y3WnFjOTkxQ05aSzNsSzhyVDhGQlJFQ1AyMnNhTDdXVXBxeVZQdnRwOE4tYUJVZm1uOUctQXhYREpZVy1MSlpCeUtCZmVod0JsTm1hVlkxU3ZqZVRXTWlqdDNOczNsM0Vha2J5Z3FXX29fUnBacUdsTlpHTU40bDBmYTdiV2s3dmkxZ1kycE1zTjR3N25wNGZhcTdXM0tRUjF1Tk5CelBPcUFZMVM2SHBMV1FaVVctdzFR0gHDAUFVX3lxTE42bF81M3o2VkNHSk8zbGJuZnBfbC1nY0dUZFA1cGdHc3NxUF9ZRnpjdGEwd1NwQi1nb2xSX19oMW1CdTR5T0NwSENEcWJZU05OT2J3aXNjMGNvWDRlTG9ucS1feG5zYlFYb0tWNkJWb1dFWGQ4TDcxdjVMSDFTYmtXanF4aHZwTFU2VzBkVFhQSFZGXy1UR1AzTTdDUmpub05BNVQ1V1RBdHhlVFpBR2RZTjR2NHB3YkxpU0thM1FNLVpoOA?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2873
+    },
+    {
+      "date": "Dec 28",
+      "text": "U.S. military action in Cuba highlights expanding regional flashpoints and draws international reactions amid reports of Russian and Iranian assistance.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2873
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
