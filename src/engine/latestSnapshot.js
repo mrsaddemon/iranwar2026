@@ -1,30 +1,30 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2871,
-  "lastUpdated": "2026-12-28",
-  "lastSyncedAt": "2026-12-28T16:16:01.487Z",
-  "warDay": 304,
-  "summary": "Regional tensions remain high as ongoing strikes in Lebanon and threats surrounding the Strait of Hormuz continue to impact global oil shipping and international diplomatic alignment.",
-  "lastNarrativeUpdate": "2026-12-28",
+  "updateSequence": 2872,
+  "lastUpdated": "2026-12-29",
+  "lastSyncedAt": "2026-12-29T00:39:18.050Z",
+  "warDay": 305,
+  "summary": "On War Day 305, regional tensions expand as US forces strike targets in Cuba amid ongoing maritime escalations and tanker attacks in the Strait of Hormuz, while Israeli strikes in Lebanon follow the killing of a Hezbollah commander.",
+  "lastNarrativeUpdate": "2026-12-29",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No durable ceasefire signal was detected across the latest source mix."
+    "summary": "No active ceasefire is in place as military operations continue across multiple regional theaters and maritime chokepoints."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 96
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.65
+        "aggression": 0.78
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 89
       },
       "behavior": {
         "precision": 0.82,
@@ -33,20 +33,20 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 74
       },
       "behavior": {
-        "precision": 0.6,
-        "aggression": 0.75
+        "precision": 0.58,
+        "aggression": 0.76
       }
     }
   },
   "global": {
-    "nuclearIndex": 45,
-    "escalationLevel": 78,
-    "oilDisruption": 82,
-    "tradeImpact": 73,
-    "sanctionsPressure": 66,
+    "nuclearIndex": 48,
+    "escalationLevel": 84,
+    "oilDisruption": 68,
+    "tradeImpact": 64,
+    "sanctionsPressure": 67,
     "globalPressure": 86,
     "allianceInfluence": 73
   },
@@ -59,58 +59,42 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 28",
-      "text": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiggFBVV95cUxOMVFCc09OeGozZFRzRDNfbS1ad0VVLVlNRE5GZXR3U3kxSWxOcnBfY192bTBBdHpKTERCb1JaV1RIeWxLa2JKWk1Ub01vUkRGQmViRHR4aUg3aDhSbXlkUmpiSnF6eHUxUXdLNEdpUlkwZENlbmN2MVRVSzd6bnZFMlVB?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The New York Times",
-      "latestSinceUpdate": 2871
+      "date": "Dec 29",
+      "text": "Three ships experience explosions in the Strait of Hormuz amid ongoing maritime security incidents and US claims of control.",
+      "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2872
     },
     {
-      "date": "Dec 28",
-      "text": "Iran war live: Trump boasts US in ‘total control’ of Hormuz",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMivgFBVV95cUxPV2ktT2Y3WnFjOTkxQ05aSzNsSzhyVDhGQlJFQ1AyMnNhTDdXVXBxeVZQdnRwOE4tYUJVZm1uOUctQXhYREpZVy1MSlpCeUtCZmVod0JsTm1hVlkxU3ZqZVRXTWlqdDNOczNsM0Vha2J5Z3FXX29fUnBacUdsTlpHTU40bDBmYTdiV2s3dmkxZ1kycE1zTjR3N25wNGZhcTdXM0tRUjF1Tk5CelBPcUFZMVM2SHBMV1FaVVctdzFR0gHDAUFVX3lxTE42bF81M3o2VkNHSk8zbGJuZnBfbC1nY0dUZFA1cGdHc3NxUF9ZRnpjdGEwd1NwQi1nb2xSX19oMW1CdTR5T0NwSENEcWJZU05OT2J3aXNjMGNvWDRlTG9ucS1feG5zYlFYb0tWNkJWb1dFWGQ4TDcxdjVMSDFTYmtXanF4aHZwTFU2VzBkVFhQSFZGXy1UR1AzTTdDUmpub05BNVQ1V1RBdHhlVFpBR2RZTjR2NHB3YkxpU0thM1FNLVpoOA?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2871
+      "date": "Dec 29",
+      "text": "US military conducts strikes in Cuba, prompting warnings from Washington regarding regional influence and security.",
+      "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2872
     },
     {
-      "date": "Dec 28",
-      "text": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Bloomberg.com",
-      "latestSinceUpdate": 2871
+      "date": "Dec 29",
+      "text": "Israeli forces carry out further strikes in Lebanon following the targeted killing of a Hezbollah commander.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "CNN",
+      "latestSinceUpdate": 2872
     },
     {
-      "date": "Dec 28",
-      "text": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMingFBVV95cUxQM0czYkQ1dlN3X25hM3l1WE4xZm1kRUljbVllZHhZYkh2TV9uSDlHVnF3RFVQOW4tTTlWSnpKVGVYdV9KRTRYUUJjQWxqOENjNFIzaTF5bWY1X0plYmpZbkJ4S3FwaEFZRl9XaDhhdUVrMGM3dXFMSkxUNnJIenRJaHptUEkta2IyOUxaN0k5WXotRVA2OExpV0wxRTl4QQ?hl=en-US&gl=US&ceid=US:en",
+      "date": "Dec 29",
+      "text": "Iran dismisses a leaked US diplomatic talks proposal as political spin ahead of anticipated military actions.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMikgFBVV95cUxOZlc4a0pERC11dUlsei1zd1l3VDZSRFZmVlBMYXk2RDdLR05JVXFBQUVqM0xmT0QyWTFvOC12aWVvR3IwY1ZuXzU0aWhoUF85Wmp4TzZKaGxhd1pKcGJSUUxLdzlkcEpNT3QzY2txN2l5bGphNm11M0xEOFZUUmJKSDRNTUpnX3JsRVNtRGVTZDI2dw?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "The Guardian",
-      "latestSinceUpdate": 2871
-    },
-    {
-      "date": "Dec 28",
-      "text": "Israel military denies strikes that caused large fire near Beirut",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2871
-    },
-    {
-      "date": "Dec 28",
-      "text": "Israel Indicts Air Force Major Over $52,000 in Polymarket Bets on Iran Strikes",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMitgFBVV95cUxNaTduNFV0dE92VzNfa2pLb2RqTm9TNzNiQnVrVF80aE1nbFI1aElPRF9ZQ2hKZmJKa2wtaF8tZUpJa09ONkJ1WmtKR0tpQXpWRHh3SlpIVlZ1SjFEanRZc0oxR3JOVVd2VnBhRVBWaDlxZlFnUnVfUmtlUmR1WVI0a2RXbXNiR2JVYU5admNDUF8wNkpxU2lwUWJWRlhuVm52a0g1V1JSMVpGRlNDdjMtUzcxY21sZw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Defense Post",
-      "latestSinceUpdate": 2871
+      "latestSinceUpdate": 2872
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
@@ -139,25 +123,32 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "Western Officials",
-      "headline": "Deterrence and Regional Security Operations",
-      "summary": "Operations aim to counter proxy threats and secure critical maritime corridors like the Strait of Hormuz. Strategic reviews continue to assess long-term defense readiness and vulnerabilities.",
-      "tone": "strained",
-      "latestSinceUpdate": 2870
+      "perspective": "United States",
+      "headline": "Securing Critical Chokepoints and Deterring Expansion",
+      "summary": "US leadership emphasizes operational control over vital transit lanes like the Strait of Hormuz while responding to broader strategic challenges. Officials maintain that military posture remains necessary to counter expanding regional alignments.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2872
     },
     {
-      "perspective": "Regional Resistance",
-      "headline": "Confronting Foreign Intervention",
-      "summary": "Allied armed groups maintain active pressure against US and Israeli positions in response to ongoing military actions. Regional networks signal continued opposition despite mounting local costs.",
+      "perspective": "Iran and Allies",
+      "headline": "Resisting External Pressure and Expanding Deterrence",
+      "summary": "Tehran and allied regional groups dismiss diplomatic overtures as insincere while maintaining pressure on international maritime traffic and opposing foreign military interventions. Regional networks continue asymmetric responses to ongoing strikes.",
       "tone": "defiant",
-      "latestSinceUpdate": 2870
+      "latestSinceUpdate": 2872
+    },
+    {
+      "perspective": "Israel",
+      "headline": "Maintaining Northern Security Amid Regional Turmoil",
+      "summary": "Israeli military leadership continues offensive operations against hostile commanders and infrastructure in Lebanon to secure northern borders despite domestic political friction. Operations are framed as necessary self-defense against persistent threats.",
+      "tone": "strained",
+      "latestSinceUpdate": 2872
     },
     {
       "perspective": "International Observers",
-      "headline": "Economic Fallout and Legal Concerns",
-      "summary": "Analysts highlight the severe economic toll of tanker attacks and environmental hazards in the Persian Gulf. Critics raise questions regarding international legal frameworks governing the ongoing conflict.",
+      "headline": "Spillover Risks and Legal Concerns",
+      "summary": "International analysts express concern over the geographic expansion of conflict zones from the Middle East to the Caribbean, warning of heightened risks to global energy transit and international legal norms.",
       "tone": "anxious",
-      "latestSinceUpdate": 2870
+      "latestSinceUpdate": 2872
     }
   ]
 });
