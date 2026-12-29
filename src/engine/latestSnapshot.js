@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2874,
+  "updateSequence": 2875,
   "lastUpdated": "2026-12-29",
-  "lastSyncedAt": "2026-12-29T15:58:55.114Z",
+  "lastSyncedAt": "2026-12-29T22:07:17.535Z",
   "warDay": 305,
-  "summary": "Military operations expand across the Middle East and Caribbean as US forces secure the Strait of Hormuz and target Iranian-aligned networks in Lebanon and Cuba.",
+  "summary": "Tensions persist in the Strait of Hormuz amid reported tanker attacks and US-Iran friction, while regional strikes continue following the targeted killing of a senior Hezbollah commander in Lebanon.",
   "lastNarrativeUpdate": "2026-12-29",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.95,
+    "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire agreements are in place as active engagements continue across multiple operational theaters."
+    "summary": "No active ceasefire or diplomatic truce is currently in place across the theater."
   },
   "actorOverrides": {
     "usa": {
@@ -19,7 +19,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.75
+        "aggression": 0.65
       }
     },
     "israel": {
@@ -28,7 +28,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.82,
-        "aggression": 0.8
+        "aggression": 0.75
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.6,
-        "aggression": 0.78
+        "precision": 0.55,
+        "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 58,
-    "escalationLevel": 79,
-    "oilDisruption": 65,
-    "tradeImpact": 61,
-    "sanctionsPressure": 67,
-    "globalPressure": 84,
+    "nuclearIndex": 45,
+    "escalationLevel": 78,
+    "oilDisruption": 58,
+    "tradeImpact": 56,
+    "sanctionsPressure": 66,
+    "globalPressure": 82,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,33 +60,25 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 28",
-      "text": "US forces neutralize an Iranian sea drone attempting to deploy mines in a critical waterway.",
+      "text": "Fresh tanker attacks are reported in the Strait of Hormuz as US officials maintain that operations in the waterway remain under control.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiuAFBVV95cUxObkRRT3QybHhoQmRTb3RNWlZBNll1SXpUM0tySTc4YW4yMHpzOUJENkkwLVZ5dmN3cm9maUp0Nk9raUxmUF9YN0dtY18yd3hwWjRQZ1ZTQko4NE5mdDFSU1ZyZGYtcjFzNVBhRG8xei1qVEZ5dXpObG5MVzVmSHFtVmpwd1JpNGxVOUxrQnFNaTVLUWdnbFBtU2lyamMxYWl0aW5PU2Z4NEgzSlJzVTNtRXhzam5FRTdk0gG-AUFVX3lxTE1KUGFyNURLQmRBSmpYSVhqUVEtUnMxMnRod2Qwc2pocUdkc2F4Wm4ycUJQa1N0ZUNZUDBzSjgwQmc5bXlTeU11b2t5bXdBdUFyYlBxMjVkNm5mb0dUMGlzYlVHM3VldUJsOXdWaUpQeTdrT2c4WlhBV0ZxM18zeDhmS3dQZ2J5WC1QMEpQMnhFYVNXVGJLdk5GQWVJWFJnUHlNNkxyVkFOazRDTzBiWVRzM2I3MDAxd29iOFNmNkE?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Fox News",
-      "latestSinceUpdate": 2874
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2875
     },
     {
       "date": "Dec 28",
-      "text": "Israeli strikes in Lebanon result in the death of a senior Hezbollah military commander, prompting retaliatory rocket fire and regional escalation.",
+      "text": "A high-ranking Hezbollah commander is killed in an Israeli strike near Beirut, prompting retaliatory rhetoric and a regional escalation.",
       "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2874
-    },
-    {
-      "date": "Dec 28",
-      "text": "US strikes target facilities linked to Iranian military influence in Cuba amid reports of foreign military assistance.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2874
+      "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Guardian",
+      "latestSinceUpdate": 2875
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (16 headlines)"
     },
     {
       "source": "GDELT",
