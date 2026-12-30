@@ -1,25 +1,25 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2876,
+  "updateSequence": 2877,
   "lastUpdated": "2026-12-30",
-  "lastSyncedAt": "2026-12-30T02:38:53.055Z",
+  "lastSyncedAt": "2026-12-30T09:57:13.063Z",
   "warDay": 306,
-  "summary": "Military skirmishes and maritime confrontations persist in the Strait of Hormuz and the Levant as regional tensions remain elevated on War Day 306.",
+  "summary": "As the Iran war reaches its 306th day, ongoing military strikes, maritime security incidents in the Strait of Hormuz, and regional proxy escalations persist amid continued diplomatic friction.",
   "lastNarrativeUpdate": "2026-12-30",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire agreement is in place as kinetic operations and maritime security incidents continue."
+    "summary": "No active ceasefire agreement is currently in place between the warring parties."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 94
+        "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.89,
-        "aggression": 0.65
+        "precision": 0.81,
+        "aggression": 0.73
       }
     },
     "israel": {
@@ -27,28 +27,28 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.86,
-        "aggression": 0.72
+        "precision": 0.82,
+        "aggression": 0.79
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 62
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.68
+        "precision": 0.54,
+        "aggression": 0.76
       }
     }
   },
   "global": {
-    "nuclearIndex": 48,
-    "escalationLevel": 64,
+    "nuclearIndex": 54,
+    "escalationLevel": 78,
     "oilDisruption": 45,
-    "tradeImpact": 44,
-    "sanctionsPressure": 64,
-    "globalPressure": 75,
-    "allianceInfluence": 68
+    "tradeImpact": 46,
+    "sanctionsPressure": 66,
+    "globalPressure": 80,
+    "allianceInfluence": 73
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -60,35 +60,35 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 28",
-      "text": "US military destroys an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz.",
+      "text": "Iranian Foreign Minister Araghchi labels the US a significant threat to global peace amid ongoing regional tensions.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMi3wFBVV95cUxPWHF6WkN0QTJwMkt2TF9aLVYtaGxORUg1aEhoaHNfTVAyVEJCcDhMbTdCTWV1NWNGQlNtV0FWY1NJYm9WekU4Z0NnaDJXMWVYSFNQeWxMUXdINHV6cnlwTGJHMVkyRldEb1p0U1poMGM4Q2RqLWtYN1hTV1JYdlNrY0E3NllMamI2Q3NyM28zWWw1RjN2NGdpTF9YaVdHZmpVTzBmMUdRSE54eGs5YThuT3ppajhrWjl5SElfdkkxNGR0cENvdGZodDltanMta2pJTENtVDF5eU1vTUsxc2dJ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "i24NEWS",
-      "latestSinceUpdate": 2876
-    },
-    {
-      "date": "Dec 28",
-      "text": "Iranian Foreign Minister Araghchi labels the United States a significant threat to global peace amid ongoing Gulf tensions.",
-      "severity": "info",
       "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxPVVVPaDFGNjM4c2lQVnVNQlFtZ1Y3WVJMTnNTTWxMZEhPaUg1NHAyeERZREFiUmJtQzYxSWgtWjZDMXpTeVRGZmZNWUpSRWVDcGoxYk1Zb0dqRnV1RlM4MmhQZGROWmpuVW1mMkVXQjl1R2xhY1YwVEVKR0NBeEo3UGs3NGJYWWtIV2pWQ3VfUDZibkR0aVJFS2w3UDVnay1jbTlFRGVlS09GMEZpQ0hrRGRXbjZZTWtCckt4YdIBwgFBVV95cUxOX1QtR3NKY2JmMjRna0lMTUhYLUVlN2h6WVdKSEJZR3Q3Z1JoN3NCamxqZVNqSlpxS3VJeG1pcTVTZHBZWklWb2pmNDE1UzNnU0oxeXBmYVlpdE5yMVgwUnJCRGkzcTZVOXBkbHBVR1B5cUdtYXhOMmFFQndvODZrTE1uV0RDMFlTZWVsa0pQc0VLNTd0M1NBMTRkYjd5ZXVWX2h1VjkyUkpUQmZEak1pZ0hZd2c2aXVKYjBMVnF0b2tKUQ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2876
+      "latestSinceUpdate": 2877
     },
     {
-      "date": "Dec 28",
-      "text": "Funeral held for a Hezbollah commander killed in a recent Israeli strike near Beirut.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "BBC",
-      "latestSinceUpdate": 2876
+      "date": "Dec 29",
+      "text": "US forces destroy an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMi3wFBVV95cUxPWHF6WkN0QTJwMkt2TF9aLVYtaGxORUg1aEhoaHNfTVAyVEJCcDhMbTdCTWV1NWNGQlNtV0FWY1NJYm9WekU4Z0NnaDJXMWVYSFNQeWxMUXdINHV6cnlwTGJHMVkyRldEb1p0U1poMGM4Q2RqLWtYN1hTV1JYdlNrY0E3NllMamI2Q3NyM28zWWw1RjN2NGdpTF9YaVdHZmpVTzBmMUdRSE54eGs5YThuT3ppajhrWjl5SElfdkkxNGR0cENvdGZodDltanMta2pJTENtVDF5eU1vTUsxc2dJ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "i24NEWS",
+      "latestSinceUpdate": 2877
     },
     {
-      "date": "Dec 28",
-      "text": "Reports emerge that a secret US Air Force study indicates the Iran conflict exposed military vulnerabilities concerning China.",
+      "date": "Dec 29",
+      "text": "Iraq tests the Hormuz bypass route by sending a second oil cargo through Syria.",
       "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Hill",
-      "latestSinceUpdate": 2876
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2877
+    },
+    {
+      "date": "Dec 29",
+      "text": "Israeli military actions result in the death of a Hezbollah military chief in a major attack in Lebanon.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "NPR",
+      "latestSinceUpdate": 2877
     }
   ],
   "sourceStatuses": [
