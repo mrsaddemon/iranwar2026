@@ -1,24 +1,24 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2875,
-  "lastUpdated": "2026-12-29",
-  "lastSyncedAt": "2026-12-29T22:07:17.535Z",
-  "warDay": 305,
-  "summary": "Tensions persist in the Strait of Hormuz amid reported tanker attacks and US-Iran friction, while regional strikes continue following the targeted killing of a senior Hezbollah commander in Lebanon.",
-  "lastNarrativeUpdate": "2026-12-29",
+  "updateSequence": 2876,
+  "lastUpdated": "2026-12-30",
+  "lastSyncedAt": "2026-12-30T02:38:53.055Z",
+  "warDay": 306,
+  "summary": "Military skirmishes and maritime confrontations persist in the Strait of Hormuz and the Levant as regional tensions remain elevated on War Day 306.",
+  "lastNarrativeUpdate": "2026-12-30",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire or diplomatic truce is currently in place across the theater."
+    "summary": "No active ceasefire agreement is in place as kinetic operations and maritime security incidents continue."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 94
       },
       "behavior": {
-        "precision": 0.85,
+        "precision": 0.89,
         "aggression": 0.65
       }
     },
@@ -27,13 +27,13 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.75
+        "precision": 0.86,
+        "aggression": 0.72
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 62
       },
       "behavior": {
         "precision": 0.55,
@@ -42,13 +42,13 @@ export const LATEST_SNAPSHOT = Object.freeze({
     }
   },
   "global": {
-    "nuclearIndex": 45,
-    "escalationLevel": 78,
-    "oilDisruption": 58,
-    "tradeImpact": 56,
-    "sanctionsPressure": 66,
-    "globalPressure": 82,
-    "allianceInfluence": 73
+    "nuclearIndex": 48,
+    "escalationLevel": 64,
+    "oilDisruption": 45,
+    "tradeImpact": 44,
+    "sanctionsPressure": 64,
+    "globalPressure": 75,
+    "allianceInfluence": 68
   },
   "alliance": {
     "russiaIntelSupport": true,
@@ -60,25 +60,41 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 28",
-      "text": "Fresh tanker attacks are reported in the Strait of Hormuz as US officials maintain that operations in the waterway remain under control.",
+      "text": "US military destroys an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz.",
       "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2875
+      "sourceUrl": "https://news.google.com/articles/CBMi3wFBVV95cUxPWHF6WkN0QTJwMkt2TF9aLVYtaGxORUg1aEhoaHNfTVAyVEJCcDhMbTdCTWV1NWNGQlNtV0FWY1NJYm9WekU4Z0NnaDJXMWVYSFNQeWxMUXdINHV6cnlwTGJHMVkyRldEb1p0U1poMGM4Q2RqLWtYN1hTV1JYdlNrY0E3NllMamI2Q3NyM28zWWw1RjN2NGdpTF9YaVdHZmpVTzBmMUdRSE54eGs5YThuT3ppajhrWjl5SElfdkkxNGR0cENvdGZodDltanMta2pJTENtVDF5eU1vTUsxc2dJ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "i24NEWS",
+      "latestSinceUpdate": 2876
     },
     {
       "date": "Dec 28",
-      "text": "A high-ranking Hezbollah commander is killed in an Israeli strike near Beirut, prompting retaliatory rhetoric and a regional escalation.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Guardian",
-      "latestSinceUpdate": 2875
+      "text": "Iranian Foreign Minister Araghchi labels the United States a significant threat to global peace amid ongoing Gulf tensions.",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxPVVVPaDFGNjM4c2lQVnVNQlFtZ1Y3WVJMTnNTTWxMZEhPaUg1NHAyeERZREFiUmJtQzYxSWgtWjZDMXpTeVRGZmZNWUpSRWVDcGoxYk1Zb0dqRnV1RlM4MmhQZGROWmpuVW1mMkVXQjl1R2xhY1YwVEVKR0NBeEo3UGs3NGJYWWtIV2pWQ3VfUDZibkR0aVJFS2w3UDVnay1jbTlFRGVlS09GMEZpQ0hrRGRXbjZZTWtCckt4YdIBwgFBVV95cUxOX1QtR3NKY2JmMjRna0lMTUhYLUVlN2h6WVdKSEJZR3Q3Z1JoN3NCamxqZVNqSlpxS3VJeG1pcTVTZHBZWklWb2pmNDE1UzNnU0oxeXBmYVlpdE5yMVgwUnJCRGkzcTZVOXBkbHBVR1B5cUdtYXhOMmFFQndvODZrTE1uV0RDMFlTZWVsa0pQc0VLNTd0M1NBMTRkYjd5ZXVWX2h1VjkyUkpUQmZEak1pZ0hZd2c2aXVKYjBMVnF0b2tKUQ?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2876
+    },
+    {
+      "date": "Dec 28",
+      "text": "Funeral held for a Hezbollah commander killed in a recent Israeli strike near Beirut.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "BBC",
+      "latestSinceUpdate": 2876
+    },
+    {
+      "date": "Dec 28",
+      "text": "Reports emerge that a secret US Air Force study indicates the Iran conflict exposed military vulnerabilities concerning China.",
+      "severity": "info",
+      "sourceUrl": "https://news.google.com/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Hill",
+      "latestSinceUpdate": 2876
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (16 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
@@ -108,31 +124,24 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "narratives": [
     {
       "perspective": "United States",
-      "headline": "Securing Critical Chokepoints and Deterring Expansion",
-      "summary": "US leadership emphasizes operational control over vital transit lanes like the Strait of Hormuz while responding to broader strategic challenges. Officials maintain that military posture remains necessary to counter expanding regional alignments.",
+      "headline": "Maintaining Maritime Security and Deterrence",
+      "summary": "Washington maintains total control over critical shipping lanes while conducting targeted actions against illicit naval drones and proxy threats. Officials emphasize ongoing readiness to counter destabilizing activities in the Gulf region.",
       "tone": "defiant",
-      "latestSinceUpdate": 2872
+      "latestSinceUpdate": 2876
     },
     {
-      "perspective": "Iran and Allies",
-      "headline": "Resisting External Pressure and Expanding Deterrence",
-      "summary": "Tehran and allied regional groups dismiss diplomatic overtures as insincere while maintaining pressure on international maritime traffic and opposing foreign military interventions. Regional networks continue asymmetric responses to ongoing strikes.",
-      "tone": "defiant",
-      "latestSinceUpdate": 2872
-    },
-    {
-      "perspective": "Israel",
-      "headline": "Maintaining Northern Security Amid Regional Turmoil",
-      "summary": "Israeli military leadership continues offensive operations against hostile commanders and infrastructure in Lebanon to secure northern borders despite domestic political friction. Operations are framed as necessary self-defense against persistent threats.",
-      "tone": "strained",
-      "latestSinceUpdate": 2872
-    },
-    {
-      "perspective": "International Observers",
-      "headline": "Spillover Risks and Legal Concerns",
-      "summary": "International analysts express concern over the geographic expansion of conflict zones from the Middle East to the Caribbean, warning of heightened risks to global energy transit and international legal norms.",
+      "perspective": "Iran",
+      "headline": "Condemning External Aggression",
+      "summary": "Tehran characterizes US military presence and actions as a primary threat to regional and global stability. Iranian leadership continues to question Washington's commitment to genuine diplomatic engagement.",
       "tone": "anxious",
-      "latestSinceUpdate": 2872
+      "latestSinceUpdate": 2876
+    },
+    {
+      "perspective": "Regional Observers",
+      "headline": "Persistent Risks of Strategic Overreach",
+      "summary": "Analysts note that ongoing military engagements carry long-term strategic costs and expose broader vulnerabilities. Regional actors continue to navigate fallout from shifting dynamics across Lebanon and the wider Gulf.",
+      "tone": "skeptical",
+      "latestSinceUpdate": 2876
     }
   ]
 });
