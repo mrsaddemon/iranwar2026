@@ -1,34 +1,34 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2878,
+  "updateSequence": 2879,
   "lastUpdated": "2026-12-30",
-  "lastSyncedAt": "2026-12-30T17:34:56.834Z",
+  "lastSyncedAt": "2026-12-30T22:55:18.927Z",
   "warDay": 306,
-  "summary": "As the Iran war reaches its 306th day, ongoing military strikes, maritime security incidents in the Strait of Hormuz, and regional proxy escalations persist amid continued diplomatic friction.",
+  "summary": "As the conflict enters its 306th day, tensions expand to include US strikes and Cuban counter-threats in the Caribbean alongside ongoing kinetic and cyber operations involving Israel, the US, and Iran across the Middle East.",
   "lastNarrativeUpdate": "2026-12-30",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No durable ceasefire signal was detected across the latest source mix."
+    "summary": "No active ceasefire or truce is currently in place across the primary conflict theaters."
   },
   "actorOverrides": {
     "usa": {
       "metrics": {
-        "militaryPower": 95
+        "militaryPower": 96
       },
       "behavior": {
-        "precision": 0.81,
-        "aggression": 0.73
+        "precision": 0.85,
+        "aggression": 0.74
       }
     },
     "israel": {
       "metrics": {
-        "militaryPower": 88
+        "militaryPower": 84
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.79
+        "precision": 0.88,
+        "aggression": 0.8
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.54,
-        "aggression": 0.76
+        "precision": 0.62,
+        "aggression": 0.71
       }
     }
   },
   "global": {
-    "nuclearIndex": 54,
-    "escalationLevel": 78,
+    "nuclearIndex": 58,
+    "escalationLevel": 82,
     "oilDisruption": 45,
-    "tradeImpact": 46,
-    "sanctionsPressure": 66,
-    "globalPressure": 80,
+    "tradeImpact": 47,
+    "sanctionsPressure": 67,
+    "globalPressure": 81,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,52 +59,28 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 30",
-      "text": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Washington Post",
-      "latestSinceUpdate": 2878
+      "date": "Dec 28",
+      "text": "Reports highlight renewed US consideration of offensive operations in Iran alongside recent Israeli cyber and military strikes in Tehran.",
+      "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2879
+    },
+    {
+      "date": "Dec 29",
+      "text": "Cuba weighs potential military responses supported by Iran following US strikes targeting Havana and highlighting regional energy chokepoints.",
+      "severity": "critical",
+      "sourceUrl": null,
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2879
     },
     {
       "date": "Dec 30",
-      "text": "Iran war updates: Araghchi says US a ‘significant’ threat to global peace",
+      "text": "Israeli military forces strike weapons shipments in Lebanon intended for Hezbollah, prompting high alert status and warnings of retaliation.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxPVVVPaDFGNjM4c2lQVnVNQlFtZ1Y3WVJMTnNTTWxMZEhPaUg1NHAyeERZREFiUmJtQzYxSWgtWjZDMXpTeVRGZmZNWUpSRWVDcGoxYk1Zb0dqRnV1RlM4MmhQZGROWmpuVW1mMkVXQjl1R2xhY1YwVEVKR0NBeEo3UGs3NGJYWWtIV2pWQ3VfUDZibkR0aVJFS2w3UDVnay1jbTlFRGVlS09GMEZpQ0hrRGRXbjZZTWtCckt4YdIBwgFBVV95cUxOX1QtR3NKY2JmMjRna0lMTUhYLUVlN2h6WVdKSEJZR3Q3Z1JoN3NCamxqZVNqSlpxS3VJeG1pcTVTZHBZWklWb2pmNDE1UzNnU0oxeXBmYVlpdE5yMVgwUnJCRGkzcTZVOXBkbHBVR1B5cUdtYXhOMmFFQndvODZrTE1uV0RDMFlTZWVsa0pQc0VLNTd0M1NBMTRkYjd5ZXVWX2h1VjkyUkpUQmZEak1pZ0hZd2c2aXVKYjBMVnF0b2tKUQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2878
-    },
-    {
-      "date": "Dec 30",
-      "text": "Iran Update, December 28, 2026",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMihgFBVV95cUxOV3RPV00waTVMY1NtLS1IYzNWWmtrR1BMWExqX2JjUTRRSmhtQWwwSFdibHBTcTdBOU42czA1RG4xaHRSQ3NXQ3ZERDhsdG5ldnZoX25tRzdDS2Q4MTdNSENGVVppMF9sNzNBOTVMNzYyc245NHg3T0NTS0NJMGFhaERsT0xtQQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Institute for the Study of War",
-      "latestSinceUpdate": 2878
-    },
-    {
-      "date": "Dec 30",
-      "text": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiggFBVV95cUxOMVFCc09OeGozZFRzRDNfbS1ad0VVLVlNRE5GZXR3U3kxSWxOcnBfY192bTBBdHpKTERCb1JaV1RIeWxLa2JKWk1Ub01vUkRGQmViRHR4aUg3aDhSbXlkUmpiSnF6eHUxUXdLNEdpUlkwZENlbmN2MVRVSzd6bnZFMlVB?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The New York Times",
-      "latestSinceUpdate": 2878
-    },
-    {
-      "date": "Dec 30",
-      "text": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2878
-    },
-    {
-      "date": "Dec 30",
-      "text": "Inside Israel's strikes on two covert military cyber sites in Tehran",
-      "severity": "info",
-      "sourceUrl": "https://news.google.com/articles/CBMiUkFVX3lxTFBDdDM3ZklVeXE0NmU4U3hJOUl5dkNuNm1qZkkyRDRZRUZHcl91VkhvMnhtWWduY3ZZTnRVZ1owZk9zR0xZbFBOWnhkS1FWd3p0RWc?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Iran International",
-      "latestSinceUpdate": 2878
+      "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2879
     }
   ],
   "sourceStatuses": [
