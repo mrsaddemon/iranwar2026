@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2880,
+  "updateSequence": 2881,
   "lastUpdated": "2026-12-31",
-  "lastSyncedAt": "2026-12-31T03:35:04.587Z",
+  "lastSyncedAt": "2026-12-31T11:30:27.432Z",
   "warDay": 307,
-  "summary": "On War Day 307, military operations persist as US and Israeli forces target Iranian infrastructure and regional proxies amid ongoing Strait of Hormuz disruptions and stalled diplomatic talks.",
+  "summary": "Tensions mount as the US weighs renewed military strikes against Iran and Israel remains on high alert, while ongoing disruptions impact regional shipping lanes and post-Assad security dynamics evolve in Syria.",
   "lastNarrativeUpdate": "2026-12-31",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.95,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No ceasefire is active, with active military strikes, naval blockades, and retaliatory threats ongoing."
+    "summary": "No active ceasefire or diplomatic truce is currently in place between the primary belligerents."
   },
   "actorOverrides": {
     "usa": {
@@ -18,8 +18,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.85
+        "precision": 0.88,
+        "aggression": 0.72
       }
     },
     "israel": {
@@ -27,8 +27,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.88
+        "precision": 0.9,
+        "aggression": 0.78
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.6,
-        "aggression": 0.78
+        "precision": 0.65,
+        "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 45,
-    "escalationLevel": 82,
-    "oilDisruption": 68,
-    "tradeImpact": 64,
-    "sanctionsPressure": 67,
-    "globalPressure": 85,
+    "nuclearIndex": 64,
+    "escalationLevel": 78,
+    "oilDisruption": 45,
+    "tradeImpact": 46,
+    "sanctionsPressure": 66,
+    "globalPressure": 80,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,35 +60,35 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Dec 31",
-      "text": "Tankers continue to catch fire after hitting mines in the Strait of Hormuz while the US maintains a naval blockade.",
+      "text": "Iranian officials state readiness for potential conflict as the US administration weighs a new round of major military strikes.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXNOSVdXRVYtWXZwWTI3Z3l6ejlNTVc5V3lrNk5xeTlnT1JtVmxKb0Y1SmdPMGt4ZWlCVmR6Nng5VnpnV2xWcWVCTHNUSTJSd3R6dDVxclFieklmb3VmbkthQ1hPOW44NGY3Qi1qTkJVTlUwRjNvdWR1OGY4ZlM3bm0yaDBTa3EtTnd5TzRxeGhOY03SAcgBQVVfeXFMUElkeEg5RzN4aENxQnhMLWRPVS1uY00zODFweFkwcDhNY2lLYTN1ZWVVVmlpYndITEJEX0lyNW5QZ09HMThxZFpFbzMzM2RyMWpveThWYS05ajBuWDI5aVZvQ0FZVTJpV2FtVHJtcHdJdTdRNEZzcVBrTWl2c3czR09sZ3hiYzFKZGp0dVhlWUdhSTMwd2Z0MnJjNXR5eml5bEhFZncwNkpSUlRYVFNVczdSRzVFMjRCQm96d3ZKYi1xeE55TjZrN2o?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2880
-    },
-    {
-      "date": "Dec 31",
-      "text": "President Trump weighs a new round of major strikes against Iran ahead of the convening of a new Congress.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMibkFVX3lxTFBRVXYwMVhwNFJKY3MxWFIyVU9zYkFlWFl3Q1QtTVk5NEZJN25GbXJTYkRBR3g5YjJveDE4ZUVjYkoyMy1RcDBoSnpGeTFNQTNrUXdPTFNUMncxdFl2Ym16dElzcC10RW5SVWdpdG5R?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "The Jerusalem Post",
-      "latestSinceUpdate": 2880
-    },
-    {
-      "date": "Dec 31",
-      "text": "Israeli strikes target covert military cyber sites in Tehran and weapons shipments intended for Hezbollah in northern Lebanon.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2880
-    },
-    {
-      "date": "Dec 31",
-      "text": "Houthi forces launch a bombing attack targeting Jazan, resulting in reported injuries in Taiz, Yemen.",
-      "severity": "warning",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2880
+      "latestSinceUpdate": 2881
+    },
+    {
+      "date": "Dec 31",
+      "text": "Israel places its military on high alert amid discussions in Washington regarding possible renewed operations against Iran.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiUkFVX3lxTE1LSTVHajFQb2M0Qm9oRzcxdXAyeVQxeDllQzl1R3NmMHZSc2xXTHNFa0k3SVNUUmtYRHpPYkl0MjNmU3ozTGJTMUtLVkM4OFo5RUE?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Iran International",
+      "latestSinceUpdate": 2881
+    },
+    {
+      "date": "Dec 31",
+      "text": "Israeli strikes target covert military cyber sites in Tehran and alleged Hezbollah weapons shipments in northern Lebanon.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMimwFBVV95cUxOak1VbkY5UjQ1N21RclRRZXZsVURUU2hhTk52WUpkRzI0RnBseDF2TTF2ZUtFcU1IQVloOVk4QVBCeGxMVk9OMU96Q0o3VmROa3hBaC1rRVpTd0d1UXJMOTYyV1ZobThJZ3hMaVY2TURFWTV3aUVOZEowa1pqMnNxaEpaRG1FdjF0YWdvNEhJYmoxZzhYNU5NWlhoVdIBmwFBVV95cUxPMEF1SkNMcU1TNm5qYTN5OXZRdHA4YXc1RTFSQXJCYzJCNjdpVDNNcTdCYjRRZTFiWDRvc1k5MkNvSWxCSmhUTUtsY1VocHZ4TllXMnIxS3ZUb25JZ3RyRVRwOW1COHVMUTRyNlBuN3p4U0tsS0FFanNMYk55X1o2MWs1UTdaM2FJeTV6WjB2RVFCUC1FRDZRYzZNYw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "DW.com",
+      "latestSinceUpdate": 2881
+    },
+    {
+      "date": "Dec 31",
+      "text": "Reports highlight ongoing security concerns regarding arms looting and chemical weapons expertise recruitment following Assad's fall in Syria.",
+      "severity": "info",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2881
     }
   ],
   "sourceStatuses": [
