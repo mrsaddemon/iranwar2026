@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2883,
+  "updateSequence": 2884,
   "lastUpdated": "2027-01-01",
-  "lastSyncedAt": "2027-01-01T00:15:05.983Z",
+  "lastSyncedAt": "2027-01-01T07:09:10.061Z",
   "warDay": 308,
-  "summary": "Oil prices reached a five-year annual high amid heightened regional tensions as U.S. leadership weighs renewed military strikes against Iran and naval mine incidents impact Strait of Hormuz tanker traffic.",
+  "summary": "As oil prices record their biggest annual gain in five years following tanker attacks in the Strait of Hormuz, the United States weighs new military strikes against Iran amid regional tensions and expanded interventions.",
   "lastNarrativeUpdate": "2027-01-01",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.9,
+    "confidence": 0.85,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as military preparations and maritime incidents continue across the region."
+    "summary": "No active ceasefire or truce is currently in place as regional hostilities and military preparations persist."
   },
   "actorOverrides": {
     "usa": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.6,
+        "precision": 0.62,
         "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 64,
-    "escalationLevel": 78,
-    "oilDisruption": 65,
-    "tradeImpact": 61,
+    "nuclearIndex": 58,
+    "escalationLevel": 76,
+    "oilDisruption": 82,
+    "tradeImpact": 73,
     "sanctionsPressure": 66,
-    "globalPressure": 83,
+    "globalPressure": 86,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 30",
-      "text": "Seven tankers caught fire after hitting naval mines in the Strait of Hormuz, according to Iranian reports.",
+      "date": "Jan 01",
+      "text": "Iran reports that seven tankers caught fire after hitting naval mines in the Strait of Hormuz.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2883
+      "sourceName": "Reuters",
+      "latestSinceUpdate": 2884
     },
     {
-      "date": "Dec 31",
-      "text": "U.S. leadership convened national security meetings to weigh a new round of major strikes against Iran.",
+      "date": "Jan 01",
+      "text": "U.S. President Trump meets with his national security team to weigh a fresh round of major strikes against Iran.",
       "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2883
+      "sourceUrl": "https://news.google.com/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Axios",
+      "latestSinceUpdate": 2884
     },
     {
-      "date": "Dec 31",
-      "text": "Israeli security cabinet convened on high alert amid rising risks of regional military escalation.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2883
-    },
-    {
-      "date": "Dec 31",
-      "text": "Israeli military reported striking a weapons shipment in Lebanon intended for Hezbollah.",
+      "date": "Jan 01",
+      "text": "Israeli military reports striking a weapons shipment in Lebanon intended for Hezbollah amid concerns over post-Assad arms looting.",
       "severity": "warning",
       "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Google News",
-      "latestSinceUpdate": 2883
+      "sourceName": "Reuters",
+      "latestSinceUpdate": 2884
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (18 headlines)"
+      "status": "ok (17 headlines)"
     },
     {
       "source": "GDELT",
