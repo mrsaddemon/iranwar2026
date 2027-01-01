@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2885,
+  "updateSequence": 2886,
   "lastUpdated": "2027-01-01",
-  "lastSyncedAt": "2027-01-01T15:53:20.980Z",
+  "lastSyncedAt": "2027-01-01T22:05:26.847Z",
   "warDay": 308,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No formal ceasefire is in place as military engagements and regional hostilities persist into 2027."
+    "summary": "No active ceasefire is in place as military planning and potential renewed U.S. and Israeli operations against Iran are deliberated."
   }
 }
