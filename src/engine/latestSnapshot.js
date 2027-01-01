@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2882,
-  "lastUpdated": "2026-12-31",
-  "lastSyncedAt": "2026-12-31T18:57:48.677Z",
-  "warDay": 307,
-  "summary": "The U.S. and Israel weigh renewed strikes against Iran amid heightened naval tensions and reported maritime mine incidents in the Strait of Hormuz.",
-  "lastNarrativeUpdate": "2026-12-31",
+  "updateSequence": 2883,
+  "lastUpdated": "2027-01-01",
+  "lastSyncedAt": "2027-01-01T00:15:05.983Z",
+  "warDay": 308,
+  "summary": "Oil prices reached a five-year annual high amid heightened regional tensions as U.S. leadership weighs renewed military strikes against Iran and naval mine incidents impact Strait of Hormuz tanker traffic.",
+  "lastNarrativeUpdate": "2027-01-01",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.08,
+    "confidence": 0.9,
     "durationDays": 2,
-    "summary": "No active ceasefire or de-escalation framework is currently in place between the warring parties."
+    "summary": "No active ceasefire is in place as military preparations and maritime incidents continue across the region."
   },
   "actorOverrides": {
     "usa": {
@@ -18,8 +18,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.75
+        "precision": 0.88,
+        "aggression": 0.72
       }
     },
     "israel": {
@@ -27,8 +27,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.78
+        "precision": 0.85,
+        "aggression": 0.75
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.7
+        "precision": 0.6,
+        "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 68,
-    "escalationLevel": 82,
+    "nuclearIndex": 64,
+    "escalationLevel": 78,
     "oilDisruption": 65,
-    "tradeImpact": 62,
-    "sanctionsPressure": 67,
-    "globalPressure": 85,
+    "tradeImpact": 61,
+    "sanctionsPressure": 66,
+    "globalPressure": 83,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,36 +59,36 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Dec 31",
-      "text": "U.S. leadership convenes national security teams to evaluate potential new strikes against Iran as tensions persist in the Strait of Hormuz.",
-      "severity": "critical",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2882
-    },
-    {
-      "date": "Dec 31",
-      "text": "Iranian officials report that seven tankers caught fire after striking naval mines in the Strait of Hormuz.",
+      "date": "Dec 30",
+      "text": "Seven tankers caught fire after hitting naval mines in the Strait of Hormuz, according to Iranian reports.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2882
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2883
     },
     {
       "date": "Dec 31",
-      "text": "Israeli security cabinet convenes amid high alert and regional preparations for potential escalation.",
+      "text": "U.S. leadership convened national security meetings to weigh a new round of major strikes against Iran.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2882
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2883
     },
     {
       "date": "Dec 31",
-      "text": "Reports indicate Hezbollah has capitalized on instability following Assad's fall in Syria to acquire weapons and recruit specialists.",
+      "text": "Israeli security cabinet convened on high alert amid rising risks of regional military escalation.",
       "severity": "warning",
       "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2882
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2883
+    },
+    {
+      "date": "Dec 31",
+      "text": "Israeli military reported striking a weapons shipment in Lebanon intended for Hezbollah.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Google News",
+      "latestSinceUpdate": 2883
     }
   ],
   "sourceStatuses": [
@@ -124,24 +124,24 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "narratives": [
     {
       "perspective": "United States",
-      "headline": "Maintaining Maritime Security and Deterrence",
-      "summary": "Washington maintains total control over critical shipping lanes while conducting targeted actions against illicit naval drones and proxy threats. Officials emphasize ongoing readiness to counter destabilizing activities in the Gulf region.",
-      "tone": "defiant",
-      "latestSinceUpdate": 2876
+      "headline": "Weighing Deterrence and Intervention",
+      "summary": "Washington evaluates further military options to counter regional proxy activities and secure vital maritime chokepoints. Policymakers emphasize readiness to protect strategic interests against persistent threats.",
+      "tone": "skeptical",
+      "latestSinceUpdate": 2883
     },
     {
       "perspective": "Iran",
-      "headline": "Condemning External Aggression",
-      "summary": "Tehran characterizes US military presence and actions as a primary threat to regional and global stability. Iranian leadership continues to question Washington's commitment to genuine diplomatic engagement.",
-      "tone": "anxious",
-      "latestSinceUpdate": 2876
+      "headline": "Readiness for Regional Defense",
+      "summary": "Iranian officials warn that any renewed U.S. attacks will provoke a broad regional response. Tehran maintains defensive postures while addressing disruptions in key shipping lanes.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2883
     },
     {
-      "perspective": "Regional Observers",
-      "headline": "Persistent Risks of Strategic Overreach",
-      "summary": "Analysts note that ongoing military engagements carry long-term strategic costs and expose broader vulnerabilities. Regional actors continue to navigate fallout from shifting dynamics across Lebanon and the wider Gulf.",
-      "tone": "skeptical",
-      "latestSinceUpdate": 2876
+      "perspective": "Israel",
+      "headline": "Northern Front Vigilance",
+      "summary": "Israeli security forces remain on high alert following arms shipments interdicted in Lebanon and concerns over militant groups exploiting instability in neighboring Syria. Authorities coordinate closely with allies on threat mitigation.",
+      "tone": "anxious",
+      "latestSinceUpdate": 2883
     }
   ]
 });
