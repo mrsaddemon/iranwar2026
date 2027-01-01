@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2884,
+  "updateSequence": 2885,
   "lastUpdated": "2027-01-01",
-  "lastSyncedAt": "2027-01-01T07:09:10.061Z",
+  "lastSyncedAt": "2027-01-01T15:53:20.980Z",
   "warDay": 308,
-  "summary": "As oil prices record their biggest annual gain in five years following tanker attacks in the Strait of Hormuz, the United States weighs new military strikes against Iran amid regional tensions and expanded interventions.",
+  "summary": "Oil prices recorded their biggest annual gain in five years amid ongoing maritime disruptions in the Strait of Hormuz and discussions surrounding renewed U.S. military strikes against Iran.",
   "lastNarrativeUpdate": "2027-01-01",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.85,
+    "confidence": 0.1,
     "durationDays": 2,
-    "summary": "No active ceasefire or truce is currently in place as regional hostilities and military preparations persist."
+    "summary": "No formal ceasefire is in place as military engagements and regional hostilities persist into 2027."
   },
   "actorOverrides": {
     "usa": {
@@ -18,7 +18,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.88,
+        "precision": 0.85,
         "aggression": 0.72
       }
     },
@@ -27,8 +27,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.75
+        "precision": 0.83,
+        "aggression": 0.7
       }
     },
     "iran": {
@@ -36,18 +36,18 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.62,
+        "precision": 0.55,
         "aggression": 0.68
       }
     }
   },
   "global": {
-    "nuclearIndex": 58,
-    "escalationLevel": 76,
-    "oilDisruption": 82,
-    "tradeImpact": 73,
+    "nuclearIndex": 48,
+    "escalationLevel": 74,
+    "oilDisruption": 80,
+    "tradeImpact": 71,
     "sanctionsPressure": 66,
-    "globalPressure": 86,
+    "globalPressure": 85,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -60,33 +60,33 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Jan 01",
-      "text": "Iran reports that seven tankers caught fire after hitting naval mines in the Strait of Hormuz.",
+      "text": "Iran reports multiple oil tankers catching fire after hitting naval mines in the Strait of Hormuz while hosting regional diplomatic talks.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Reuters",
-      "latestSinceUpdate": 2884
+      "latestSinceUpdate": 2885
     },
     {
       "date": "Jan 01",
-      "text": "U.S. President Trump meets with his national security team to weigh a fresh round of major strikes against Iran.",
+      "text": "U.S. leadership weighs a new round of major military strikes against Iran as oil markets react to prolonged conflict conditions.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Axios",
-      "latestSinceUpdate": 2884
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2885
     },
     {
       "date": "Jan 01",
-      "text": "Israeli military reports striking a weapons shipment in Lebanon intended for Hezbollah amid concerns over post-Assad arms looting.",
+      "text": "Israeli military reports striking a weapons shipment in Lebanon intended for Hezbollah amid continued regional friction.",
       "severity": "warning",
       "sourceUrl": "https://news.google.com/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Reuters",
-      "latestSinceUpdate": 2884
+      "latestSinceUpdate": 2885
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (17 headlines)"
+      "status": "ok (14 headlines)"
     },
     {
       "source": "GDELT",
