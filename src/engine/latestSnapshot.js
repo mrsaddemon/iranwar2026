@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2887,
+  "updateSequence": 2888,
   "lastUpdated": "2027-01-02",
-  "lastSyncedAt": "2027-01-02T02:38:24.665Z",
+  "lastSyncedAt": "2027-01-02T09:38:24.292Z",
   "warDay": 309,
-  "summary": "U.S. and Israeli forces launched major new airstrikes against Iran, targeting leadership and infrastructure amid ongoing maritime disruptions in the Strait of Hormuz.",
+  "summary": "U.S. and Israeli forces launched major new strikes against Iran amid escalating regional tensions and ongoing disruptions to oil shipping routes.",
   "lastNarrativeUpdate": "2027-01-02",
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 2,
-    "summary": "Active military operations and fresh airstrikes continue with no ceasefire in place."
+    "summary": "No active ceasefire is in place as military operations and strikes intensify across multiple fronts."
   },
   "actorOverrides": {
     "usa": {
@@ -19,7 +19,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
       },
       "behavior": {
         "precision": 0.85,
-        "aggression": 0.8
+        "aggression": 0.78
       }
     },
     "israel": {
@@ -27,25 +27,25 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.82,
-        "aggression": 0.85
+        "precision": 0.86,
+        "aggression": 0.82
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 70
+        "militaryPower": 72
       },
       "behavior": {
-        "precision": 0.55,
-        "aggression": 0.7
+        "precision": 0.61,
+        "aggression": 0.75
       }
     }
   },
   "global": {
-    "nuclearIndex": 62,
-    "escalationLevel": 82,
-    "oilDisruption": 85,
-    "tradeImpact": 76,
+    "nuclearIndex": 45,
+    "escalationLevel": 84,
+    "oilDisruption": 78,
+    "tradeImpact": 71,
     "sanctionsPressure": 67,
     "globalPressure": 88,
     "allianceInfluence": 73
@@ -60,33 +60,49 @@ export const LATEST_SNAPSHOT = Object.freeze({
   "recentEvents": [
     {
       "date": "Jan 02",
-      "text": "U.S. and Israel launch fresh strikes on Tehran and Mashhad following reports of attempts targeting Iranian leadership.",
+      "text": "U.S. and Israel launch major new joint air strikes against targets in Iran.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "PBS",
+      "latestSinceUpdate": 2888
+    },
+    {
+      "date": "Jan 02",
+      "text": "Iranian Foreign Minister Araghchi warns that any U.S. attack threatens the entire region.",
+      "severity": "warning",
+      "sourceUrl": "https://news.google.com/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXNOSVdXRVYtWXZwWTI3Z3l6ejlNTVc5V3lrNk5xeTlnT1JtVmxKb0Y1SmdPMGt4ZWlCVmR6Nng5VnpnV2xWcWVCTHNUSTJSd3R6dDVxclFieklmb3VmbkthQ1hPOW44NGY3Qi1qTkJVTlUwRjNvdWR1OGY4ZlM3bm0yaDBTa3EtTnd5TzRxeGhOY03SAcgBQVVfeXFMUElkeEg5RzN4aENxQnhMLWRPVS1uY00zODFweFkwcDhNY2lLYTN1ZWVVVmlpYndITEJEX0lyNW5QZ09HMThxZFpFbzMzM2RyMWpveThWYS05ajBuWDI5aVZvQ0FZVTJpV2FtVHJtcHdJdTdRNEZzcVBrTWl2c3czR09sZ3hiYzFKZGp0dVhlWUdhSTMwd2Z0MnJjNXR5eml5bEhFZncwNkpSUlRYVFNVczdSRzVFMjRCQm96d3ZKYi1xeE55TjZrN2o?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "Al Jazeera",
+      "latestSinceUpdate": 2888
+    },
+    {
+      "date": "Jan 02",
+      "text": "An Iranian missile attack causes serious injuries in East Jerusalem.",
+      "severity": "critical",
+      "sourceUrl": "https://news.google.com/articles/CBMiZEFVX3lxTFAyRmtBUTFqWFU3Zmd0UDZVX3NRcGhsZV9XbUxBaFBTNkRkNzVLM2RqTlluVUZxY2hRbXI2TVMyNXpsbmpOcVZaaUx1LTZQNFhTQUhIOFBGTVB6Q2J6V3pRR3JOalfSAWpBVV95cUxPWlJic2d1ZlRJZjJLcXN6dFpscHFJQzFVdDJkbmxXSlZMMzdpVGdMNzNnZV9SVnNZbUQ5Wl80VDZlRkVJS1ZDNzNtZk44a0pKVjF1OFZjWXJaSE5HWi03YUJ5VE5ZcV82b1BB?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "The Times of Israel",
+      "latestSinceUpdate": 2888
+    },
+    {
+      "date": "Jan 02",
+      "text": "Oil prices post their biggest annual gain in five years driven by tanker attacks and supply concerns.",
+      "severity": "warning",
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2888
+    },
+    {
+      "date": "Jan 02",
+      "text": "Israeli airstrikes hit southern Lebanon and a bus carrying arms shipments in the north as regional spillovers continue.",
       "severity": "critical",
       "sourceUrl": null,
       "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2887
-    },
-    {
-      "date": "Jan 02",
-      "text": "Seven tankers catch fire after hitting naval mines in the Strait of Hormuz, exacerbating energy supply disruptions.",
-      "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Reuters",
-      "latestSinceUpdate": 2887
-    },
-    {
-      "date": "Jan 02",
-      "text": "Israel strikes alleged Hezbollah weapons shipments and a bus in northern Lebanon.",
-      "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMimwFBVV95cUxOak1VbkY5UjQ1N21RclRRZXZsVURUU2hhTk52WUpkRzI0RnBseDF2TTF2ZUtFcU1IQVloOVk4QVBCeGxMVk9OMU96Q0o3VmROa3hBaC1rRVpTd0d1UXJMOTYyV1ZobThJZ3hMaVY2TURFWTV3aUVOZEowa1pqMnNxaEpaRG1FdjF0YWdvNEhJYmoxZzhYNU5NWlhoVdIBmwFBVV95cUxPMEF1SkNMcU1TNm5qYTN5OXZRdHA4YXc1RTFSQXJCYzJCNjdpVDNNcTdCYjRRZTFiWDRvc1k5MkNvSWxCSmhUTUtsY1VocHZ4TllXMnIxS3ZUb25JZ3RyRVRwOW1COHVMUTRyNlBuN3p4U0tsS0FFanNMYk55X1o2MWs1UTdaM2FJeTV6WjB2RVFCUC1FRDZRYzZNYw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "DW.com",
-      "latestSinceUpdate": 2887
+      "latestSinceUpdate": 2888
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (20 headlines)"
+      "status": "ok (19 headlines)"
     },
     {
       "source": "GDELT",
@@ -98,7 +114,7 @@ export const LATEST_SNAPSHOT = Object.freeze({
     },
     {
       "source": "World Bank",
-      "status": "ok (3 country baselines)"
+      "status": "unavailable"
     },
     {
       "source": "Our World in Data",

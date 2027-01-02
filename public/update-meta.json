@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2887,
+  "updateSequence": 2888,
   "lastUpdated": "2027-01-02",
-  "lastSyncedAt": "2027-01-02T02:38:24.665Z",
+  "lastSyncedAt": "2027-01-02T09:38:24.292Z",
   "warDay": 309,
   "ceasefire": {
     "active": false,
     "status": "none",
     "confidence": 0.08,
     "durationDays": 2,
-    "summary": "Active military operations and fresh airstrikes continue with no ceasefire in place."
+    "summary": "No active ceasefire is in place as military operations and strikes intensify across multiple fronts."
   }
 }
