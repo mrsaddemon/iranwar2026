@@ -1,16 +1,16 @@
 export const LATEST_SNAPSHOT = Object.freeze({
-  "updateSequence": 2886,
-  "lastUpdated": "2027-01-01",
-  "lastSyncedAt": "2027-01-01T22:05:26.847Z",
-  "warDay": 308,
-  "summary": "Oil prices recorded their biggest annual gain in five years as the Trump administration weighs renewed major military strikes against Iran amid ongoing regional tensions and Strait of Hormuz disruptions.",
-  "lastNarrativeUpdate": "2027-01-01",
+  "updateSequence": 2887,
+  "lastUpdated": "2027-01-02",
+  "lastSyncedAt": "2027-01-02T02:38:24.665Z",
+  "warDay": 309,
+  "summary": "U.S. and Israeli forces launched major new airstrikes against Iran, targeting leadership and infrastructure amid ongoing maritime disruptions in the Strait of Hormuz.",
+  "lastNarrativeUpdate": "2027-01-02",
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as military planning and potential renewed U.S. and Israeli operations against Iran are deliberated."
+    "summary": "Active military operations and fresh airstrikes continue with no ceasefire in place."
   },
   "actorOverrides": {
     "usa": {
@@ -18,8 +18,8 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 95
       },
       "behavior": {
-        "precision": 0.88,
-        "aggression": 0.72
+        "precision": 0.85,
+        "aggression": 0.8
       }
     },
     "israel": {
@@ -27,27 +27,27 @@ export const LATEST_SNAPSHOT = Object.freeze({
         "militaryPower": 88
       },
       "behavior": {
-        "precision": 0.85,
-        "aggression": 0.78
+        "precision": 0.82,
+        "aggression": 0.85
       }
     },
     "iran": {
       "metrics": {
-        "militaryPower": 72
+        "militaryPower": 70
       },
       "behavior": {
-        "precision": 0.62,
+        "precision": 0.55,
         "aggression": 0.7
       }
     }
   },
   "global": {
-    "nuclearIndex": 54,
-    "escalationLevel": 78,
-    "oilDisruption": 82,
-    "tradeImpact": 73,
-    "sanctionsPressure": 66,
-    "globalPressure": 86,
+    "nuclearIndex": 62,
+    "escalationLevel": 82,
+    "oilDisruption": 85,
+    "tradeImpact": 76,
+    "sanctionsPressure": 67,
+    "globalPressure": 88,
     "allianceInfluence": 73
   },
   "alliance": {
@@ -59,42 +59,34 @@ export const LATEST_SNAPSHOT = Object.freeze({
   },
   "recentEvents": [
     {
-      "date": "Jan 01",
-      "text": "Trump weighs renewed major strikes against Iran as oil prices post their biggest annual gain in five years.",
+      "date": "Jan 02",
+      "text": "U.S. and Israel launch fresh strikes on Tehran and Mashhad following reports of attempts targeting Iranian leadership.",
       "severity": "critical",
-      "sourceUrl": "https://news.google.com/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "CNBC",
-      "latestSinceUpdate": 2886
+      "sourceUrl": null,
+      "sourceName": "Google News RSS",
+      "latestSinceUpdate": 2887
     },
     {
-      "date": "Jan 01",
-      "text": "Iran reports seven tankers caught fire after hitting naval mines in the Strait of Hormuz.",
+      "date": "Jan 02",
+      "text": "Seven tankers catch fire after hitting naval mines in the Strait of Hormuz, exacerbating energy supply disruptions.",
       "severity": "critical",
       "sourceUrl": "https://news.google.com/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?hl=en-US&gl=US&ceid=US:en",
       "sourceName": "Reuters",
-      "latestSinceUpdate": 2886
+      "latestSinceUpdate": 2887
     },
     {
-      "date": "Jan 01",
-      "text": "Israel remains on high alert and poised to join potential U.S. strikes as regional diplomatic talks are hosted in Tehran and the UK withdraws embassy staff.",
+      "date": "Jan 02",
+      "text": "Israel strikes alleged Hezbollah weapons shipments and a bus in northern Lebanon.",
       "severity": "warning",
-      "sourceUrl": "https://news.google.com/articles/CBMivAFBVV95cUxNYVJpMHUzMFkwT0xWYVN0SGx4bkFiaDY2MDdfMFFUdGRkWGpUMF85MDdJRWhZMmhmT0FNR3ZYcV9PejlIR2xaX3ZNd0ZreFJKRHQyYjl6X24taFZvZWFTUXdST3V4MlM0Q3ItWGpfN2VXUE5KZnd0OEg3TU9VUHFpSXo1TlU1ZUtyQXNfMlR1TG9Td3diWkpzNE5EX19kWUN2UElHcmUtRDNIRXNrdDEtbWY0dU95QjYxZXpUUNIBwgFBVV95cUxQc2duS09aRFY0dDR0VnRiVjhOMDRPX09zVWV5SmVnUnJrbjhTNHJzcnp5TkxrQzJoQkQxVS1HYWJlOGg3YmFyOFJ0NHBCdGZuZzcxdENtRmJfejZReXFMNVh1Ty1ycGd3YzRfd3V4WGtPb3NRRG56NHZGaDdHTmFkOFJocjB6b3Job2tzV0RNRklFMHZKMU1nX0Jlc2VZb09XRFlXeHFsQWc3RU4zeW1oLWtOT2lpNUxtWWg5RXFITW5rZw?hl=en-US&gl=US&ceid=US:en",
-      "sourceName": "Al Jazeera",
-      "latestSinceUpdate": 2886
-    },
-    {
-      "date": "Jan 01",
-      "text": "Israeli airstrikes hit a bus in northern Lebanon alleged to contain Hezbollah arms shipments, following internal security operations and infrastructure blasts.",
-      "severity": "warning",
-      "sourceUrl": null,
-      "sourceName": "Google News RSS",
-      "latestSinceUpdate": 2886
+      "sourceUrl": "https://news.google.com/articles/CBMimwFBVV95cUxOak1VbkY5UjQ1N21RclRRZXZsVURUU2hhTk52WUpkRzI0RnBseDF2TTF2ZUtFcU1IQVloOVk4QVBCeGxMVk9OMU96Q0o3VmROa3hBaC1rRVpTd0d1UXJMOTYyV1ZobThJZ3hMaVY2TURFWTV3aUVOZEowa1pqMnNxaEpaRG1FdjF0YWdvNEhJYmoxZzhYNU5NWlhoVdIBmwFBVV95cUxPMEF1SkNMcU1TNm5qYTN5OXZRdHA4YXc1RTFSQXJCYzJCNjdpVDNNcTdCYjRRZTFiWDRvc1k5MkNvSWxCSmhUTUtsY1VocHZ4TllXMnIxS3ZUb25JZ3RyRVRwOW1COHVMUTRyNlBuN3p4U0tsS0FFanNMYk55X1o2MWs1UTdaM2FJeTV6WjB2RVFCUC1FRDZRYzZNYw?hl=en-US&gl=US&ceid=US:en",
+      "sourceName": "DW.com",
+      "latestSinceUpdate": 2887
     }
   ],
   "sourceStatuses": [
     {
       "source": "Google News RSS",
-      "status": "ok (19 headlines)"
+      "status": "ok (20 headlines)"
     },
     {
       "source": "GDELT",
@@ -123,25 +115,25 @@ export const LATEST_SNAPSHOT = Object.freeze({
   ],
   "narratives": [
     {
-      "perspective": "United States",
-      "headline": "Weighing Deterrence and Intervention",
-      "summary": "Washington evaluates further military options to counter regional proxy activities and secure vital maritime chokepoints. Policymakers emphasize readiness to protect strategic interests against persistent threats.",
-      "tone": "skeptical",
-      "latestSinceUpdate": 2883
+      "perspective": "U.S. and Israel",
+      "headline": "Sustained Pressure on Regional Threats",
+      "summary": "Operations are framed as necessary to degrade Iranian command structures, neutralize regional proxy capabilities, and secure vital maritime chokepoints. Policymakers emphasize resolve in maintaining military pressure.",
+      "tone": "defiant",
+      "latestSinceUpdate": 2887
     },
     {
       "perspective": "Iran",
-      "headline": "Readiness for Regional Defense",
-      "summary": "Iranian officials warn that any renewed U.S. attacks will provoke a broad regional response. Tehran maintains defensive postures while addressing disruptions in key shipping lanes.",
+      "headline": "Resistance Against Foreign Aggression",
+      "summary": "Tehran characterizes the renewed airstrikes and leadership targeting as illegal acts of aggression. State channels highlight ongoing defensive measures and retaliatory readiness.",
       "tone": "defiant",
-      "latestSinceUpdate": 2883
+      "latestSinceUpdate": 2887
     },
     {
-      "perspective": "Israel",
-      "headline": "Northern Front Vigilance",
-      "summary": "Israeli security forces remain on high alert following arms shipments interdicted in Lebanon and concerns over militant groups exploiting instability in neighboring Syria. Authorities coordinate closely with allies on threat mitigation.",
+      "perspective": "Global Markets",
+      "headline": "Growing Energy Supply Risks",
+      "summary": "Analysts and economic observers express concern over persistent shipping hazards in the Strait of Hormuz, driving oil prices to significant multi-year highs amid fears of a prolonged conflict.",
       "tone": "anxious",
-      "latestSinceUpdate": 2883
+      "latestSinceUpdate": 2887
     }
   ]
 });

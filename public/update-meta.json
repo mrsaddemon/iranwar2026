@@ -1,13 +1,13 @@
 {
-  "updateSequence": 2886,
-  "lastUpdated": "2027-01-01",
-  "lastSyncedAt": "2027-01-01T22:05:26.847Z",
-  "warDay": 308,
+  "updateSequence": 2887,
+  "lastUpdated": "2027-01-02",
+  "lastSyncedAt": "2027-01-02T02:38:24.665Z",
+  "warDay": 309,
   "ceasefire": {
     "active": false,
     "status": "none",
-    "confidence": 0.1,
+    "confidence": 0.08,
     "durationDays": 2,
-    "summary": "No active ceasefire is in place as military planning and potential renewed U.S. and Israeli operations against Iran are deliberated."
+    "summary": "Active military operations and fresh airstrikes continue with no ceasefire in place."
   }
 }
